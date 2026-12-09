@@ -1,6 +1,6 @@
 # `_8_FtpTftpAndTelnetSsh.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 FTP, TFTP, Telnet and SSH are the classic application protocols for moving files and logging in to remote machines. FTP and Telnet are old and send everything, including passwords, in clear text; TFTP is a stripped-down file copier for tiny jobs; SSH is the encrypted replacement used for remote administration today. They are worth studying because they show clear design choices (separate control and data channels, stop-and-wait over UDP, why encryption matters).

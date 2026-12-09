@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #leak | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // FIX for bugs/leak.cpp. The settings live in a std::vector (or std::unique_ptr): whoever owns the
 // object frees it automatically when it goes out of scope, on every path including exceptions.

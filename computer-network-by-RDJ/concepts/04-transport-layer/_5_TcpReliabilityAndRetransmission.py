@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #TransportLayer #TcpReliabilityRetransmission | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """TCP reliability: cumulative ACKs, duplicate ACKs and fast retransmit after 3,
 timeout retransmission, Jacobson/Karels RTT estimation (SRTT, RTTVAR, RTO) worked
 numerically, Karn's algorithm, and a seeded-loss simulator. Pure simulation."""

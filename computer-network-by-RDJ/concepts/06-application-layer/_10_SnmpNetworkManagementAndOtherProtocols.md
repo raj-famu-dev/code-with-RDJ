@@ -1,6 +1,6 @@
 # `_10_SnmpNetworkManagementAndOtherProtocols.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 SNMP (Simple Network Management Protocol) lets a management station read and change the status of network devices (routers, switches, printers, servers) and lets those devices send an alarm when something happens. It exists because a network with hundreds of devices cannot be run by logging in to each one: a standard protocol and a standard data model let one tool monitor them all. This file also surveys other application-layer protocols (Syslog, NTP, LDAP, RADIUS, SIP, RTP and the older WWW/Telnet-era services) in a port-and-protocol table.

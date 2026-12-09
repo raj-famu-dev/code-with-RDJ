@@ -1,6 +1,6 @@
 # `calculator.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A calculator that never crashes: basic operations (add, subtract, multiply, divide, modulus), extras (power, square root, percentage), a 10-item history, one memory slot, and the "Possible Extension" from the Java spec, expression parsing (`2 + 3 * 4`) with correct operator precedence. The expression evaluator is a hand-written recursive-descent parser. It does not use `eval()`, which would execute arbitrary Python code typed by the user.

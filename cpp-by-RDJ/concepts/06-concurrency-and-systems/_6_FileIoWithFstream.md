@@ -1,6 +1,6 @@
 # `_6_FileIoWithFstream.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::ofstream` and `std::ifstream` read and write files through the same stream interface as `std::cout` and `std::cin`. A stream is an RAII object: the destructor flushes and closes the file, even when an exception is thrown. You must check for errors yourself, because by default a failed open or read does not throw, it just sets state flags. This file shows text and binary I/O, line-by-line reading, error flags, and cleanup of a temporary directory.

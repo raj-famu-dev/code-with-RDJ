@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #TransportLayer #TcpCongestionControl | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """TCP congestion control: cwnd, ssthresh, slow start, congestion avoidance (AIMD),
 Tahoe vs Reno vs NewReno, fast recovery, a per-RTT cwnd simulation with text table and
 ASCII plot, the throughput formulas, and AIMD fairness. Pure simulation, units = MSS."""

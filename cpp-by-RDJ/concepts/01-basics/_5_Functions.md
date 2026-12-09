@@ -1,6 +1,6 @@
 # `_5_Functions.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A C++ function parameter is a copy by default. To avoid the copy you pass a reference (`T&`) or, for read-only access to a large object, a const reference (`const T&`). This is the biggest functional difference from Java, where objects are always passed by reference value and primitives by copy. C++ also lets you overload functions by parameter type, give parameters default values, and mark small functions `inline`.

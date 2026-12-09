@@ -1,6 +1,6 @@
 # `_7_SelectiveRepeat.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Selective Repeat (SR) is a sliding-window ARQ protocol that retransmits only the frames that were actually lost or damaged. The receiver accepts and buffers out-of-order frames inside its window, acknowledges each frame individually, and delivers frames to the network layer in order once the gap is filled. It is the most efficient of the three ARQ protocols and the most complex.

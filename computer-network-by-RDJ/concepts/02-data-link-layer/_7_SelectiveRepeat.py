@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #DataLinkLayer #SelectiveRepeat | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Selective Repeat ARQ: sender and receiver windows of 2^(m-1), receiver
 buffering, individual ACKs and per-frame timers, a demonstrated failure when
 the window is too large, a comparison of the three ARQ protocols, plus

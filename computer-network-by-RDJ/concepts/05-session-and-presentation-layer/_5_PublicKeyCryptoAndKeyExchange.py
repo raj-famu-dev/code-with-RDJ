@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #SessionLayer #PresentationLayer #PublicKeyCryptoExchange | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Public-key cryptography: Diffie-Hellman key exchange (tiny worked numbers,
 then a larger toy prime) and textbook RSA with small primes. All TOYS:
 real systems use vetted libraries and padding (OAEP/PSS) or ECDH/X25519."""

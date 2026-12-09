@@ -1,6 +1,6 @@
 # `_1_FunctionAndClassTemplates.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A template is a recipe the compiler uses to generate real code for each type you use it with. `template <typename T> T maxOf(T a, T b)` is not a function yet; `maxOf(3, 7)` makes the compiler stamp out `int maxOf(int, int)`. Class templates such as `Stack<T>` work the same way and are how the entire standard library (`vector`, `map`, ...) is built.

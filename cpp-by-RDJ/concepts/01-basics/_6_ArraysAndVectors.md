@@ -1,6 +1,6 @@
 # `_6_ArraysAndVectors.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A C array is a fixed block of memory whose length the compiler forgets as soon as you pass it to a function (it "decays" to a pointer to the first element). `std::array` keeps the size in its type, and `std::vector` is a resizable array that owns a heap buffer: when it runs out of capacity it allocates a bigger one and moves everything. The most important behaviour to learn is that `operator[]` does no bounds checking, while `at()` throws.

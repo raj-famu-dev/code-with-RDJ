@@ -1,6 +1,6 @@
 # `_7_SignalsAndEncoding.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Data must be turned into signals to cross a medium. A signal can be analog (any value in a range) or digital (a few discrete levels), and *line coding* is the rule that maps data bits to voltage levels. How fast bits can be sent is limited by the channel's bandwidth (Nyquist for a noiseless channel) and by noise (Shannon), and the choice of line code decides synchronisation, bandwidth use and error-detecting ability.

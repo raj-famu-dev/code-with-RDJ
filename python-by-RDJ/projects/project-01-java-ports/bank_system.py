@@ -1,5 +1,5 @@
 # Tags: #Python #Project #JavaToPython #BankSystem | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Bank system: a Python port of project-03 (accounts, custom exceptions, atomic transfers).
 
 Money is stored as whole cents in an int (never float). Account balances are

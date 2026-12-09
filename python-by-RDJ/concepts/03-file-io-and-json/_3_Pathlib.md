@@ -1,6 +1,6 @@
 # `_3_Pathlib.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `pathlib.Path` represents a file-system location as an object instead of a plain string, so you build, inspect, create, search and read paths with methods and the `/` operator rather than string concatenation. It works across Windows, macOS and Linux without you caring about `\` vs `/`. It is the modern replacement for most of `os.path` and is the closest thing Python has to Java's `java.nio.file.Path` plus parts of `Files`.

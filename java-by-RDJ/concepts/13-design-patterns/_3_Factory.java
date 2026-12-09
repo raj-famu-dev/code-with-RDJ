@@ -1,5 +1,5 @@
 // Tags: #Java #DesignPatterns #SOLID #Factory | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;

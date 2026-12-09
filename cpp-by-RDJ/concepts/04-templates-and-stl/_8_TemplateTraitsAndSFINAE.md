@@ -1,6 +1,6 @@
 # `_8_TemplateTraitsAndSFINAE.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Type traits (`<type_traits>`) are tiny compile-time functions that ask or transform facts about TYPES: "is this an integer?", "remove the reference from this type". Combined with `if constexpr`, SFINAE and `static_assert`, they let a template change its behavior or refuse to compile depending on the type it receives.

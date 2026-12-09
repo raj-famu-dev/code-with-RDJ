@@ -1,6 +1,6 @@
 # `_9_CompositionVsInheritance.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Inheritance says "is-a"; composition says "has-a". "Prefer composition over inheritance" means: when a class merely needs the services of another class, hold it as a member and expose a small interface, instead of inheriting and exposing everything. Inheritance couples you to the base's entire public interface and implementation details.

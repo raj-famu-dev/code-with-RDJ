@@ -1,6 +1,6 @@
 # `_2_DataRepresentationAndEncoding.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The presentation layer (layer 6 of OSI) makes sure that data sent by one computer can be understood by another, even if they store numbers and text differently. It handles data representation and encoding (text, numbers, structures), and also compression and encryption. In TCP/IP there is no separate presentation layer: the application protocol (HTTP, SMTP, DNS) defines the formats itself.

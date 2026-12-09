@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #PhysicalLayer #SignalsEncoding | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Signals and encoding: analog vs digital, bandwidth, the Nyquist and Shannon
 capacity formulas with worked numbers, and line coding (NRZ-L, NRZ-I, RZ,
 Manchester, Differential Manchester, AMI, 4B/5B) implemented and printed as level

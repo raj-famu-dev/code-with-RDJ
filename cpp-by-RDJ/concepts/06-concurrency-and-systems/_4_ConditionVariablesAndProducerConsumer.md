@@ -1,6 +1,6 @@
 # `_4_ConditionVariablesAndProducerConsumer.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A condition variable lets a thread sleep until another thread signals that something has changed, instead of wasting CPU in a loop. The classic use is producer/consumer: a bounded queue where producers wait when it is full and consumers wait when it is empty. The rules are strict: always wait with a predicate, always change the condition while holding the same mutex, and design an explicit shutdown (here a `close()` flag) so blocked threads can wake up and exit. Compile with `-pthread`.

@@ -1,6 +1,6 @@
 # `_4_MemoryBugsAndSanitizers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Memory bugs are mistakes about who owns a piece of memory and how long it is valid: reading it after it was freed, writing past its end, never freeing it, freeing it twice, or reading it before it was ever set. In C++ none of these is stopped by the language; they are undefined behaviour, which may crash, corrupt data or appear to work. Sanitizers are compiler options that add run-time checks, so the bug is reported with a stack trace the moment it happens.

@@ -1,6 +1,6 @@
 # `_2_MobileAndCellularNetworks.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A cellular network divides a region into cells, each served by a base station with a limited set of radio channels. Because radio signals fade with distance, the same frequencies can be reused in cells far enough apart, which multiplies the capacity of a scarce spectrum; as a user moves, the call is handed off from cell to cell without breaking.

@@ -1,5 +1,5 @@
 // Tags: #Java #Lambdas #Streams #LazyEvaluation | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.util.List;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;

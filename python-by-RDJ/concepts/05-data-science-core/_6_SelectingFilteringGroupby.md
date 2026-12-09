@@ -1,6 +1,6 @@
 # `_6_SelectingFilteringGroupby.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Once data is in a DataFrame you need to pull out the pieces you want and summarise them. `loc` and `iloc` select by label or position, boolean filters keep rows matching a condition, `sort_values` orders rows, `groupby(...).agg(...)` summarises per category, and `merge` joins two tables on a shared key, exactly like SQL `WHERE`, `ORDER BY`, `GROUP BY` and `JOIN`. These five tools cover most day-to-day analysis.

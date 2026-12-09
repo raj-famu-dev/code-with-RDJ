@@ -1,6 +1,6 @@
 # `_3_TcpHeaderAndSegments.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TCP (Transmission Control Protocol, RFC 9293, originally RFC 793) turns the unreliable IP network into a reliable, ordered, full-duplex byte stream between two processes. Everything it needs to do that (ports, sequence numbers, acknowledgements, flags, window size) lives in a header of at least 20 bytes in front of each segment's data.

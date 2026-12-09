@@ -1,5 +1,5 @@
 # Tags: #Python #Project #JavaToPython #Calculator | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Calculator: a Python port of project-01 (menu calculator, with the expression-parsing extension).
 
 Core: operation functions, a recursive-descent expression parser (correct

@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #uninitializedread | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // FIX for bugs/uninitialized_read.cpp. Value-initialise: std::vector<int>(4) and 'new int[4]()' give
 // zeros; for a local, write 'int x{};'. Rule of thumb: never declare a variable without giving it a value

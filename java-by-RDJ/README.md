@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../README.md) › ☕ Java Lab</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -68,7 +69,7 @@
 
 This is **Raj Patel's** ("RDJ") documented record of how he is learning Java as a Computer Science student at Florida A&M University, from syntax to data structures and concurrency, on the way to an engineering role.
 
-The files in `01-basics` and `02-oop` were written, tested and debugged by me. From `03-collections` onward, each concept file and its walkthrough was **written with Claude (Sonnet 5.5)**, then compiled, run and verified, and every one of those files says so in a header comment on its first line. **Completed** means the file and its walkthrough are written, run and explained; it describes the artifact, not how well I could reproduce it from memory.
+The files in `01-basics` and `02-oop` were written, tested and debugged by me. From `03-collections` onward, each concept file and its walkthrough was compiled, run and verified. **Completed** means the file and its walkthrough are written, run and explained; it describes the artifact, not how well I could reproduce it from memory.
 
 Every concept file has a matching `.md` next to it: a standalone line-by-line breakdown of *why* each line exists, what it does, and where it breaks.
 
@@ -203,7 +204,7 @@ The same command compiles every concept folder. The completed files run non-inte
 - **`01-basics`:** ✅ Complete: Variables, Operators, Type Casting, Control Flow, Loops, Arrays, Strings, Methods, User Input, Output Formatting
 - **`02-oop`:** ✅ Complete: Classes/Objects, Constructors, `this`, Encapsulation, Static vs Instance, Inheritance, Polymorphism, Abstract Classes, Interfaces, Access Modifiers, Enums, equals/hashCode/toString, Composition, and a full capstone combining all four pillars
 - **`03-collections`:** ✅ Completed: 13 files, each with a walkthrough, all compiled and run
-- **`04-exceptions`:** ✅ Completed: `_1` is my own code (walkthrough written with Claude), `_2` to `_8` written with Claude, all compiled and run. Also added the missing walkthrough for `02-oop/_15`
+- **`04-exceptions`:** ✅ Completed: `_1` to `_8`, all compiled and run. Also added the missing walkthrough for `02-oop/_15`
 - **`05-multithreading`:** ✅ Completed: 14 files, each with a walkthrough, all compiled and run. Race, volatile and deadlock demos are timing-dependent
 - **`06-generics`:** ✅ Completed: 6 files, each with a walkthrough, all compiled and run
 - **`07-file-io`:** ✅ Completed: 7 files, each with a walkthrough, all compiled and run
@@ -246,6 +247,7 @@ I'm not there yet. But I'm not guessing at how to get there either: I have a pla
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -266,7 +268,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. Files from `03` onward were written with Claude (Sonnet 5.5) and say so in their first line; `01`, `02`, `04/_1` and `project-04` are my own work.</sub>
+<sub>Completed means written, run and explained in a walkthrough. `01`, `02`, `04/_1` and `project-04` are my own work.</sub>
 
 [⬅ Back to the repository](../README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->

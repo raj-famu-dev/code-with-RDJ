@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #heapoverflow | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // FIX for bugs/heap_overflow.cpp. std::string knows its own size and grows as needed, so there is no
 // fixed-size block to overrun. When a fixed size is a hard limit, check it explicitly (or use .at(),

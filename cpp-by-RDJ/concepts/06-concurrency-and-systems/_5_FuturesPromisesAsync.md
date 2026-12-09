@@ -1,6 +1,6 @@
 # `_5_FuturesPromisesAsync.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A `std::future<T>` is a handle to a result that will be available later, possibly computed on another thread. `std::async` runs a function and hands you the future; `std::promise` is the writing end that you fulfil yourself with `set_value` or `set_exception`; `std::packaged_task` wraps a callable so you control where and when it runs and still get a future. Exceptions thrown in the worker travel through the future and are rethrown by `get()`. Compile with `-pthread`.

@@ -1,6 +1,6 @@
 # `_5_TcpReliabilityAndRetransmission.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TCP builds a reliable service on top of IP, which can lose, duplicate and reorder packets. It does this with sequence numbers, cumulative acknowledgements, a retransmission timer whose length is learned from measured round-trip times, and a shortcut called fast retransmit that uses duplicate ACKs to repair loss before the timer fires.

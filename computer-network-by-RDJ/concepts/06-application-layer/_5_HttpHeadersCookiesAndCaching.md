@@ -1,6 +1,6 @@
 # `_5_HttpHeadersCookiesAndCaching.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 HTTP headers are the name-value lines that describe a request or response: who is asking, what format the body is in, how long it may be cached, and which session it belongs to. Because HTTP itself is stateless, cookies (a small token the server hands out and the browser returns) add sessions, and caching headers let browsers and proxies reuse earlier responses so the same bytes are not sent twice.

@@ -1,6 +1,6 @@
 # `_6_ExceptionsAndCustomErrors.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 An exception is Python's way of reporting that something went wrong and unwinding the call stack until some `except` block handles it. `try/except/else/finally` lets you separate the risky step, the error handling, the "it worked" path and the always-run cleanup. You define your own exception classes (a small hierarchy under one base class) so callers can catch your errors precisely, and `raise ... from ...` preserves the original cause. Python **has no checked exceptions**: nothing forces anyone to catch anything.

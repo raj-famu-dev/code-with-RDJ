@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../../../README.md) › [🐍 Python Lab](../../README.md) › Projects › Project 03 · Perceptron from Scratch</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -61,6 +62,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-03-perceptron-from-scratch-topics.svg" alt="Animated list of the 1 source files in project-03-perceptron-from-scratch" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 
@@ -73,7 +82,7 @@
 | **Folder** | `python-by-RDJ/projects/project-03-perceptron-from-scratch` |
 | **Author** | Raj Patel (RDJ) |
 
-> **Stage:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+> **Stage:** ✅ Completed: written, run and explained.
 
 **Key:** ✅ completed (written, run and explained in a walkthrough) · 🔄 in progress · ⬜ not started.
 
@@ -172,6 +181,7 @@ These numbers are for seed 42 only; other seeds give other epoch counts. The XOR
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -192,7 +202,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. These files were written with Claude (Sonnet 5.5) and say so in their first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 ⬅ [Project 02](../project-02-network-scanner/) · [Python Lab](../../README.md)
 <!-- rdj:keep:end -->

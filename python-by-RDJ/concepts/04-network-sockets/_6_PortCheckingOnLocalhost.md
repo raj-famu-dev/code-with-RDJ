@@ -1,6 +1,6 @@
 # `_6_PortCheckingOnLocalhost.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A TCP port is "open" when a program is listening on it and a connection attempt succeeds, and "closed" when the machine actively refuses the attempt. `socket.connect_ex()` tries to connect and returns an error code instead of raising an exception, which makes it a simple building block for port checks. In this file the checker only ever probes **your own machine (127.0.0.1)**: it refuses any other address on purpose. Scanning systems you do not own or have written permission to test can be illegal and violates most network policies.

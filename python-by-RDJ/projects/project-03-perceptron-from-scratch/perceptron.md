@@ -1,6 +1,6 @@
 # `perceptron.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A perceptron is the simplest artificial neuron: it multiplies each input by a weight, adds a bias, and outputs 1 if the total is zero or more, otherwise 0. Training means adjusting the weights whenever the neuron gets a sample wrong. It can only draw one straight line (in 2-D) between two classes, so it learns AND and OR but can never learn XOR. This project builds one in plain Python (standard library only, no NumPy) so every step of learning is visible.

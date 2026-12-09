@@ -1,6 +1,6 @@
 # `_6_LambdasAndFunctional.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A lambda is an inline, unnamed function object: `[captures](params) { body }`. The compiler turns it into a small class whose `operator()` is the body and whose members are the captured variables. Captures decide whether the lambda holds copies or references to variables from the surrounding scope, and that choice is where nearly all lambda bugs come from.

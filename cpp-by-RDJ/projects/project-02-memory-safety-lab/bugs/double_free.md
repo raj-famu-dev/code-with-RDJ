@@ -1,6 +1,6 @@
 # `double_free.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A double free releases the same heap block twice. After the first `delete` the allocator may hand the block to someone else, so the second `delete` corrupts the allocator's bookkeeping or frees another object's memory. It usually comes from two pointers that both believe they own the block.

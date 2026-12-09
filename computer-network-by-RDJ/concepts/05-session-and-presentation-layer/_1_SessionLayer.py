@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #SessionLayer #PresentationLayer | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """OSI Session layer (layer 5): dialog control (half/full duplex), token
 management, synchronization checkpoints, session establish/maintain/terminate,
 and the cookie / session-id idea that TCP/IP applications use instead."""

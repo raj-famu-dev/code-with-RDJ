@@ -1,6 +1,6 @@
 # `_3_DnsServerOnLoopback.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A DNS server is a program that listens on UDP port 53, receives small binary questions and returns small binary answers. This file builds a tiny authoritative server on `127.0.0.1` (the OS picks the port), a client written byte by byte, a TTL cache, and demonstrates the classic mistakes: ignoring the transaction ID, ignoring truncation, and trusting any datagram that arrives.

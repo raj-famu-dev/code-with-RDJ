@@ -1,6 +1,6 @@
 # `_2_ConceptsAndConstraints.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A C++20 concept is a named, compile-time-checked requirement on a template parameter, such as "T must be a number" or "T must support `+`". You write the requirement once and use it to constrain templates, which documents intent and produces error messages that name the unmet requirement at the call site.

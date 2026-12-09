@@ -1,6 +1,6 @@
 # `_4_CryptographyFundamentals.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Cryptography is the science of protecting information so that only the intended people can read it or so that changes can be detected. Network traffic crosses machines you do not control, so encryption and authentication are needed to keep it secret and trustworthy. This lesson explains the vocabulary and shows how the oldest ciphers work and why they fail; every cipher in the code is a toy and is clearly labelled insecure.

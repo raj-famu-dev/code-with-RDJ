@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #DataLinkLayer #SwitchesBridgesVlan | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Switches, bridges and VLANs: transparent-bridge learning, flooding,
 filtering and forwarding-table aging; the broadcast-storm loop problem and the
 Spanning Tree Protocol root bridge election; IEEE 802.1Q VLAN tags; access vs

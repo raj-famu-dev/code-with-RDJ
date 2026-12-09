@@ -1,6 +1,6 @@
 # `_6_RoutingBasicsAndDijkstra.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Routing is the process of choosing the path a packet takes from source to destination through a network of routers; the routing algorithm fills each router's forwarding table. Dijkstra's algorithm is the standard way to compute the least-cost path from one node to all others when link costs are known, and it is the engine inside link-state protocols such as OSPF.

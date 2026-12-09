@@ -1,6 +1,6 @@
 # `_7_TlsSslAndSecureChannels.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TLS (Transport Layer Security, the successor of SSL) wraps an ordinary TCP connection in an encrypted, authenticated channel so that eavesdroppers cannot read or change the data and the client can be sure it is talking to the real server. HTTPS is simply HTTP carried over TLS. It combines everything in this chapter: certificates for identity, key exchange for a fresh secret, symmetric encryption for speed, and MACs/AEAD for integrity.

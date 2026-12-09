@@ -1,6 +1,6 @@
 # `_1_TransportLayerServicesAndPorts.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The transport layer (Layer 4) gives applications process-to-process communication: IP delivers a packet to the right machine, and the transport layer delivers the data to the right program on that machine. It does this with 16-bit port numbers, and it offers two main services: TCP (connection-oriented, reliable byte stream) and UDP (connectionless, best-effort datagrams).

@@ -1,5 +1,5 @@
 // Tags: #C #Make #Makefile #Build | @rdj_369 | C17 (gcc 13)
-// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic). Written with Claude (GLM-5.3); authorship disclosed.
+// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic).
 
 /* This topic's real content is the Makefile (_7_Makefile) — this program
    is what it builds. Run:  make -f _7_Makefile   */

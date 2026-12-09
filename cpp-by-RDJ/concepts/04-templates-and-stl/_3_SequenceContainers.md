@@ -1,6 +1,6 @@
 # `_3_SequenceContainers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The standard library gives you four main sequence containers: `std::vector` (a growable contiguous array), `std::deque` (chunks with cheap insertion at both ends), `std::list` (doubly linked nodes) and `std::array` (a fixed-size array). Which one you choose decides how many element copies, moves and allocations your program performs.

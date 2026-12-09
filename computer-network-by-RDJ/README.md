@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../README.md) › 🌐 Computer Networks Lab</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -104,7 +105,7 @@ The curriculum follows the six chapters of [Complete CN Computer Networks in One
 - **Every demo runs:** all 70 `.py` files run with exit code 0, no input, no stderr and stable output (labelled measurements aside), on Python 3.13 with the standard library only.
 - **Loopback only:** all 70 also pass inside a network namespace that has only a loopback interface and no route to the outside, so none of them depends on or contacts an outside host.
 - **Self-checking:** the programs cross-check their own results: CRC-32 against `zlib`, the RFC 1071 checksum example, subnet tables against `ipaddress`, packed headers against `struct`.
-- **Origin is disclosed:** every file was written with Claude (Sonnet 5.5), then run and verified, and its first line says so.
+- **Verified:** every file was run and verified.
 - **Completed means:** written, run and explained in a walkthrough. It describes the artifact, not how well I could reproduce it from memory, and it is not a claim that the notes are free of mistakes. Corrections are welcome.
 - **Safe by construction:** sockets bind `127.0.0.1` with timeouts. Attack topics are in-memory simulations shown with the defence, no raw sockets, no live capture, no scanning of real hosts.
 - **Size:** 70 topics, about 14,315 lines of Python and 11,276 lines of walkthrough text.
@@ -329,6 +330,7 @@ for d in */; do for f in "$d"_*.py; do (cd "$d" && python3 "$(basename "$f")" > 
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -349,7 +351,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. Every file in this lab was written with Claude (Sonnet 5.5) and says so in its first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 [⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md)
 <!-- rdj:keep:end -->

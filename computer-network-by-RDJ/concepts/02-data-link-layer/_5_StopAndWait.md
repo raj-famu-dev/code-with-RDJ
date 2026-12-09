@@ -1,6 +1,6 @@
 # `_5_StopAndWait.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Stop-and-Wait is the simplest ARQ (Automatic Repeat reQuest) protocol: the sender transmits one frame, starts a timer and waits for an acknowledgement (ACK) before sending the next. If the timer expires first, it retransmits. It provides both flow control (the receiver is never flooded) and error control (lost or damaged frames are repeated), at the price of poor efficiency on long or fast links.

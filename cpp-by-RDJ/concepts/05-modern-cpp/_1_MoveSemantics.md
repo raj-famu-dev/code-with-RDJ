@@ -1,6 +1,6 @@
 # `_1_MoveSemantics.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Move semantics let C++ transfer the contents of a temporary or no-longer-needed object (steal its pointer) instead of duplicating them. An lvalue is something with a name and an address that you can use again; an rvalue is a temporary about to disappear. `std::move` does not move anything, it only casts an lvalue to an rvalue reference so that the move constructor or move assignment operator is chosen. This is how `std::vector`, `std::string` and `std::unique_ptr` are returned and stored cheaply, and it is a core reason C++ can be fast without garbage collection.

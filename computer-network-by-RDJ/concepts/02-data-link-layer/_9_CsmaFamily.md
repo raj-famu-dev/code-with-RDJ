@@ -1,6 +1,6 @@
 # `_9_CsmaFamily.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 CSMA (Carrier Sense Multiple Access) improves on ALOHA by listening before talking: a station senses the channel and transmits only if it seems idle. Collisions can still happen because of propagation delay, so CSMA is extended with collision detection (CSMA/CD, wired Ethernet) or collision avoidance (CSMA/CA, Wi-Fi).

@@ -1,6 +1,6 @@
 # `_1_OpenAndWithStatement.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `open()` connects your program to a file on disk and returns a file object; the mode string (`"r"`, `"w"`, `"a"`, `"x"`, with an optional `"b"`) says what you may do with it, and the `encoding=` argument says how text characters are turned into bytes. Files are an operating-system resource that must be closed, so Python gives you the `with` statement: it closes the file for you even when an error happens halfway through. Almost every script that reads configuration, writes results or processes data starts with this pattern.

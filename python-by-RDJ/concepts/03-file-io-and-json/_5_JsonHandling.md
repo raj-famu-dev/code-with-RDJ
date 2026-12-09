@@ -1,6 +1,6 @@
 # `_5_JsonHandling.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 JSON is the standard text format for configuration and for data exchanged with web APIs and LLM tools. Python's `json` module converts between JSON text and Python objects: `dumps`/`loads` work with strings, `dump`/`load` work with files. It handles dictionaries, lists, strings, numbers, booleans and `None`; anything else (dates, sets, your own classes) needs a custom encoder, and invalid input raises `JSONDecodeError`.

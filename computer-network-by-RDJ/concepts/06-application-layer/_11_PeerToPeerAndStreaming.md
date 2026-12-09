@@ -1,6 +1,6 @@
 # `_11_PeerToPeerAndStreaming.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 In a peer-to-peer (P2P) application every participant is both a client and a server: peers download from and upload to each other, so capacity grows with the number of users instead of overloading one server. This file covers P2P file distribution (BitTorrent: pieces, trackers, the Kademlia DHT), the formulas that show why P2P scales, multimedia streaming (RTP/RTSP and adaptive bitrate over HTTP) and WebSockets, the bidirectional channel behind live web apps.

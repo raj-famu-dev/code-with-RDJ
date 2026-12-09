@@ -1,6 +1,6 @@
 # `_4_CommonNetworkAttacksExplained.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 > Safety note: this module is written for defenders. Everything is an in-memory model with made-up hosts; no packets are sent and no tool for attacking anything is provided. Practise real techniques only on systems you own or on legal training labs and CTF platforms.
 

@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #Wireless #NetworkSecurity #MobileCellularNetworks | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Mobile and cellular networks: cells and frequency reuse (cluster size N,
 reuse distance, capacity), handoff with and without hysteresis, generations
 1G-5G, GSM/LTE/5G core roles with a HLR/VLR location-update model, satellite

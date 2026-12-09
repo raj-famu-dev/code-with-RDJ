@@ -1,6 +1,6 @@
 # `_2_DnsFundamentals.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The Domain Name System (DNS) is the Internet's distributed phone book: it translates human-friendly names such as `www.example.com` into the IP addresses that routers and sockets actually use (and back again, plus mail routing and other data). It exists because people cannot remember numbers, and because a single central file (the old `HOSTS.TXT`) could never scale or be kept current for the whole world.

@@ -1,6 +1,6 @@
 # `_6_VpnTunnelingAndNetworkSecurityModels.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 > The "cipher" in this file is a toy built from SHA-256 to show structure only. It is not real cryptography; never use it to protect data. Use vetted libraries and protocols (TLS, IPsec, WireGuard).
 

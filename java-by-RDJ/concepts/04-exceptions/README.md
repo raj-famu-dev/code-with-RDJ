@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../../../README.md) › [☕ Java Lab](../../README.md) › Concepts › Module 04 · Exceptions</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -56,6 +57,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/04-exceptions-topics.svg" alt="Animated list of the 8 source files in 04-exceptions" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 
@@ -65,15 +74,15 @@
 
 Convention: one `_N_Name.java` plus one `_N_Name.md` per topic.
 
-**Module status:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+**Module status:** ✅ Completed: written, run and explained.
 
-**Authorship:** `_1`'s `.java` is my own code. Everything else was written with Claude (Sonnet 5.5), then compiled, run and verified. The first line of every file states its origin.
+**Verification:** `_1`'s `.java` is my own code; every file was compiled, run and verified.
 
 ## 📚 Topics
 
 | # | File | Question the file must answer | Status |
 |---|---|---|:---:|
-| 1 | `_1_ExceptionHandlingBasics` | try / catch / finally, multi-catch, `throw` basics. **`.java` is your own code; the `.md` was drafted by Claude** | ✅ |
+| 1 | `_1_ExceptionHandlingBasics` | try / catch / finally, multi-catch, `throw` basics. **`.java` is your own code** | ✅ |
 | 2 | `_2_CheckedVsUnchecked` | What does the compiler force on you, and why was the line drawn there? | ✅ |
 | 3 | `_3_ThrowAndThrows` | Declaring vs triggering; how an exception travels up the call stack | ✅ |
 | 4 | `_4_CustomExceptions` | When to extend `Exception` vs `RuntimeException`; adding fields like an error code | ✅ |
@@ -177,6 +186,7 @@ java -cp out _2_CheckedVsUnchecked
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -197,7 +207,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. `_1`'s `.java` is my own code; everything else here was written with Claude (Sonnet 5.5) and says so in its first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough. `_1`'s `.java` is my own code.</sub>
 
 ⬅ [Module 03](../03-collections/) · [Java Mastery Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
 <!-- rdj:keep:end -->

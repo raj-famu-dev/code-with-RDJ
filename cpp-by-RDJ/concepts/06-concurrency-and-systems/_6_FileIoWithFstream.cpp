@@ -1,5 +1,5 @@
 // Tags: #Cpp #Concurrency #SystemsProgramming #FileIoFstream | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * File I/O with std::ofstream / std::ifstream: text vs binary, reading line by
  * line, checking for errors, RAII closing, and a temporary directory that the

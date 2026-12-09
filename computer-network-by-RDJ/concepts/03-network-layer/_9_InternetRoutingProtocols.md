@@ -1,6 +1,6 @@
 # `_9_InternetRoutingProtocols.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The Internet is a network of networks called autonomous systems (AS); inside an AS the owner runs an Interior Gateway Protocol (IGP) such as RIP or OSPF to find the best paths, and between ASes the Internet runs the Exterior Gateway Protocol BGP, which chooses routes by policy and business relationships rather than only by shortest distance. Splitting routing this way makes the Internet scale and lets every organisation control its own internal routing.

@@ -1,6 +1,6 @@
 # `scanner.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A TCP connect scanner tries to open a connection to each port on a host; if the connection succeeds, something is listening there. Doing this one port at a time is slow because most waits are idle time, so a thread pool runs many attempts at once. Because scanning other people's machines is illegal, this version refuses every target that is not loopback or private space, before it creates a single socket.

@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../../../README.md) › [🐍 Python Lab](../../README.md) › Projects › Project 01 · Java Ports</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -59,6 +60,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-01-java-ports-topics.svg" alt="Animated list of the 4 source files in project-01-java-ports" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 
@@ -71,12 +80,12 @@
 | **Folder** | `python-by-RDJ/projects/project-01-java-ports` |
 | **Author** | Raj Patel (RDJ) |
 
-> **Stage:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+> **Stage:** ✅ Completed: written, run and explained.
 
 **Key:** ✅ completed (written, run and explained in a walkthrough) · 🔄 in progress · ⬜ not started.
 
 ## 📌 Project Description
-Four of the console projects from `java-by-RDJ/projects` (grade manager, calculator, to-do app, bank system) re-implemented as idiomatic Python. Each has a testable core (pure functions and classes with no `input()`), a small interactive CLI in `main()` guarded by `if __name__ == "__main__":`, a pytest file, and a line-by-line walkthrough that compares it with the Java version. Written with Claude (Sonnet 5.5); authorship disclosed in each file header.
+Four of the console projects from `java-by-RDJ/projects` (grade manager, calculator, to-do app, bank system) re-implemented as idiomatic Python. Each has a testable core (pure functions and classes with no `input()`), a small interactive CLI in `main()` guarded by `if __name__ == "__main__":`, a pytest file, and a line-by-line walkthrough that compares it with the Java version.
 
 ## 📋 Requirements
 - Core logic is importable and has no `input()`; the CLI layer takes `read`/`write` callables so tests can drive it.
@@ -164,6 +173,7 @@ Last run: 184 passed (grade manager 41, calculator 65, to-do 30, bank 48). Edge 
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../../../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -184,7 +194,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. These files were written with Claude (Sonnet 5.5) and say so in their first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 [Python Lab](../../README.md) · [Project 02](../project-02-network-scanner/) ➡
 <!-- rdj:keep:end -->

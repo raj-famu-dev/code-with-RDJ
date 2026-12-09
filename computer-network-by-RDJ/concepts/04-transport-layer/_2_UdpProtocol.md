@@ -1,6 +1,6 @@
 # `_2_UdpProtocol.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 UDP (User Datagram Protocol, RFC 768) is the simplest transport protocol: it adds only port numbers and an optional-looking checksum on top of IP, and nothing else. There is no handshake, no acknowledgement, no retransmission, no ordering and no congestion control, which makes it fast, light (8-byte header) and perfect for traffic that prefers fresh data over perfect data.

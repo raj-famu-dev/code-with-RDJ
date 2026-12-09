@@ -1,6 +1,6 @@
 # `_4_TcpConnectionManagement.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TCP is connection-oriented: before any data flows, the two ends set up shared state (initial sequence numbers, windows, options) with a three-way handshake, and when finished they tear it down with a four-way close. Each end tracks where it is in this life cycle with a finite state machine of about eleven states, defined in RFC 9293.

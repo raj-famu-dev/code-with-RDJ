@@ -1,6 +1,6 @@
 # `_2_ConstructorsAndDestructors.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A constructor runs when an object is created and a destructor runs automatically when it ends (scope exit, `delete`, container destruction). C++ guarantees the order: bases and members are built before the constructor body, and destroyed in exactly the reverse order after the destructor body.

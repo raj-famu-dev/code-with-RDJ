@@ -1,6 +1,6 @@
 # `_7_OsSysShutilAndSubprocess.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Four standard-library modules connect a Python program to its surroundings: `os.environ` exposes environment variables (where secrets and configuration live), `sys` exposes command-line arguments and platform details, `shutil` copies, moves and deletes whole file trees, and `subprocess` runs other programs and captures their output. They are powerful and therefore dangerous when fed untrusted input; the key safety rule is to pass `subprocess` a **list** of arguments and never use `shell=True` with user-provided text.

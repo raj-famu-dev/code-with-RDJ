@@ -1,6 +1,6 @@
 # `_8_StaticAndNestedMembers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A `static` member belongs to the class itself rather than to any one object: one copy shared by all objects, usable without creating an object. Nested types (a struct, class or enum declared inside another class) group related names and keep the outer namespace clean.

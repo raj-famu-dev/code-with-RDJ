@@ -1,6 +1,6 @@
 # `_6_DunderMethods.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Dunder (double underscore) methods such as `__str__`, `__eq__` and `__len__` are hooks that let your classes plug into Python's syntax and built-in functions: `print(x)`, `a == b`, `len(x)`, `for i in x`, `x[0]`, `a + b`. You never call them directly; Python calls them for you.

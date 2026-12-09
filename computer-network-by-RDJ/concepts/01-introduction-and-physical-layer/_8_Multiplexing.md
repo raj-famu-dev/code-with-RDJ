@@ -1,6 +1,6 @@
 # `_8_Multiplexing.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Multiplexing combines several signals so they share one link, and demultiplexing separates them at the far end. It exists because a high-capacity cable or fibre is costly, so one link is divided among many users, either by frequency (FDM), by time (TDM) or by light colour (WDM).

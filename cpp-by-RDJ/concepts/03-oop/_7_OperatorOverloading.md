@@ -1,6 +1,6 @@
 # `_7_OperatorOverloading.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ lets your own types use operators like `+`, `==`, `<`, `<<` and `[]` by writing functions named `operator+`, `operator==` and so on. Used well, `Money + Money` reads like math; used badly, it makes code puzzling.

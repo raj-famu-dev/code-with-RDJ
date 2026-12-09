@@ -1,6 +1,6 @@
 # `_1_PointersAndAddresses.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A pointer is a variable that holds the memory address of another object. `&x` gives the address of `x`, `*p` follows a pointer to the object it points at, and `p + 1` moves to the next element of the same type. A pointer that points at nothing is `nullptr`, and dereferencing it is undefined behaviour. Pointers are how C++ talks to memory directly, and `std::vector` iterators, arrays and most of the standard library are built on them.

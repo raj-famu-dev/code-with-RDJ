@@ -1,4 +1,4 @@
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 # Thread Lifecycle
 

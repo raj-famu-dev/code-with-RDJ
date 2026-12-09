@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #DataStructures #DynamicArray | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // DynamicArray<T>: a growable array written from scratch (the idea behind std::vector / Java's ArrayList).
 // Storage comes ONLY from std::allocator<T> (raw, uninitialised memory); elements are built with

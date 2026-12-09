@@ -1,6 +1,6 @@
 # `_6_TransmissionMedia.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Transmission media are the physical paths that carry signals between devices: *guided* media (a cable that channels the signal) and *unguided* media (the signal travels through air or space). The medium sets the achievable bandwidth, the distance before the signal must be regenerated, the cost and how exposed the signal is to noise and eavesdropping. It belongs to the Physical layer (layer 1).

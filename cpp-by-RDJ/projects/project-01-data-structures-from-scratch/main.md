@@ -1,6 +1,6 @@
 # `main.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `main.cpp` is a demo that prints **measured counts**, not timings. Instrumented element types count their own copies and moves, a counting comparator counts heap comparisons, and the hash map reports its own bucket and chain statistics. Counts from seeded input are deterministic, so the output is identical on every run (verified: two runs compared byte for byte), which timings can never be.

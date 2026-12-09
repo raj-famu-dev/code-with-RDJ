@@ -1,6 +1,6 @@
 # `_3_OptionalVariantAny.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::optional<T>` is "a T or nothing", `std::variant<A, B, C>` is "exactly one of these types at a time", and `std::any` holds a value of any copyable type and lets you ask for it back. They replace null pointers, sentinel values like -1, unions, and `void*`. `std::variant` with `std::visit` is the closest C++ gets to a Java sealed interface with an exhaustive `switch`, and the compiler can check that you handled every alternative.

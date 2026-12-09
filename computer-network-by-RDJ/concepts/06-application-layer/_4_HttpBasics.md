@@ -1,6 +1,6 @@
 # `_4_HttpBasics.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 HTTP (HyperText Transfer Protocol) is the request-response protocol of the World Wide Web: a client sends a text request naming a resource and a method, and the server replies with a status code, headers and usually a body. It exists so that any browser or program can fetch or change resources on any server using one shared, simple, human-readable format. It runs over TCP (port 80, or port 443 when wrapped in TLS as HTTPS).

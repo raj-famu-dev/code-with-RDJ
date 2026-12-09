@@ -1,6 +1,6 @@
 # `_8_ChannelAllocationAndAloha.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 When many stations share one channel, something must decide who transmits when. Channel allocation can be static (each station gets a fixed slice) or dynamic (stations compete or take turns). ALOHA is the oldest random-access protocol: just transmit when you have data and retransmit after a random delay if there is a collision. Analysing it gives the classic throughput formulas and the famous 18.4 percent and 36.8 percent limits.

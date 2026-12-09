@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #PhysicalLayer #NetworkDevicesCabling | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Network devices and cabling: repeater, hub, bridge, switch, router, gateway, NIC,
 modem and access point; collision vs broadcast domains counted from a topology; a
 hub-vs-switch forwarding simulation with MAC learning; straight-through vs crossover

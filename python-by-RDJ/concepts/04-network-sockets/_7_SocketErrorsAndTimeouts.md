@@ -1,6 +1,6 @@
 # `_7_SocketErrorsAndTimeouts.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Network code fails in ways ordinary code does not: the other side may not exist, may stay silent, may close halfway through a message, or may deliver your data in unexpected pieces. This file demonstrates each failure on loopback and the standard fixes: catch `ConnectionRefusedError`, use timeouts, loop on `recv()` until you have all the bytes, add a **length prefix** to frame messages on a byte stream, set `SO_REUSEADDR` so a restarted server can rebind, and shut down gracefully.

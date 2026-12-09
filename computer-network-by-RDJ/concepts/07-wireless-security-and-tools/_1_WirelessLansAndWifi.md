@@ -1,6 +1,6 @@
 # `_1_WirelessLansAndWifi.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A wireless LAN (WLAN) connects devices over radio instead of cable; Wi-Fi is the brand name for the IEEE 802.11 family of WLAN standards. Radio is a shared, noisy, broadcast medium where a sender cannot reliably detect collisions while it transmits, so 802.11 replaces Ethernet's CSMA/CD with CSMA/CA (collision avoidance) plus a link-layer acknowledgement.

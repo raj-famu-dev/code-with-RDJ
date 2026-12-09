@@ -1,6 +1,6 @@
 # `_7_NetworkToolsAndTroubleshooting.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 > Scope: the only sockets opened are connections to 127.0.0.1 servers that the script starts itself; the one name lookup is `localhost`. A guard function refuses any other host. Run real tools such as nmap only against systems you own or have written permission to test.
 

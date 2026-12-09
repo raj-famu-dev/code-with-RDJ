@@ -1,6 +1,6 @@
 # `_3_SwitchingTechniques.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Switching is how a network moves data from a source to a destination through intermediate nodes instead of wiring every pair of hosts together. There are three classic techniques: circuit switching (reserve a path first), message switching (store and forward whole messages) and packet switching (store and forward small packets). The Internet uses packet switching.

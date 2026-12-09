@@ -1,6 +1,6 @@
 # `_10_NetworkDevicesAndCabling.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Network devices are the boxes that connect hosts and networks; each works at a particular OSI layer and so decides how far a signal, a frame or a broadcast travels. Knowing which device splits a *collision domain* and which splits a *broadcast domain* is one of the most common exam questions in networking, along with which cable (straight-through or crossover) joins which devices.

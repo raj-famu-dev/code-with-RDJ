@@ -1,6 +1,6 @@
 # `_8_LoggingAndArgparse.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `logging` replaces scattered `print()` calls with leveled messages (DEBUG, INFO, WARNING, ERROR, CRITICAL) that you can route to the console, a file or elsewhere and filter without changing the code that produces them. `argparse` turns command-line text into validated Python values and generates `--help` and error messages for free. Together they are the standard skeleton of any command-line tool. In this file argparse always parses an explicit list of strings instead of the real command line, so the output is the same every run.

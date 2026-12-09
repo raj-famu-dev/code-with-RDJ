@@ -1,6 +1,6 @@
 # `_5_TcpIpModelAndEncapsulation.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The TCP/IP model is the four-layer (sometimes five-layer) protocol suite the Internet actually runs: Application, Transport, Internet (Network) and Network Access. As data moves down the stack each layer wraps it in its own header (encapsulation), so the bytes on the wire are Ethernet header + IP header + TCP header + data + Ethernet trailer.

@@ -1,6 +1,6 @@
 # `_1_NumpyArrays.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A NumPy `ndarray` is a fixed-size, rectangular block of numbers that all share one data type (`dtype`) and are stored side by side in memory. Because the type is fixed and the memory is contiguous, NumPy can do maths on the whole block at once in compiled C code, which is why almost all Python data science and machine learning (pandas, scikit-learn, PyTorch tensors) is built on this idea. You describe an array by its `shape` (size in each dimension), its `dtype`, and its `ndim` (number of dimensions).

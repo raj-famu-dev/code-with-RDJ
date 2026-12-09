@@ -1,6 +1,6 @@
 # `_9_GradientDescentByHand.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Gradient descent trains a model by repeatedly nudging its parameters in the direction that reduces a loss (a number measuring how wrong the model is). Here the model is a straight line `y_hat = w*x + b`, the loss is mean squared error, and the gradient (the slope of the loss with respect to `w` and `b`) is computed with NumPy. Linear regression also has an exact closed-form answer, so the file checks the descent result against `np.linalg.lstsq`. The same loop, with more parameters and a longer gradient, is how neural networks are trained.

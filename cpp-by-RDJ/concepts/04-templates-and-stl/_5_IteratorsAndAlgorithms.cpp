@@ -1,5 +1,5 @@
 // Tags: #Cpp #Templates #STL #IteratorsAlgorithms | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * Teaches: iterator categories, the <algorithm>/<numeric> workhorses (sort,
  * find_if, transform, accumulate), the erase-remove idiom (and the trap of

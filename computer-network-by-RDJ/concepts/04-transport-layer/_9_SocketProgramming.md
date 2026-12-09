@@ -1,6 +1,6 @@
 # `_9_SocketProgramming.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A socket is the programming interface to the transport layer: a handle your program uses to send and receive data over TCP or UDP. The BSD (Berkeley) sockets API, created in the 1980s and still the basis of every operating system's networking, turns the protocol machinery of the previous topics into a handful of function calls.

@@ -40,12 +40,12 @@ window.RDJ = {
     { icon: "🛒", text: "Over 2 years of experience at Walmart Canada, demonstrating consistency, adaptability, and teamwork" },
     { icon: "🧱", text: "Built multiple real-world and academic projects using Java, Spring Boot, React, C# (.NET), and SQL" },
     { icon: "🔁", text: "Familiar with Agile development, software lifecycle principles, and Git-based collaboration" },
-    { icon: "📚", text: "Passionate about continuous learning and planning for Master's studies at a top university" },
-    { icon: "🤝", text: "Seeking internships, entry-level IT roles, and collaborative tech projects" }
+    { icon: "📚", text: "Passionate about continuous learning and planning for Master's studies in a top university" },
+    { icon: "🤝", text: "Seeking opportunities for internships, entry-level IT roles, and collaborative tech projects" }
   ],
 
   skills: {
-    categories: ["Languages", "Frameworks", "Cloud & DevOps", "Databases", "Tools & Practices"],
+    categories: ["Languages", "Frameworks", "Cloud & DevOps", "Databases", "Tools & Others"],
     items: [
       { name: "Java", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "java-by-RDJ" },
       { name: "Python", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "python-by-RDJ" },
@@ -66,12 +66,12 @@ window.RDJ = {
       { name: "MongoDB", cat: "Databases" },
       { name: "PostgreSQL", cat: "Databases" },
       { name: "Redis", cat: "Databases" },
-      { name: "Git", cat: "Tools & Practices" },
-      { name: "JIRA", cat: "Tools & Practices" },
-      { name: "Confluence", cat: "Tools & Practices" },
-      { name: "Agile / Scrum", cat: "Tools & Practices" },
-      { name: "REST APIs", cat: "Tools & Practices" },
-      { name: "Microservices", cat: "Tools & Practices" }
+      { name: "Git", cat: "Tools & Others" },
+      { name: "JIRA", cat: "Tools & Others" },
+      { name: "Confluence", cat: "Tools & Others" },
+      { name: "Agile / Scrum", cat: "Tools & Others" },
+      { name: "REST APIs", cat: "Tools & Others" },
+      { name: "Microservices", cat: "Tools & Others" }
     ],
     levelNote: "Levels (Expert, Proficient, Familiar) are my own ratings, as stated on my résumé.",
     alsoPracticed: [
@@ -187,128 +187,105 @@ window.RDJ = {
     }
   ],
 
-  /* Repository labs. status: done | spec | concept | queued. author: mine | claude | mixed */
+  /* Repository labs. status: done | spec | concept | queued */
   repoProjects: [
     {
       title: "Java Mastery Lab", folder: "java-by-RDJ", status: "done", statusLabel: "11 of 15 modules done",
-      author: "mixed", authorNote: "28 files by me (01-basics, 02-oop, 04/_1, grade manager); the rest written with Claude and labelled in each file's first line",
       tags: ["Java", "OOP", "Concurrency", "Data structures"],
       blurb: "Predict the output, run it, break it, explain it, ship it. OOP, collections, exceptions, multithreading, generics, file I/O, streams, modern Java, design patterns, and eight data structures built from scratch.",
       facts: ["108 Java files, about 17,600 lines", "Data structures are checked against the JDK on seeded random operations", "Still ahead: JDBC, testing, build tools, Spring Boot", "7 of 8 planned projects are specs only"]
     },
     {
       title: "Student Grade Manager", folder: "java-by-RDJ/projects/project-04-grade-manager", status: "done", statusLabel: "Completed",
-      author: "mine", authorNote: "Written by me",
       tags: ["Java", "OOP", "Console app"],
       blurb: "Console grades: add, average, report. The capstone of the Java basics module and the first Java project in the repo that is finished.",
       facts: ["Ported to Python in the Python lab; a C port is planned", "Capstone for 01-basics"]
     },
     {
       title: "Python Lab", folder: "python-by-RDJ", status: "done", statusLabel: "Core completed",
-      author: "mixed", authorNote: "01-basics is mine; modules 02 to 05 and the projects were written with Claude",
       tags: ["Python", "pytest", "Sockets", "NumPy / Pandas"],
       blurb: "Five modules (basics, OOP and modules, file I/O and JSON, network sockets, data science core) and three projects, all run and tested.",
       facts: ["57 Python files, about 8,600 lines", "231 pytest tests passing (per repo README)", "FastAPI is next and not started"]
     },
     {
       title: "Network Scanner", folder: "python-by-RDJ/projects/project-02-network-scanner", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then run and tested",
       tags: ["Python", "Security", "Sockets", "Threads"],
       blurb: "A threaded scanner that refuses public hosts by design, so it can only ever be pointed at your own network.",
       facts: ["Safety rule enforced in code, with tests"]
     },
     {
       title: "Perceptron from Scratch", folder: "python-by-RDJ/projects/project-03-perceptron-from-scratch", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then run and tested",
       tags: ["Python", "ML", "AI"],
       blurb: "A neural unit in pure Python with no ML libraries: the first step on the road to AI engineering.",
       facts: ["No NumPy, no frameworks", "Covered by a pytest suite"]
     },
     {
       title: "Java Ports in Python", folder: "python-by-RDJ/projects/project-01-java-ports", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then run and tested",
       tags: ["Python", "pytest", "OOP"],
       blurb: "Grade manager, calculator, to-do and bank system ported from Java to Python, each with tests.",
       facts: ["Shows the same design in two languages"]
     },
     {
       title: "C++ Systems Lab", folder: "cpp-by-RDJ", status: "done", statusLabel: "Core completed",
-      author: "claude", authorNote: "Written with Claude, then compiled, run and sanitizer-checked",
       tags: ["C++", "Systems", "Concurrency", "Memory safety"],
       blurb: "Six modules (basics, pointers and memory, OOP, templates and STL, modern C++, concurrency) and three projects, built clean under strict warnings and the sanitizers.",
       facts: ["72 files, about 8,200 lines", "159 project checks passing", "Clean under AddressSanitizer and UndefinedBehaviorSanitizer"]
     },
     {
       title: "Data Structures from Scratch (C++)", folder: "cpp-by-RDJ/projects/project-01-data-structures-from-scratch", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then verified",
       tags: ["C++", "Data structures"],
       blurb: "Array, list, hash map and heap, each checked against its std counterpart.",
       facts: []
     },
     {
       title: "Memory Safety Lab", folder: "cpp-by-RDJ/projects/project-02-memory-safety-lab", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then verified",
       tags: ["C++", "Memory safety", "Security"],
       blurb: "Toy bugs caught by sanitizers, then fixed: use-after-free, overflows and leaks made visible.",
       facts: []
     },
     {
       title: "Thread Pool", folder: "cpp-by-RDJ/projects/project-03-thread-pool", status: "done", statusLabel: "Completed",
-      author: "claude", authorNote: "Written with Claude, then verified",
       tags: ["C++", "Concurrency"],
       blurb: "Futures, graceful shutdown, and speedups measured on this machine rather than assumed.",
       facts: []
     },
     {
       title: "Computer Networks Lab", folder: "computer-network-by-RDJ", status: "done", statusLabel: "7 of 7 modules done",
-      author: "claude", authorNote: "Every file written with Claude and says so in its first line",
       tags: ["Networking", "Python", "Security", "TCP/IP"],
       blurb: "Seventy topics across a full course: physical layer to application layer, plus wireless, security and tools. Each has a runnable simulator and a detailed study note.",
       facts: ["70 simulators, about 14,400 lines", "All demos run clean, including in a loopback-only network namespace", "Subnetting, routing, TCP state machine and congestion control"]
     },
     {
       title: "C Programming Lab", folder: "c-by-RDJ", status: "done", statusLabel: "Concepts complete",
-      author: "claude", authorNote: "Written with Claude, compiled and verified by me",
       tags: ["C", "Memory safety", "Systems"],
       blurb: "Five modules and 40 topics: basics, pointers and memory, structs and modularity, files and systems, data structures. Both projects are still starters.",
       facts: ["Compiles warning-free under -std=c17 -Wall -Wextra -Wpedantic", "Pointer and data-structure modules are clean under ASan and UBSan"]
     },
     {
       title: "RAG Study Assistant", folder: "RAG-Study-Assistant-by-RDJ", status: "concept", statusLabel: "Concept only",
-      author: "mine", authorNote: "Plan, milestones and board cards; no code yet",
       tags: ["AI", "RAG", "Python"],
       blurb: "Cited question answering over my own notes, with an evaluation set. The plan is public before the work starts.",
       facts: ["Dated milestones and board cards"]
     },
     {
       title: "Hey-JARVIS", folder: "Hey-JARVIS-by-RDJ", status: "concept", statusLabel: "Concept only",
-      author: "mine", authorNote: "Design and roadmap; 0 of 5 stages built",
       tags: ["AI", "Voice", "Python"],
       blurb: "A voice-first personal assistant: say it, understand it, act on it, measure it. Documented from concept to evidence.",
       facts: ["Independent, fictional-inspired project, unaffiliated with Marvel or Disney"]
     },
     {
       title: "AI Engineering Track", folder: "ai-engineering-by-RDJ", status: "queued", statusLabel: "Queued",
-      author: "mine", authorNote: "Starts after the Python and FastAPI work",
       tags: ["AI", "FastAPI", "LLM evaluation"],
       blurb: "FastAPI services, RAG and agent systems, and LLM evaluation. This is the main career target of the whole repository.",
       facts: []
     },
     {
       title: "Cybersecurity Track", folder: "cybersecurity-by-RDJ", status: "queued", statusLabel: "Queued",
-      author: "mine", authorNote: "Rules first; tools later",
       tags: ["Security", "CTF", "Ethics"],
       blurb: "Own systems, legal training labs and CTF platforms only. The ethics are written before any tool is.",
       facts: []
     }
   ],
-
-  repoTransparency: {
-    asOf: "2026-12-09",
-    totalFiles: 349,
-    mineFiles: 39,
-    note: "Code files counted from the repository (.java, .py, .c, .h, .cpp, .hpp). Files by me: 28 Java and 11 Python. Everything else was written with Claude and says so in its first line, then compiled or run and verified."
-  },
 
   education: {
     famu: {
@@ -333,7 +310,7 @@ window.RDJ = {
       school: "Sheridan College",
       place: "Mississauga, ON",
       degree: "Diploma in Computer Systems Technology – Information Systems Engineering",
-      period: "Apr 2022 – Apr 2025",
+      period: "2023 – 2025 · Apr 2022 – Apr 2025",
       gpa: "3.12",
       years: [
         {

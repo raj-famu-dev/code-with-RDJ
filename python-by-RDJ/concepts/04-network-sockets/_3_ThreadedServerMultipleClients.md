@@ -1,6 +1,6 @@
 # `_3_ThreadedServerMultipleClients.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A server that handles one client at a time makes everyone else wait, because `accept()` and `recv()` block. The simplest fix is **one thread per client**: an acceptor loop takes each new connection and hands it to a fresh thread. Threads share memory, so shared state such as a request counter must be protected by a lock, and the server needs a clean shutdown procedure (stop accepting, wait for workers, close the socket). Everything here runs on loopback with timeouts and joined threads.

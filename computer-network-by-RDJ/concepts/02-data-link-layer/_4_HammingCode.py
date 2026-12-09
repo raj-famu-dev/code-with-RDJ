@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #DataLinkLayer #HammingCode | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Hamming single-error-correcting code: redundancy bit formula, parity bits at
 positions 2^k, encoding, syndrome decoding, Hamming distance, and the SEC-DED
 extension with an overall parity bit. Implements the error-correction part of

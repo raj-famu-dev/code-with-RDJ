@@ -1,6 +1,6 @@
 # `_4_Ipv4HeaderAndFragmentation.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The IPv4 header is the 20-to-60-byte control block that every IP datagram carries so routers know where it goes, how long it may live and how to reassemble it. Fragmentation exists because different links have different Maximum Transmission Units (MTU); a datagram bigger than the next link's MTU is cut into pieces that are reassembled only at the destination.

@@ -1,6 +1,6 @@
 # `use_after_free.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A use-after-free reads or writes heap memory after it has been given back to the allocator. The pointer still holds the old address, so the code looks fine, but the block now belongs to someone else (or to nobody). It is one of the most common memory-safety bug classes and a frequent root cause of real vulnerabilities, which is why AddressSanitizer is built to catch it immediately.

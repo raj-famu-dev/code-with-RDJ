@@ -1,6 +1,6 @@
 # `_10_IteratorsGeneratorsContextManagers.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 An iterator is any object you can ask for the next value until it says it is finished; a generator is the easy way to write one using `yield`, producing values lazily one at a time instead of building a whole list. A context manager guarantees setup and cleanup around a block using `with`, even when an exception occurs.

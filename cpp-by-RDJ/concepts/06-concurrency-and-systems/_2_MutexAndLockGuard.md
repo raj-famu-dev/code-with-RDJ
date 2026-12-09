@@ -1,6 +1,6 @@
 # `_2_MutexAndLockGuard.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 When two threads touch the same data and at least one writes, you have a data race, which is undefined behaviour in C++. A `std::mutex` provides mutual exclusion: only the thread holding the lock may touch the data. RAII wrappers (`lock_guard`, `unique_lock`, `scoped_lock`) lock in the constructor and unlock in the destructor, so the lock is released on every exit path including exceptions. `scoped_lock` locks several mutexes together and avoids deadlock. Compile with `-pthread`.

@@ -1,6 +1,6 @@
 # `_7_StringsAndStringView.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::string` is a mutable, value-semantics string that owns its characters: copying it copies the text, and `==` compares content. `std::string_view` is a lightweight non-owning window (pointer plus length) over characters owned by someone else, which makes it ideal for read-only function parameters but dangerous if the owner dies first. Short strings are stored inside the string object itself (small string optimisation), so tiny strings need no heap allocation.

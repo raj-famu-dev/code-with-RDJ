@@ -1,5 +1,5 @@
 // Tags: #Cpp #ModernCpp #StringViewSpanRanges | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * std::string_view and std::span (non-owning views), the dangling-view trap,
  * and a std::ranges / std::views pipeline that is lazy, like a Java stream.

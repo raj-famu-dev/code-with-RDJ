@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #TransportLayer #UdpProtocol | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """UDP: the 8-byte header packed/unpacked with struct, the Internet checksum with
 the IPv4 pseudo-header computed and verified, a real loopback echo with timeouts,
 and the traps (datagram boundaries kept, truncation, no loss/reorder handling)."""

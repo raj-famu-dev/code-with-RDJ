@@ -1,6 +1,6 @@
 # `_2_IndexingSlicingBroadcasting.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Indexing and slicing pick out parts of an array; boolean masks and fancy indexing pick elements by condition or by a list of positions; broadcasting lets arrays of different shapes be combined without writing loops. The most dangerous detail is that a basic slice is a view onto the same memory, not a copy, so changing the slice changes the original. Mastering these four ideas is what lets you read and write real NumPy and pandas code.

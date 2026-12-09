@@ -1,6 +1,6 @@
 # `_3_Inheritance.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Inheritance lets a class reuse and specialise another class: `class Dog(Animal)`. You override a method by defining one with the same name, and call the parent's version with `super()`. Python also allows multiple inheritance, so it needs a rule for which class wins; that rule is the method resolution order (MRO), computed with the C3 algorithm.

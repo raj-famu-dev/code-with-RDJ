@@ -1,6 +1,6 @@
 # `_8_Decorators.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A decorator is a function that takes a function (or class) and returns a replacement, usually one that wraps the original with extra behaviour. The `@name` line above a definition is shorthand for `f = name(f)`. Because functions are ordinary objects in Python, decorators are used everywhere for timing, logging, caching, retries, access control and registration.

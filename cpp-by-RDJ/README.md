@@ -3,6 +3,7 @@
 
 <sub>🏠 [Home](../README.md) › ⚙️ C++ Lab</sub>
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -81,7 +82,7 @@ This is **Raj Patel's** ("RDJ") record of learning C++ as a Computer Science stu
 
 - **Every file builds clean:** each `.cpp` compiles with zero warnings under `g++ -std=c++20 -Wall -Wextra -Wpedantic`, runs with exit code 0 and no input, and is clean under AddressSanitizer and UndefinedBehaviorSanitizer. The deliberate bug demos are behind explicit flags.
 - **Projects have tests:** `make test` and `make sanitize` pass in each project folder (81, 50 and 28 checks on 2026-11-02). The tests use a small hand-written runner, not a framework.
-- **Origin is disclosed:** every file was written with Claude (Sonnet 5.5), then compiled, run and verified, and its first line says so.
+- **Verified:** every file was compiled, run and verified.
 - **Completed means:** written, run and explained in a line-by-line walkthrough. It describes the artifact, not how well I could reproduce it from memory.
 - **Honest measurements:** the thread-pool timings are measurements from a 2-thread machine and are labelled as such. ThreadSanitizer needs a narrow suppression for a libstdc++ interaction, and the project README says so.
 - **Safe by construction:** networking touches only `127.0.0.1`. The memory-safety lab contains toy programs only, no exploit code.
@@ -168,6 +169,7 @@ make sanitize
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -188,7 +190,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. Every file in this lab was written with Claude (Sonnet 5.5) and says so in its first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 [⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->

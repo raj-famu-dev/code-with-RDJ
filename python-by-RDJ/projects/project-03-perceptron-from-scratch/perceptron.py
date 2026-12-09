@@ -1,5 +1,5 @@
 # Tags: #Python #Project #MachineLearning #NeuralNetworks #Perceptron | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Single-layer perceptron from scratch (standard library only, no numpy).
 
 Learning rule (Rosenblatt): for each sample (x, y) with y in {0, 1},

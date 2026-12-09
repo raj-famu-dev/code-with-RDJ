@@ -1,6 +1,6 @@
 # `_4_LinearAlgebra.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Linear algebra is the maths of vectors (lists of numbers) and matrices (grids of numbers), and NumPy provides it directly: `dot` and `@` for multiplication, `.T` for transpose, `np.linalg.inv`, `solve` and `norm`. It matters because a neural network layer is nothing more than a matrix multiplication plus a bias followed by a simple function, so every model you will train or run is built from these operations. The file ends with a small worked example computed both by NumPy and by hand.

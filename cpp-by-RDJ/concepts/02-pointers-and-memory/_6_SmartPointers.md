@@ -1,6 +1,6 @@
 # `_6_SmartPointers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Smart pointers are small RAII objects that own heap memory and free it automatically. `std::unique_ptr` has exactly one owner and cannot be copied (only moved). `std::shared_ptr` allows several owners and frees the object when the last one goes away, tracked with a reference count. `std::weak_ptr` observes a shared object without owning it, which is how you break reference cycles. With these, modern C++ code almost never writes `new` or `delete`.

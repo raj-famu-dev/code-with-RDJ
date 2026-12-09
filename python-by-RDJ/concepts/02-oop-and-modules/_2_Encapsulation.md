@@ -1,6 +1,6 @@
 # `_2_Encapsulation.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Python has no `private` keyword. Instead it relies on naming conventions: a leading underscore means "internal, please do not touch", and a double leading underscore triggers name mangling to avoid accidental clashes in subclasses. When you need validation or computed values, `@property` lets you keep a plain attribute-style API (`obj.x`) while running code behind it.

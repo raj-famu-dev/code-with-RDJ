@@ -1,6 +1,6 @@
 # `dynamic_array.hpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `DynamicArray<T>` is a growable array built from nothing but raw memory: it asks `std::allocator<T>` for an uninitialised block, builds elements into it one at a time with `std::construct_at`, and doubles the block when it is full. That is exactly what `std::vector` (and Java's `ArrayList`) does underneath. Writing it yourself shows why `push_back` is "O(1) amortised", why a `noexcept` move constructor matters, and what the rule of five really protects.

@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #ApplicationLayer #DnsFundamentals | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Teaches DNS: the name hierarchy, record types, the real DNS wire format
 (header, question, resource records, name compression pointers) built and parsed
 with struct, and an in-memory iterative resolver with a TTL cache.

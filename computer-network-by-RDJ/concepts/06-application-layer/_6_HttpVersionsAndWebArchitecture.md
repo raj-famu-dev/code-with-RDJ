@@ -1,6 +1,6 @@
 # `_6_HttpVersionsAndWebArchitecture.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 HTTP has been revised several times to make pages load faster over the same Internet: HTTP/1.0 opened a new TCP connection for every object, HTTP/1.1 reused connections, HTTP/2 multiplexed many requests over one connection, and HTTP/3 moved the whole thing onto QUIC (over UDP) to avoid TCP's weaknesses. Around the protocol sits web architecture: proxies, load balancers and content delivery networks (CDNs) that cache and distribute traffic, and REST, the design style for web APIs.

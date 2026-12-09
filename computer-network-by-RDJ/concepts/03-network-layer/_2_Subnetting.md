@@ -1,6 +1,6 @@
 # `_2_Subnetting.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Subnetting splits one IP network into several smaller networks (subnets) by borrowing bits from the host part of the address and using them as extra network bits. It exists to match network size to real needs, reduce broadcast traffic, give each department or link its own network, and avoid wasting addresses.

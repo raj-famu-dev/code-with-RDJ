@@ -1,6 +1,6 @@
 # `_4_CsvFiles.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 CSV (comma-separated values) looks trivial but has quoting rules: fields containing commas, quotes or newlines are wrapped in double quotes, and a quote inside a field is doubled. The `csv` module implements those rules so you do not have to, with `reader`/`writer` working on lists and `DictReader`/`DictWriter` working on dictionaries keyed by the header row. Two classic traps are splitting lines yourself with `split(",")` and forgetting `newline=""` when opening the file.

@@ -1,6 +1,6 @@
 # `_8_TcpVsUdpAndModernTransport.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TCP and UDP are the two classic transport protocols: TCP gives a reliable, ordered byte stream at the cost of handshakes, delays and head-of-line blocking; UDP gives bare datagrams with almost no overhead and lets the application decide how much reliability it needs. Newer transports (SCTP and especially QUIC) try to combine the strengths of both.

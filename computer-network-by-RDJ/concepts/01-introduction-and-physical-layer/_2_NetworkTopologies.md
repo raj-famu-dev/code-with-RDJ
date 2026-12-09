@@ -1,6 +1,6 @@
 # `_2_NetworkTopologies.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A network topology is the arrangement of devices and links. The *physical* topology is how cables and devices are really laid out; the *logical* topology is how data flows (a physical star with a hub can behave as a logical bus). Topology decides cost, how easily the network grows, and what happens when something breaks.

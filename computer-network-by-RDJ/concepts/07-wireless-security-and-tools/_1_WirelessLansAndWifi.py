@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #Wireless #NetworkSecurity #WirelessLansWifi | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Wireless LANs and Wi-Fi (IEEE 802.11): BSS/ESS/AP architecture, free-space
 path loss for 2.4 vs 5 GHz, CSMA/CA with ACK, hidden and exposed terminals and
 RTS/CTS, frame-control decoding, why WEP is broken and what WPA2/WPA3 changed,
