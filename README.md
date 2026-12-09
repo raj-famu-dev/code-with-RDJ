@@ -1,3 +1,17 @@
+<!-- rdj:topbar:start -->
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=flat-square&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=flat-square&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<sub>🟢 Open to internships, co-op roles and collaboration · AI and software engineering</sub>
+
+</div>
+<!-- rdj:topbar:end -->
+
 <div align="center">
 
 <img src="assets/hero.svg" alt="code-with-RDJ: software engineering, then AI engineering, then security. Built in public." width="100%"/>
@@ -24,9 +38,27 @@
 [Method](#-how-i-learn) •
 [Integrity](#-integrity-what-is-mine-and-what-is-not) •
 [Recruiters](#-for-recruiters) •
-[Ethics](#-ethics)
+[Ethics](#-ethics) •
+[Connect](#-lets-connect)
 
 </div>
+
+<!-- rdj:toc:start -->
+<details>
+<summary><b>🧭 On this page</b> (click to expand)</summary>
+
+- [👤 About](#-about)
+- [📊 Snapshot](#-snapshot)
+- [🧭 Tracks](#-tracks)
+- [🎯 12-Month Targets](#-12-month-targets)
+- [🔬 How I Learn](#-how-i-learn)
+- [🧾 Integrity: What Is Mine and What Is Not](#-integrity-what-is-mine-and-what-is-not)
+- [💼 For Recruiters](#-for-recruiters)
+- [🔒 Ethics](#-ethics)
+- [📬 Let's Connect](#-lets-connect)
+
+</details>
+<!-- rdj:toc:end -->
 
 ---
 
@@ -71,7 +103,8 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 | 📖 **Intro to Java (textbook notes)** | [`Introduction-to-Programming-using-JAVA`](./Introduction-to-Programming-using-JAVA) | **Started.** Chapter-by-chapter study notes for *Introduction to Java Programming* (Liang). Chapter 1 done |
 | 🐍 **Python** | [`python-by-RDJ`](./python-by-RDJ) | **Core completed.** 5 modules (OOP, file I/O and JSON, sockets, NumPy/Pandas) and 3 projects, all run and tested. FastAPI is next and not started |
 | 🤖 **AI engineering** | [`ai-engineering-by-RDJ`](./ai-engineering-by-RDJ) | **Next.** Placeholder folder. Starts after Python and FastAPI |
-| 🎨 **Portfolio** | [`RDJ-Portfolio`](./RDJ-Portfolio) | **Live component.** An animated portfolio webpage: résumé, portrait, stats and the 12-month roadmap, with every claim sourced from this repo |
+| 🎨 **Portfolio** | [`RDJ-Portfolio`](./RDJ-Portfolio) | **Live component.** An interactive, dependency-free portfolio webpage: résumé, skills, experience, education, every lab in this repo with its honest status, the 12-month roadmap, a command palette and an in-page terminal |
+| 🪪 **I am RDJ** | [`I_am_RDJ`](./I_am_RDJ) | **Live component.** A one-screen identity page: the handle `RDJ` decodes into my full name, `RAJ PATEL`, with quick facts and one-click contact |
 | 🎙️ **Voice assistant** | [`Hey-JARVIS-by-RDJ`](./Hey-JARVIS-by-RDJ) | **Concept only.** A JARVIS-inspired (fictional, from Marvel) voice assistant. README defines the idea; no code yet |
 | 📚 **RAG study assistant** | [`RAG-Study-Assistant-by-RDJ`](./RAG-Study-Assistant-by-RDJ) | **Concept only.** Cited question answering over my own notes, with an evaluation set. Plan, dated milestones and board cards; no code yet |
 | 🛡️ **Security** | [`cybersecurity-by-RDJ`](./cybersecurity-by-RDJ) | **Queued.** Placeholder folder. Own systems and legal labs only |
@@ -134,7 +167,9 @@ A 60-second tour, in the order that is most useful:
 6. **Networking fundamentals:** [`computer-network-by-RDJ`](./computer-network-by-RDJ), especially [`03-network-layer`](./computer-network-by-RDJ/concepts/03-network-layer) (subnetting, routing and ICMP simulators) and [`04-transport-layer`](./computer-network-by-RDJ/concepts/04-transport-layer) (TCP state machine, congestion control, sockets on loopback).
 7. **How I think about correctness:** [`14-dsa-in-java`](./java-by-RDJ/concepts/14-dsa-in-java) builds each structure without the JDK collections, then checks it against the JDK class on thousands of seeded random operations.
 
-**Looking for:** AI engineering or software engineering internships and junior roles. **Based in:** Tallahassee, Florida. **Contact:** through my GitHub profile, [`raj-famu-dev`](https://github.com/raj-famu-dev), or on Instagram, [`@rdj_369`](https://instagram.com/rdj_369).
+**Looking for:** AI engineering or software engineering internships, co-op and junior roles. **Based in:** Tallahassee, Florida (open to remote or relocation).
+
+**Contact:** [raj2.patel@famu.edu](mailto:raj2.patel@famu.edu) · [LinkedIn](https://www.linkedin.com/in/raj-patel-44a8a33b4) · GitHub [`raj-famu-dev`](https://github.com/raj-famu-dev) · Instagram [`@rdj_369`](https://instagram.com/rdj_369). The fastest overview is the interactive [**portfolio**](./RDJ-Portfolio): résumé, skills, projects and an in-page terminal.
 
 ---
 
@@ -144,12 +179,41 @@ Security work is done **only** on systems I own, in legal training labs, and on 
 
 ---
 
-## 📜 License
-
-[MIT](./LICENSE) © 2026 Raj Patel (RDJ), `raj-famu-dev`
-
+<!-- rdj:footer:start -->
 <div align="center">
 
-*Evidence over claims. Updated 2026-11-03.*
+<img src="assets/connect.svg" alt="Let's build something together. Open to internships, co-op roles and collaboration. Email raj2.patel@famu.edu." width="100%"/>
+
+## 📬 Let's Connect
+
+I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=for-the-badge&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=for-the-badge&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<details>
+<summary><b>✉️ Not sure what to write? Click for a pre-filled email</b></summary>
+
+<br/>
+
+[💼 Internship or job opportunity](mailto:raj2.patel@famu.edu?subject=Opportunity%20for%20Raj%20Patel%20%28RDJ%29&body=Hi%20Raj%2C%0A%0AI%20came%20across%20your%20code-with-RDJ%20repository%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0ACompany%20%2F%20team%3A%0ARole%3A%0ABest%20way%20to%20reach%20me%3A%0A%0AThanks%21) · [🤝 Project collaboration](mailto:raj2.patel@famu.edu?subject=Let%27s%20build%20something%20together&body=Hi%20Raj%2C%0A%0AI%20have%20a%20project%20idea%20I%20think%20you%27d%20enjoy.%0A%0AWhat%20it%20is%3A%0AWhere%20you%20could%20help%3A%0A%0AThanks%21) · [💬 Feedback on this repo](mailto:raj2.patel@famu.edu?subject=Feedback%20on%20code-with-RDJ&body=Hi%20Raj%2C%0A%0AI%20was%20reading%20your%20repository%20and%20wanted%20to%20share%20some%20feedback.%0A%0APage%20%2F%20module%3A%0AFeedback%3A%0A%0AThanks%21) · [👋 Just saying hi](mailto:raj2.patel@famu.edu?subject=Hi%20Raj%21&body=Hi%20Raj%2C%0A%0AJust%20wanted%20to%20say%20hello.%0A)
+
+<sub>Each link opens your mail app with a subject and a short template, addressed to raj2.patel@famu.edu.</sub>
+
+</details>
+
+<sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
+
+<!-- rdj:keep:start -->
+<sub>Evidence over claims.</sub>
+<!-- rdj:keep:end -->
+
+[⬆ Back to top](#readme)
+
+**© 2026 Raj Patel (RDJ).** Released under the [MIT License](./LICENSE).
 
 </div>
+<!-- rdj:footer:end -->

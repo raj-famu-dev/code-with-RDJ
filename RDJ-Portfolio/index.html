@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Patel (RDJ) · Computer Science · Portfolio</title>
+<meta name="description" content="Portfolio of Raj Patel (RDJ): Computer Science student at Florida A&M University. Java, Spring Boot, Python, React and AWS. Open to internships and co-op roles.">
+<meta name="author" content="Raj Patel">
+<meta name="theme-color" content="#070b18">
+<meta property="og:title" content="Raj Patel (RDJ) · Portfolio">
+<meta property="og:description" content="Computer Science at Florida A&M University. Java, Spring Boot, Python, React, AWS. Open to internships and co-op roles.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1330'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3ERDJ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  /* apply saved theme before paint (storage may be blocked, so guard it) */
+  try { var t = localStorage.getItem("rdj-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#hero" aria-label="Raj Patel, back to top"><span class="dot" aria-hidden="true"></span><span>RDJ<span class="grad">.dev</span></span></a>
+    <nav class="links" id="navLinks" aria-label="Sections">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="palBtn" title="Command palette (Ctrl or Cmd + K)" aria-label="Open command palette"><span class="kbd" id="palKey">⌘K</span><span class="srch" aria-hidden="true">🔍</span></button>
+    <button class="icon-btn" id="themeBtn" title="Toggle light and dark theme" aria-label="Toggle theme">🌓</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="hero" aria-label="Introduction">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <p class="hello mono">&gt; hello, world. i'm</p>
+      <h1><span class="grad">Raj Patel</span></h1>
+      <p class="role"><span id="typed"></span><span class="cursor" aria-hidden="true"></span></p>
+      <p class="hero-sub">Computer Science undergraduate at Florida A&amp;M University with a software, database and cloud foundation. This page is my résumé, my skills and every lab in my public repository, with each status stated honestly.</p>
+      <div class="hero-facts" id="heroFacts"></div>
+      <div class="cta" id="heroCta"></div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span>scroll</div>
+  </section>
+
+  <section id="about">
+    <div class="sec-head reveal"><div class="eyebrow">01 · About</div><h2>Who I am, in numbers and in words</h2></div>
+    <div class="stats reveal" id="stats"></div>
+    <div class="about-grid" style="margin-top:22px">
+      <div class="card reveal"><h3 style="margin-top:0">Professional summary</h3><p id="summary" style="color:var(--muted)"></p>
+        <h3>Additional information</h3><ul class="checklist" id="additional"></ul></div>
+      <div class="reveal"><h3 style="margin-top:0">Highlights</h3><div id="highlights"></div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head reveal"><div class="eyebrow">02 · Skills</div><h2>Technical skills</h2><p class="lead">Filter by category or search. Pips show the level I list on my résumé.</p></div>
+    <div class="toolbar reveal" id="skillBar"></div>
+    <div class="skill-groups reveal" id="skillGroups"></div>
+    <p class="note" id="levelNote"></p>
+    <div class="also reveal"><h3>Also practiced in this repository</h3><p class="lead">Not on the résumé list, but backed by code you can open.</p><div class="grid g3" id="also"></div></div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head reveal"><div class="eyebrow">03 · Experience</div><h2>Professional experience</h2></div>
+    <div class="exp-wrap">
+      <div class="card reveal exp-head" id="expHead"></div>
+      <div class="timeline reveal" id="timeline"></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head reveal"><div class="eyebrow">04 · Projects</div><h2>What I've built</h2>
+      <p class="lead">Two shelves: projects from my résumé, and the labs in this repository with their real status.</p></div>
+    <div class="tabs reveal" role="tablist" aria-label="Project groups">
+      <button role="tab" id="tab-resume" aria-selected="true" aria-controls="projPanel" data-tab="resume">From my résumé</button>
+      <button role="tab" id="tab-repo" aria-selected="false" aria-controls="projPanel" data-tab="repo">In this repository</button>
+    </div>
+    <div class="toolbar reveal" id="projBar"></div>
+    <div class="callout reveal" id="projNote"></div>
+    <div class="proj-grid" id="projPanel" role="tabpanel" aria-live="polite"></div>
+    <div class="split reveal" id="split"></div>
+  </section>
+
+  <section id="education">
+    <div class="sec-head reveal"><div class="eyebrow">05 · Education</div><h2>Education and certifications</h2></div>
+    <div class="edu-grid">
+      <div class="card edu reveal" id="famu"></div>
+      <div class="card edu reveal" id="sheridan"></div>
+    </div>
+    <div class="grid g2 minor">
+      <div class="card reveal"><h3 style="margin-top:0">Certifications</h3><div class="minor" id="certs"></div></div>
+      <div class="card reveal"><h3 style="margin-top:0">Earlier schooling</h3><div class="minor" id="school"></div></div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="sec-head reveal"><div class="eyebrow">06 · Roadmap</div><h2>The next 12 months</h2><p class="lead" id="roadNote"></p></div>
+    <div class="road card reveal"><div class="ring" id="ring"></div><div class="rm-list" id="rmList"></div></div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head reveal"><div class="eyebrow">07 · Contact</div><h2>Let's build something together</h2>
+      <p class="lead">I'm looking for internships, co-op roles and entry-level software or AI engineering work. Open to remote or relocation, and eligible to work in Canada.</p></div>
+    <div class="contact-grid">
+      <div class="channels reveal" id="channels"></div>
+      <form class="card reveal" id="form" novalidate>
+        <div class="avail">Available for internships and co-op roles</div>
+        <div class="row"><label><span>Your name</span><input type="text" id="fName" autocomplete="name" required></label>
+          <label><span>Your email</span><input type="email" id="fEmail" autocomplete="email" required></label></div>
+        <label><span>What is this about?</span><select id="fTopic"><option>Internship or co-op opportunity</option><option>Full-time or junior role</option><option>Project collaboration</option><option>Feedback on my repository</option><option>Just saying hi</option></select></label>
+        <label><span>Message</span><textarea id="fMsg" placeholder="Tell me a little about the role or the idea..." required></textarea></label>
+        <button class="btn primary" type="submit">✉️ Open in my email app</button>
+        <p class="note">There is no server behind this form. It prepares an email to <span class="mono" id="formTo"></span> in your own mail app, and a copy goes to your clipboard.</p>
+      </form>
+    </div>
+  </section>
+  <noscript><section><div class="card"><h2>Contact</h2><p>This portfolio needs JavaScript. You can still reach me:
+    <a href="mailto:raj2.patel@famu.edu">raj2.patel@famu.edu</a> ·
+    <a href="https://www.linkedin.com/in/raj-patel-44a8a33b4">LinkedIn</a> ·
+    <a href="https://github.com/raj-famu-dev">GitHub</a> ·
+    <a href="https://instagram.com/rdj_369">Instagram @rdj_369</a></p></div></section></noscript>
+</main>
+
+<footer>
+  <div class="mono" style="color:var(--cyan)">&lt;/&gt; Raj Patel (RDJ) · Tallahassee, Florida</div>
+  <div class="row" id="footLinks"></div>
+  <small>Built by hand with plain HTML, CSS and JavaScript. No trackers, no cookies, no dependencies. Content lives in <span class="mono">js/data.js</span>.<br>
+  Press <span class="kbd">Ctrl or ⌘ + K</span> for the command palette or <span class="kbd">`</span> for the terminal. © 2026 Raj Patel (RDJ) · MIT License</small>
+</footer>
+
+<button id="termBtn" aria-label="Open terminal">&gt;_ terminal</button>
+<div id="term" role="dialog" aria-label="Interactive terminal">
+  <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>rdj@portfolio: ~</span><button class="x" id="termX" aria-label="Close terminal">✕</button></div>
+  <div id="termOut" aria-live="polite"></div>
+  <div class="term-in"><span class="t-prompt">$</span><input id="termIn" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command"></div>
+</div>
+<div id="pal" role="dialog" aria-label="Command palette"><div class="pal-box"><input id="palIn" type="text" placeholder="Jump to a section, open a link, run an action..." aria-label="Search commands" autocomplete="off"><div id="palList" role="listbox"></div></div></div>
+<div id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
