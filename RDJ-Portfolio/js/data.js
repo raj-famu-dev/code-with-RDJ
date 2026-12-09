@@ -16,6 +16,7 @@ window.RDJ = {
     repo: "https://github.com/raj-famu-dev/code-with-RDJ"
   },
   repoTree: "https://github.com/raj-famu-dev/code-with-RDJ/tree/main/",
+  projectsUrl: "https://github.com/raj-famu-dev/code-with-RDJ/tree/main/Projects-by-RDJ",
   roles: [
     "Computer Science student at Florida A&M University",
     "Java · Spring Boot · Microservices",
@@ -131,10 +132,10 @@ window.RDJ = {
     ]
   },
 
-  /* Résumé projects. These are NOT part of this repository, so there are no links. */
+  /* Résumé projects. Their code is NOT in this repository yet; each links to its card in Projects-by-RDJ. */
   resumeProjects: [
     {
-      title: "Spring Boot Microservices Suite", tags: ["Java", "Spring Boot", "Microservices", "REST APIs"],
+      title: "Spring Boot Microservices Suite", section: "project-6", tags: ["Java", "Spring Boot", "Microservices", "REST APIs"],
       stack: "Spring Boot · Eureka · Config Server · API Gateway · Feign",
       bullets: [
         "Developed CRUD and external API-based microservices using RestTemplate/WebClient",
@@ -143,7 +144,7 @@ window.RDJ = {
       ]
     },
     {
-      title: "AWS VPC Architecture", tags: ["AWS", "Cloud & DevOps", "Networking"],
+      title: "AWS VPC Architecture", section: "project-5", tags: ["AWS", "Cloud & DevOps", "Networking"],
       stack: "VPC · NAT Gateway · ALB · Auto Scaling · Bastion host",
       bullets: [
         "Designed public/private subnet-based infrastructure with NAT Gateway, ALB, Auto Scaling, and bastion host",
@@ -151,7 +152,7 @@ window.RDJ = {
       ]
     },
     {
-      title: "Student Management System", tags: ["Java", "Spring Boot", "Databases"],
+      title: "Student Management System", section: "project-3", tags: ["Java", "Spring Boot", "Databases"],
       stack: "Java · Spring Boot · Thymeleaf · H2 DB",
       bullets: [
         "Developed a CRUD-based web application for managing student records with filtering and validation",
@@ -160,7 +161,7 @@ window.RDJ = {
       ]
     },
     {
-      title: "Movie Explorer", tags: ["JavaScript", "React", "REST APIs"],
+      title: "Movie Explorer", section: "project-4", tags: ["JavaScript", "React", "REST APIs"],
       stack: "React.js · React Router · Context API",
       bullets: [
         "Built a responsive web app with React Router and Context API",
@@ -168,7 +169,7 @@ window.RDJ = {
       ]
     },
     {
-      title: "Calculator Application", tags: ["Java", "OOP"],
+      title: "Calculator Application", section: "project-1", tags: ["Java", "OOP"],
       stack: "JavaFX · Object-Oriented Programming",
       bullets: [
         "Designed and developed a fully functional GUI-based calculator using JavaFX and Object-Oriented Programming principles",
@@ -177,7 +178,7 @@ window.RDJ = {
       ]
     },
     {
-      title: "Facebook Login UI Clone", tags: ["JavaScript", "Front-end"],
+      title: "Facebook Login UI Clone", section: "project-2", tags: ["JavaScript", "Front-end"],
       stack: "HTML5 · CSS3 · Vanilla JavaScript",
       bullets: [
         "Created a responsive web interface mimicking Facebook's login page using HTML5, CSS3, and Vanilla JavaScript",

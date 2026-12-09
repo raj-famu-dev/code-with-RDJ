@@ -263,7 +263,7 @@
     if (more.length) det = h("details", null, h("summary", { text: isRepo ? "Details" : "What I did" }), h("ul", null, more.map(function (b) { return h("li", { text: b }); })));
     var foot = h("div", { class: "foot" });
     if (isRepo) { foot.appendChild(ext(D.repoTree + p.folder, "Open folder ↗")); foot.appendChild(h("span", { class: "mono", style: "color:var(--faint)", text: p.folder.split("/").pop() })); }
-    else foot.appendChild(h("span", { class: "tag", text: "Not in this repo. Ask me for a walkthrough." }));
+    else { foot.appendChild(ext(D.projectsUrl + "#" + p.section, "Projects by RDJ ↗")); foot.appendChild(h("span", { class: "tag", text: "Code not in this repo yet" })); }
     return h("article", { class: "card lift proj reveal in" },
       badges, h("h3", { text: p.title }), isRepo ? null : h("div", { class: "stack", text: p.stack }),
       isRepo ? h("p", { text: p.blurb }) : null,
