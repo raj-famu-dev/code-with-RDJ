@@ -40,12 +40,12 @@ window.RDJ = {
     { icon: "🛒", text: "Over 2 years of experience at Walmart Canada, demonstrating consistency, adaptability, and teamwork" },
     { icon: "🧱", text: "Built multiple real-world and academic projects using Java, Spring Boot, React, C# (.NET), and SQL" },
     { icon: "🔁", text: "Familiar with Agile development, software lifecycle principles, and Git-based collaboration" },
-    { icon: "📚", text: "Passionate about continuous learning and planning for Master's studies at a top university" },
-    { icon: "🤝", text: "Seeking internships, entry-level IT roles, and collaborative tech projects" }
+    { icon: "📚", text: "Passionate about continuous learning and planning for Master's studies in a top university" },
+    { icon: "🤝", text: "Seeking opportunities for internships, entry-level IT roles, and collaborative tech projects" }
   ],
 
   skills: {
-    categories: ["Languages", "Frameworks", "Cloud & DevOps", "Databases", "Tools & Practices"],
+    categories: ["Languages", "Frameworks", "Cloud & DevOps", "Databases", "Tools & Others"],
     items: [
       { name: "Java", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "java-by-RDJ" },
       { name: "Python", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "python-by-RDJ" },
@@ -66,12 +66,12 @@ window.RDJ = {
       { name: "MongoDB", cat: "Databases" },
       { name: "PostgreSQL", cat: "Databases" },
       { name: "Redis", cat: "Databases" },
-      { name: "Git", cat: "Tools & Practices" },
-      { name: "JIRA", cat: "Tools & Practices" },
-      { name: "Confluence", cat: "Tools & Practices" },
-      { name: "Agile / Scrum", cat: "Tools & Practices" },
-      { name: "REST APIs", cat: "Tools & Practices" },
-      { name: "Microservices", cat: "Tools & Practices" }
+      { name: "Git", cat: "Tools & Others" },
+      { name: "JIRA", cat: "Tools & Others" },
+      { name: "Confluence", cat: "Tools & Others" },
+      { name: "Agile / Scrum", cat: "Tools & Others" },
+      { name: "REST APIs", cat: "Tools & Others" },
+      { name: "Microservices", cat: "Tools & Others" }
     ],
     levelNote: "Levels (Expert, Proficient, Familiar) are my own ratings, as stated on my résumé.",
     alsoPracticed: [
@@ -310,7 +310,7 @@ window.RDJ = {
       school: "Sheridan College",
       place: "Mississauga, ON",
       degree: "Diploma in Computer Systems Technology – Information Systems Engineering",
-      period: "Apr 2022 – Apr 2025",
+      period: "2023 – 2025 · Apr 2022 – Apr 2025",
       gpa: "3.12",
       years: [
         {
