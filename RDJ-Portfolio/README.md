@@ -3,7 +3,7 @@
 
 <sub>🏠 [Home](../README.md) › 🎨 Portfolio</sub>
 
-[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](../My-Projects/)
+[![Explore projects by RDJ](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-Projects%20by%20RDJ-F472B6?style=flat-square&labelColor=0D1330)](../Projects-by-RDJ/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](./)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -171,6 +171,8 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 
 `Java` `Spring Boot` `Microservices` `REST APIs`
 
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-6)
+
 </details>
 
 <details>
@@ -180,6 +182,8 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 - Ensured secure deployment using NACLs and security groups
 
 `AWS` `Cloud & DevOps` `Networking`
+
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-5)
 
 </details>
 
@@ -192,6 +196,8 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 
 `Java` `Spring Boot` `Databases`
 
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-3)
+
 </details>
 
 <details>
@@ -201,6 +207,8 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 - Integrated external APIs for search and favorites features
 
 `JavaScript` `React` `REST APIs`
+
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-4)
 
 </details>
 
@@ -213,6 +221,8 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 
 `Java` `OOP`
 
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-1)
+
 </details>
 
 <details>
@@ -224,9 +234,11 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 
 `JavaScript` `Front-end`
 
+➡️ [Open this project in Projects by RDJ](../Projects-by-RDJ/README.md#project-2)
+
 </details>
 
-<sub>These six projects come from my résumé and are not stored in this repository, so they carry no link.</sub>
+<sub>These six projects come from my résumé. Each opens its card in [Projects by RDJ](../Projects-by-RDJ/README.md); their source code is not in this repository yet.</sub>
 
 ## 🗂️ In This Repository
 
@@ -489,7 +501,7 @@ RDJ-Portfolio/
 <summary><b>🧾 Honesty rules</b></summary>
 
 - **Statuses mirror the folder READMEs.** Completed, Spec only, Concept only and Queued mean exactly what they mean there.
-- **Résumé projects are labelled as such.** They are not stored in this repository, so they carry no link.
+- **Résumé projects are labelled as such.** They link to their cards in [Projects by RDJ](../Projects-by-RDJ/README.md); their source code is not in this repository yet.
 - **Skill levels are self-rated.** Expert, Proficient and Familiar are the levels on my résumé, and the page says so.
 - **No phone number.** Contact is by email, LinkedIn, GitHub or Instagram only.
 
@@ -506,7 +518,7 @@ RDJ-Portfolio/
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
-[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](../My-Projects/)
+[![Explore projects by RDJ](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-Projects%20by%20RDJ-F472B6?style=for-the-badge&labelColor=0D1330)](../Projects-by-RDJ/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](./)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
