@@ -1,3 +1,19 @@
+<!-- rdj:topbar:start -->
+<div align="center">
+
+<sub>🏠 [Home](../../../README.md) › [🧩 C Lab](../../README.md) › Projects › Project 02 · Hash Table C</sub>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=flat-square&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=flat-square&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<sub>🟢 Open to internships, co-op roles and collaboration · AI and software engineering</sub>
+
+</div>
+<!-- rdj:topbar:end -->
+
 <div align="center">
 
 # Project 02 — Hash Table in C
@@ -14,11 +30,26 @@
 [Goals](#-goals) •
 [Definition of Done](#-definition-of-done) •
 [Planned Files](#-planned-files) •
-[Status Note](#-status-note)
+[Status Note](#-status-note) •
+[Connect](#-lets-connect)
 
 ⬅ [Project 01](../project-01-grade-manager-c/) · [C Lab](../../README.md)
 
 </div>
+
+<!-- rdj:toc:start -->
+<details>
+<summary><b>🧭 On this page</b> (click to expand)</summary>
+
+- [📌 About](#-about)
+- [🎯 Goals](#-goals)
+- [✅ Definition of Done](#-definition-of-done)
+- [📂 Planned Files](#-planned-files)
+- [📝 Status Note](#-status-note)
+- [📬 Let's Connect](#-lets-connect)
+
+</details>
+<!-- rdj:toc:end -->
 
 ---
 
@@ -69,10 +100,41 @@ Starter only — README and definition of done written; no code. Depends on modu
 
 ---
 
+<!-- rdj:footer:start -->
 <div align="center">
 
-<sub>Built and owned by [Raj Patel (RDJ)](https://github.com/raj-famu-dev) — Computer Science @ **Florida A&M University** · Tallahassee, Florida · [Instagram @rdj_369](https://instagram.com/rdj_369)</sub>
+<img src="../../../assets/connect.svg" alt="Let's build something together. Open to internships, co-op roles and collaboration. Email raj2.patel@famu.edu." width="100%"/>
 
+## 📬 Let's Connect
+
+I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../../../RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=for-the-badge&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=for-the-badge&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<details>
+<summary><b>✉️ Not sure what to write? Click for a pre-filled email</b></summary>
+
+<br/>
+
+[💼 Internship or job opportunity](mailto:raj2.patel@famu.edu?subject=Opportunity%20for%20Raj%20Patel%20%28RDJ%29&body=Hi%20Raj%2C%0A%0AI%20came%20across%20your%20code-with-RDJ%20repository%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0ACompany%20%2F%20team%3A%0ARole%3A%0ABest%20way%20to%20reach%20me%3A%0A%0AThanks%21) · [🤝 Project collaboration](mailto:raj2.patel@famu.edu?subject=Let%27s%20build%20something%20together&body=Hi%20Raj%2C%0A%0AI%20have%20a%20project%20idea%20I%20think%20you%27d%20enjoy.%0A%0AWhat%20it%20is%3A%0AWhere%20you%20could%20help%3A%0A%0AThanks%21) · [💬 Feedback on this repo](mailto:raj2.patel@famu.edu?subject=Feedback%20on%20code-with-RDJ&body=Hi%20Raj%2C%0A%0AI%20was%20reading%20your%20repository%20and%20wanted%20to%20share%20some%20feedback.%0A%0APage%20%2F%20module%3A%0AFeedback%3A%0A%0AThanks%21) · [👋 Just saying hi](mailto:raj2.patel@famu.edu?subject=Hi%20Raj%21&body=Hi%20Raj%2C%0A%0AJust%20wanted%20to%20say%20hello.%0A)
+
+<sub>Each link opens your mail app with a subject and a short template, addressed to raj2.patel@famu.edu.</sub>
+
+</details>
+
+<sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
+
+<!-- rdj:keep:start -->
 [⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<!-- rdj:keep:end -->
+
+[⬆ Back to top](#readme)
+
+**© 2026 Raj Patel (RDJ).** Released under the [MIT License](../../../LICENSE).
 
 </div>
+<!-- rdj:footer:end -->

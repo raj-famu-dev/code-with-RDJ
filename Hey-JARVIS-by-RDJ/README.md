@@ -1,3 +1,19 @@
+<!-- rdj:topbar:start -->
+<div align="center">
+
+<sub>🏠 [Home](../README.md) › 🎙️ Hey-JARVIS</sub>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=flat-square&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=flat-square&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<sub>🟢 Open to internships, co-op roles and collaboration · AI and software engineering</sub>
+
+</div>
+<!-- rdj:topbar:end -->
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="Hey-JARVIS-by-RDJ: a voice waveform beside the wake phrase Hey, JARVIS" width="100%"/>
@@ -15,9 +31,36 @@
 
 ### *Say it. Understand it. Act on it. Measure it.*
 
-[About](#about) • [Goal](#the-goal) • [Review](#what-a-reviewer-can-verify) • [Interface](#interface-concept) • [Inspiration](#what-is-jarvis) • [Pipeline](#pipeline) • [Progress](#progress) • [Learn](#what-to-learn) • [Method](#method) • [Evidence](#evaluation-and-measured-results) • [Run It](#run-it-yourself) • [Roadmap](#roadmap-and-deadlines) • [Safety](#design-principles) • [Integrity](#integrity-and-naming) • [Structure](#structure) • [Log](#progress-log) • [Related Labs](#related-labs)
+[About](#about) • [Goal](#the-goal) • [Review](#what-a-reviewer-can-verify) • [Interface](#interface-concept) • [Inspiration](#what-is-jarvis) • [Pipeline](#pipeline) • [Progress](#progress) • [Learn](#what-to-learn) • [Method](#method) • [Evidence](#evaluation-and-measured-results) • [Run It](#run-it-yourself) • [Roadmap](#roadmap-and-deadlines) • [Safety](#design-principles) • [Integrity](#integrity-and-naming) • [Structure](#structure) • [Log](#progress-log) • [Related Labs](#related-labs) • [Connect](#-lets-connect)
 
 </div>
+
+<!-- rdj:toc:start -->
+<details>
+<summary><b>🧭 On this page</b> (click to expand)</summary>
+
+- [About](#about)
+- [The Goal](#the-goal)
+- [What a Reviewer Can Verify](#what-a-reviewer-can-verify)
+- [Interface Concept](#interface-concept)
+- [What Is JARVIS?](#what-is-jarvis)
+- [Pipeline](#pipeline)
+- [Progress](#progress)
+- [What to Learn](#what-to-learn)
+- [Method](#method)
+- [Evaluation and Measured Results](#evaluation-and-measured-results)
+- [Run It Yourself](#run-it-yourself)
+- [Roadmap and Deadlines](#roadmap-and-deadlines)
+- [Design Principles](#design-principles)
+- [Integrity and Naming](#integrity-and-naming)
+- [Structure](#structure)
+- [Progress Log](#progress-log)
+- [A Note to Whoever Is Reading This](#a-note-to-whoever-is-reading-this)
+- [Related Labs](#related-labs)
+- [📬 Let's Connect](#-lets-connect)
+
+</details>
+<!-- rdj:toc:end -->
 
 ---
 
@@ -295,18 +338,43 @@ If you are a recruiter, hiring manager or fellow engineer: thank you for taking 
 
 ---
 
+<!-- rdj:footer:start -->
 <div align="center">
 
-### Built and owned by Raj Patel (RDJ)
+<img src="../assets/connect.svg" alt="Let's build something together. Open to internships, co-op roles and collaboration. Email raj2.patel@famu.edu." width="100%"/>
 
-Computer Science undergraduate at Florida A&M University · Tallahassee, Florida
+## 📬 Let's Connect
 
-[GitHub: raj-famu-dev](https://github.com/raj-famu-dev) · [Instagram: @rdj_369](https://instagram.com/rdj_369)
+I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](../RDJ-Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
+[![GitHub](https://img.shields.io/badge/GitHub-raj--famu--dev-7C3AED?style=for-the-badge&labelColor=0D1330&logo=github&logoColor=22D3EE)](https://github.com/raj-famu-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj__369-7C3AED?style=for-the-badge&labelColor=0D1330&logo=instagram&logoColor=22D3EE)](https://instagram.com/rdj_369)
+
+<details>
+<summary><b>✉️ Not sure what to write? Click for a pre-filled email</b></summary>
+
+<br/>
+
+[💼 Internship or job opportunity](mailto:raj2.patel@famu.edu?subject=Opportunity%20for%20Raj%20Patel%20%28RDJ%29&body=Hi%20Raj%2C%0A%0AI%20came%20across%20your%20code-with-RDJ%20repository%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0ACompany%20%2F%20team%3A%0ARole%3A%0ABest%20way%20to%20reach%20me%3A%0A%0AThanks%21) · [🤝 Project collaboration](mailto:raj2.patel@famu.edu?subject=Let%27s%20build%20something%20together&body=Hi%20Raj%2C%0A%0AI%20have%20a%20project%20idea%20I%20think%20you%27d%20enjoy.%0A%0AWhat%20it%20is%3A%0AWhere%20you%20could%20help%3A%0A%0AThanks%21) · [💬 Feedback on this repo](mailto:raj2.patel@famu.edu?subject=Feedback%20on%20code-with-RDJ&body=Hi%20Raj%2C%0A%0AI%20was%20reading%20your%20repository%20and%20wanted%20to%20share%20some%20feedback.%0A%0APage%20%2F%20module%3A%0AFeedback%3A%0A%0AThanks%21) · [👋 Just saying hi](mailto:raj2.patel@famu.edu?subject=Hi%20Raj%21&body=Hi%20Raj%2C%0A%0AJust%20wanted%20to%20say%20hello.%0A)
+
+<sub>Each link opens your mail app with a subject and a short template, addressed to raj2.patel@famu.edu.</sub>
+
+</details>
+
+<sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
+
+<!-- rdj:keep:start -->
 <sub>Status: concept only — 0 of 5 stages implemented. Visuals are design mockups, not functioning software or measured results. Completion requires runnable code and documented evidence. JARVIS is fictional; this independent project is unaffiliated with Marvel, Disney or Robert Downey Jr. RDJ means Raj Patel.</sub>
 
-[Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Java Lab](../java-by-RDJ/README.md) · [Back to top](#hey-jarvis-by-rdj)
+[Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Java Lab](../java-by-RDJ/README.md)
+<!-- rdj:keep:end -->
 
-© 2026 Raj Patel (RDJ). Released under the [MIT License](./LICENSE).
+[⬆ Back to top](#readme)
+
+**© 2026 Raj Patel (RDJ).** Released under the [MIT License](./LICENSE).
 
 </div>
+<!-- rdj:footer:end -->

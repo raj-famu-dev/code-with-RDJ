@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I am RDJ → RAJ PATEL</title>
+<meta name="description" content="I am RDJ, short for Raj Patel. Computer Science at Florida A&M University. Open to internships and co-op roles.">
+<meta name="theme-color" content="#070b18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1330'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3ERDJ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main class="stage" id="stage">
+  <p class="kicker mono">&gt; whoami</p>
+  <h1 id="name" class="name" aria-label="I am RDJ, short for Raj Patel">
+    <span class="pre">I am</span>
+    <span class="word grad" id="word" aria-hidden="true">RDJ</span>
+  </h1>
+  <p class="sub" id="sub">RDJ is the handle I use for <b>Raj Patel</b>.</p>
+
+  <div class="controls">
+    <button class="flip" id="flip" type="button" aria-describedby="hint">
+      <span class="dot" aria-hidden="true"></span><span id="flipLabel">Reveal the full name</span>
+    </button>
+    <span class="hint mono" id="hint">click the name, or press Space</span>
+  </div>
+
+  <ul class="facts" aria-label="About me">
+    <li><i aria-hidden="true">🎓</i><span>Computer Science<br><small>Florida A&amp;M University</small></span></li>
+    <li><i aria-hidden="true">📍</i><span>Tallahassee, Florida<br><small>open to remote or relocation</small></span></li>
+    <li><i aria-hidden="true">🛠️</i><span>Java · Python · React · AWS<br><small>building toward AI engineering</small></span></li>
+    <li><i aria-hidden="true">🟢</i><span>Open to internships<br><small>and co-op roles</small></span></li>
+  </ul>
+
+  <nav class="links" aria-label="Contact">
+    <a class="btn primary" href="mailto:raj2.patel@famu.edu?subject=Hello%20Raj&amp;body=Hi%20Raj%2C%0A%0A">✉️ raj2.patel@famu.edu</a>
+    <a class="btn" href="https://www.linkedin.com/in/raj-patel-44a8a33b4" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+    <a class="btn" href="https://github.com/raj-famu-dev" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
+    <a class="btn" href="https://instagram.com/rdj_369" target="_blank" rel="noopener noreferrer">📸 @rdj_369</a>
+    <a class="btn" href="../RDJ-Portfolio/index.html">🎨 Full portfolio</a>
+  </nav>
+  <p class="foot mono">© 2026 Raj Patel (RDJ) · <a href="../README.md">code-with-RDJ</a></p>
+</main>
+<noscript><p style="text-align:center;color:#9aa6c7">I am RDJ, short for Raj Patel. <a href="mailto:raj2.patel@famu.edu">raj2.patel@famu.edu</a></p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
