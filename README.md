@@ -1,6 +1,7 @@
 <!-- rdj:topbar:start -->
 <div align="center">
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=flat-square&labelColor=0D1330)](My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=flat-square&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
@@ -105,6 +106,7 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 | 🤖 **AI engineering** | [`ai-engineering-by-RDJ`](./ai-engineering-by-RDJ) | **Next.** Placeholder folder. Starts after Python and FastAPI |
 | 🎨 **Portfolio** | [`RDJ-Portfolio`](./RDJ-Portfolio) | **Live component.** An interactive, dependency-free portfolio webpage: résumé, skills, experience, education, every lab in this repo with its honest status, the 12-month roadmap, a command palette and an in-page terminal |
 | 🪪 **I am RDJ** | [`I_am_RDJ`](./I_am_RDJ) | **Live component.** A one-screen identity page: the handle `RDJ` decodes into my full name, `RAJ PATEL`, with quick facts and one-click contact |
+| 🚀 **My Projects** | [`My-Projects`](./My-Projects) | **Live component.** The six projects from my résumé (Calculator, Facebook Login clone, Student Management System, Movie Explorer, AWS VPC, Spring Boot Microservices Suite), one animated card each. Their source code is not in this repository yet |
 | 🎙️ **Voice assistant** | [`Hey-JARVIS-by-RDJ`](./Hey-JARVIS-by-RDJ) | **Concept only.** A JARVIS-inspired (fictional, from Marvel) voice assistant. README defines the idea; no code yet |
 | 📚 **RAG study assistant** | [`RAG-Study-Assistant-by-RDJ`](./RAG-Study-Assistant-by-RDJ) | **Concept only.** Cited question answering over my own notes, with an evaluation set. Plan, dated milestones and board cards; no code yet |
 | 🛡️ **Security** | [`cybersecurity-by-RDJ`](./cybersecurity-by-RDJ) | **Queued.** Placeholder folder. Own systems and legal labs only |
@@ -187,6 +189,7 @@ Security work is done **only** on systems I own, in legal training labs, and on 
 
 I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M University** in Tallahassee, Florida, open to **software engineering and AI engineering internships, co-op roles and collaboration**. Pick whichever channel suits you:
 
+[![Explore my projects](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-My%20Projects-F472B6?style=for-the-badge&labelColor=0D1330)](My-Projects/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&labelColor=0D1330&logo=googlechrome&logoColor=22D3EE)](RDJ-Portfolio/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&labelColor=0D1330&logo=gmail&logoColor=22D3EE)](mailto:raj2.patel@famu.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1330&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/raj-patel-44a8a33b4)
