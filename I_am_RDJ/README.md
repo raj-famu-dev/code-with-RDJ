@@ -20,19 +20,26 @@
 
 <br/>
 
-![Type](https://img.shields.io/badge/Type-Interactive%20Web%20Component-7C3AED?style=for-the-badge)
-![Stack](https://img.shields.io/badge/Stack-HTML%20%2B%20CSS%20%2B%20JS-0EA5E9?style=for-the-badge)
-![Dependencies](https://img.shields.io/badge/Dependencies-0-22C55E?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Live%20Component-22C55E?style=for-the-badge)
+# RAJ PATEL
+
+**📍 Tallahassee, FL** · **✉️ [raj2.patel@famu.edu](mailto:raj2.patel@famu.edu)** · **💼 [LinkedIn](https://www.linkedin.com/in/raj-patel-44a8a33b4)** · **🐙 [GitHub](https://github.com/raj-famu-dev)** · **📸 [@rdj_369](https://instagram.com/rdj_369)**
+
+![Role](https://img.shields.io/badge/Seeking-Internships%20%26%20Co--op-22C55E?style=for-the-badge)
+![School](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge)
+![GPA](https://img.shields.io/badge/Spring%202026%20GPA-4.00-7C3AED?style=for-the-badge)
 ![Author](https://img.shields.io/badge/By-Raj%20Patel%20(RDJ)-22D3EE?style=for-the-badge)
 
-*RDJ is the handle. Raj Patel is the person.*
+*I am RDJ. RDJ is the handle; Raj Patel is the person. Open [`index.html`](./index.html) for the animated version of this résumé.*
 
-[Overview](#-overview) •
-[What It Does](#-what-it-does) •
-[Run It](#-run-it-locally) •
-[Customize](#-customize-it) •
-[Structure](#-structure) •
+[Summary](#-professional-summary) •
+[Skills](#-technical-skills) •
+[Experience](#-professional-experience) •
+[Projects](#-projects) •
+[Education](#-education) •
+[Certifications](#-certifications) •
+[Additional](#-additional-information) •
+[Highlights](#-highlights) •
+[Run It](#-run-the-page) •
 [Connect](#-lets-connect)
 
 </div>
@@ -41,11 +48,15 @@
 <details>
 <summary><b>🧭 On this page</b> (click to expand)</summary>
 
-- [🎯 Overview](#-overview)
-- [✨ What It Does](#-what-it-does)
-- [▶️ Run It Locally](#-run-it-locally)
-- [🛠️ Customize It](#-customize-it)
-- [📁 Structure](#-structure)
+- [📝 Professional Summary](#-professional-summary)
+- [🛠️ Technical Skills](#-technical-skills)
+- [💼 Professional Experience](#-professional-experience)
+- [🚀 Projects](#-projects)
+- [🎓 Education](#-education)
+- [📜 Certifications](#-certifications)
+- [📌 Additional Information](#-additional-information)
+- [⭐ Highlights](#-highlights)
+- [▶️ Run the Page](#-run-the-page)
 - [📬 Let's Connect](#-lets-connect)
 
 </details>
@@ -53,52 +64,225 @@
 
 ---
 
-## 🎯 Overview
+## 📝 Professional Summary
 
-`I_am_RDJ` is a one-screen identity page. It opens on **I am RDJ**, then the handle scrambles and decodes into my full name, **RAJ PATEL**. Click the name (or press `Space`) to flip between the two. It is the short version of who I am, and the first place to send someone who only has a minute; the full story lives in [`RDJ-Portfolio`](../RDJ-Portfolio).
+Disciplined and driven computer systems technology student with a solid foundation in software development, databases, and cloud infrastructure. Currently working in retail at Walmart Canada while actively building hands-on technical skills through academic projects in Java, Spring Boot, React, and AWS. Eager to gain real-world IT experience through internships or collaborative development projects. A long-term goal includes pursuing a master's degree at a top-tier university while contributing to impactful software solutions in the industry.
 
-## ✨ What It Does
+## 🛠️ Technical Skills
 
-| Feature | Detail |
+| Area | Skills |
 |---|---|
-| 🔤 **Decode animation** | `RDJ` scrambles through random glyphs and resolves, letter by letter, into `RAJ PATEL` |
-| 🖱️ **Flip on demand** | Click the name, press `Space` or `Enter`, or use the button to switch back and forth |
-| 🧊 **3D tilt** | The name leans toward your pointer on devices that have one |
-| 🌧️ **Glyph rain** | A quiet background of the letters `R A J P A T E L` drifting down |
-| 📇 **Quick facts** | Field of study, location, stack and availability at a glance |
-| 📬 **One-click contact** | Email, LinkedIn, GitHub, Instagram and the full portfolio |
-| ♿ **Accessible** | Screen readers get a fixed label, `prefers-reduced-motion` turns animation off, and everything works from the keyboard |
+| **Languages** | Java (Expert) · Python (Expert) · JavaScript (Proficient) · C++ (Proficient) · Ruby (Familiar) |
+| **Frameworks** | Spring Boot · Django · Node.js · React.js · Angular |
+| **Cloud & DevOps** | AWS (EC2, S3, Lambda) · Docker · Kubernetes · Jenkins · CI/CD |
+| **Databases** | MySQL · MongoDB · PostgreSQL · Redis |
+| **Tools & Others** | Git · JIRA · Confluence · Agile/Scrum · REST APIs · Microservices |
 
-## ▶️ Run It Locally
+## 💼 Professional Experience
 
-No install and no build step.
+### Retail Associate – Walmart Canada
+**Mississauga, ON** · *Oct 2022 – Present*
+
+Over the course of 2 years, served in multiple departments with diverse roles and responsibilities.
+
+<details open>
+<summary><b>Cashier</b> · <i>Oct 2022 – Jan 2023</i></summary>
+
+- Handled customer checkouts efficiently, including price overrides and refunds
+- Maintained excellent customer service during high-traffic periods
+- Ensured accuracy in handling cash, credit, and gift card transactions
+- Assisted with cart management and store cleanliness
+
+</details>
+
+<details>
+<summary><b>Unloading Team Associate</b> · <i>Jan 2023 – Apr 2023</i></summary>
+
+- Received and sorted daily shipments in the backroom
+- Scanned products using handheld terminal (PDT) for inventory logging
+- Maintained speed and accuracy under time-sensitive unloading operations
+- Coordinated with overnight team for efficient floor restocking
+
+</details>
+
+<details>
+<summary><b>General Merchandise Associate</b> · <i>Apr 2023 – Nov 2023</i></summary>
+
+- Stocked and replenished shelves in health & beauty, electronics, toys, and housewares
+- Maintained planogram compliance and aisle organization
+- Assisted customers in finding specific products and recommended alternatives
+- Conducted price label updates and inventory corrections using internal systems
+
+</details>
+
+<details>
+<summary><b>Overnight Associate</b> · <i>Nov 2023 – Present</i></summary>
+
+- Handled large-volume restocking and inventory checks during non-operational hours
+- Executed stock replenishment in multiple departments: grocery, apparel, hardware
+- Ensured shelf tagging, date checks, and product rotations
+- Maintained high standards of safety and cleanliness in accordance with SOP
+
+</details>
+
+## 🚀 Projects
+
+<details open>
+<summary><b>Calculator Application</b> · <i>JavaFX / OOP</i></summary>
+
+- Designed and developed a fully functional GUI-based calculator using JavaFX and Object-Oriented Programming principles
+- Implemented event-driven logic for basic arithmetic operations and error handling
+- Strengthened understanding of class structures, inheritance, exception handling, and Java UI development
+
+</details>
+
+<details>
+<summary><b>Facebook Login UI Clone</b> · <i>HTML, CSS, JavaScript</i></summary>
+
+- Created a responsive web interface mimicking Facebook's login page using HTML5, CSS3, and Vanilla JavaScript
+- Implemented form validation logic and styled components to replicate a real-world login experience
+- Enhanced front-end design skills and learned principles of responsive layout, DOM manipulation, and user input handling
+
+</details>
+
+<details>
+<summary><b>Student Management System</b> · <i>Java, Spring Boot, Thymeleaf, H2 DB</i></summary>
+
+- Developed a CRUD-based web application for managing student records with filtering and validation
+- Used Spring Boot, Thymeleaf, and H2 Database to simulate backend operations and MVC architecture
+- Strengthened backend development concepts like dependency injection, DTOs, JPA, and form binding
+
+</details>
+
+<details>
+<summary><b>Movie Explorer</b> · <i>React.js</i></summary>
+
+- Built a responsive web app with React Router and Context API
+- Integrated external APIs for search and favorites features
+
+</details>
+
+<details>
+<summary><b>AWS VPC Architecture</b></summary>
+
+- Designed public/private subnet-based infrastructure with NAT Gateway, ALB, Auto Scaling, and bastion host
+- Ensured secure deployment using NACLs and security groups
+
+</details>
+
+<details>
+<summary><b>Spring Boot Microservices Suite</b></summary>
+
+- Developed CRUD and external API-based microservices using RestTemplate/WebClient
+- Used Eureka, Config Server, API Gateway for distributed system communication
+- Implemented Saga pattern and Feign client for order/payment coordination
+
+</details>
+
+## 🎓 Education
+
+### Bachelor of Science in Computer Science
+**Florida A&M University, Tallahassee, FL** · *2026 – Present*
+College of Science and Technology · Major: Computer Science
+
+**Spring 2026 Academic Performance:** Term GPA **4.00** · Cumulative GPA **4.00** · 16 credit hours completed with all A grades
+
+| Course | Title | Credits | Grade |
+|---|---|:-:|:-:|
+| AST 1002 | Astronomy | 4.00 | **A** |
+| ENC 1101 | Freshman Communication Skills I | 3.00 | **A** |
+| ISC 1058 | Scientist Life Skills Course | 2.00 | **A** |
+| MAC 1105C | College Algebra | 4.00 | **A** |
+| SPC 2608 | Public Speaking | 3.00 | **A** |
+
+### Diploma in Computer Systems Technology – Information Systems Engineering
+**Sheridan College, Mississauga, ON** · *Apr 2022 – Apr 2025* · Cumulative GPA **3.12**
+
+<details open>
+<summary><b>Year 1 – Foundations</b> · <i>2022 – 2023</i></summary>
+
+- Completed introductory courses in Productivity Software (MS Word/Excel), Web Design, and Spreadsheet Power Use
+- Built strong programming fundamentals in Object-Oriented Programming (Java) and Computer Math
+- Explored basics of Web Development and Data Communication
+- Gained soft skills through Innovation and Technical Communication courses
+- Term GPA consistently above 3.5, maintaining Good Academic Standing
+
+</details>
+
+<details>
+<summary><b>Year 2 – Core Development & Systems</b> · <i>2023 – 2024</i></summary>
+
+- Advanced in Object-Oriented Programming II (Java) and Enterprise Java Development
+- Gained exposure to .NET Technologies using C#, Linux/UNIX OS, and System Administration
+- Developed UI/UX skills through Interactive User Design and Web Programming
+- Strengthened backend expertise in Database Design & Implementation, MongoDB, and SQL
+- Studied IT Project Management (PMP-based) and completed Cloud-Enabled Networks coursework
+- Maintained Good Standing across all terms with growing technical proficiency
+
+</details>
+
+<details>
+<summary><b>Year 3 – Specialization & Capstone</b> · <i>2024 – 2025</i></summary>
+
+- Focused on Mobile iOS Application Development and Hybrid Mobile Apps using industry tools
+- Developed capstone project covering software lifecycle, from planning to delivery
+- Enrolled in advanced subjects like Advanced Java Frameworks, Software Process Management, and Mobile Web App Development
+- Continued to refine skills in full-stack architecture and software project coordination
+- Achieved final diploma certification in Computer Programming (April 2025)
+
+</details>
+
+### Class 12 – Science Stream
+**Anand Niketan School, India** · *2017 – Passed*
+
+### Class 10 – Secondary Education
+**Anand Niketan School, India** · *2017 – Passed*
+
+## 📜 Certifications
+
+- React (Coursera)
+- Server-side Development with NodeJS, Express & MongoDB (Coursera)
+- Building Influence on LinkedIn – Sampark Sachdeva (Webinar)
+- Effective Business Communication – Vinee Ajmera (Webinar)
+
+## 📌 Additional Information
+
+- Participated in industry webinars on LinkedIn networking and business communication hosted by renowned professionals
+- Strong interpersonal and communication skills developed through front-line retail experience
+- Adaptable and quick learner – able to switch between technical, operational, and customer-facing environments
+- Interested in Cybersecurity, Software Engineering, and Cloud Infrastructure as long-term career paths
+- Open to relocation or remote roles for professional development opportunities
+- Eligible to work in Canada and actively seeking internship or co-op roles in software development
+
+## ⭐ Highlights
+
+- Completed 3-year diploma in Computer Programming with exposure to full-stack, mobile, and cloud-based systems
+- Over 2 years of experience at Walmart Canada, demonstrating consistency, adaptability, and teamwork
+- Built multiple real-world and academic projects using Java, Spring Boot, React, C# (.NET), and SQL
+- Familiar with Agile development, software lifecycle principles, and Git-based collaboration
+- Passionate about continuous learning and planning for Master's studies in a top university
+- Seeking opportunities for internships, entry-level IT roles, and collaborative tech projects
+
+## ▶️ Run the Page
+
+`index.html` is the animated version of this résumé: the handle **RDJ** decodes into **RAJ PATEL**, then the full résumé follows. No install and no build step.
 
 ```bash
-# Option 1: open the file directly
 open I_am_RDJ/index.html            # macOS
 xdg-open I_am_RDJ/index.html        # Linux
 start I_am_RDJ\index.html           # Windows
-
-# Option 2: serve it
-cd I_am_RDJ && python3 -m http.server 8000   # then visit http://localhost:8000
+# or serve it: cd I_am_RDJ && python3 -m http.server 8000
 ```
-
-## 🛠️ Customize It
-
-- **Change the two strings:** edit `SHORT` and `FULL` at the top of [`app.js`](./app.js).
-- **Change the facts and links:** edit the `facts` list and `links` nav in [`index.html`](./index.html).
-- **Change the glyph rain:** the letters come from the string `"RAJPATEL"` in `app.js`; replace it with any text.
-- **Publish it:** with GitHub Pages enabled for the repository, it is served at `/I_am_RDJ/`.
-
-## 📁 Structure
 
 ```text
 I_am_RDJ/
-├── index.html         the page
-├── style.css          theme, layout, motion rules
+├── index.html         animated identity page + full résumé
+├── style.css          theme, layout, print styles
 ├── app.js             decode animation, tilt, glyph rain
 └── assets/banner.svg  animated README banner
 ```
+
+Press `Ctrl` or `⌘` + `P` on the page for a clean, print-ready résumé.
 
 ---
 
@@ -131,7 +315,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Status: live component. Nothing on this page claims more than the rest of the repository does.</sub>
+<sub>Status: live component. Résumé content as of December 2026.</sub>
 
 [⬅ Back to the repository](../README.md) · [Portfolio](../RDJ-Portfolio/README.md) · [Java Lab](../java-by-RDJ/README.md)
 <!-- rdj:keep:end -->
