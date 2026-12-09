@@ -1,6 +1,6 @@
 # `_12_CongestionControlAndQos.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Congestion happens when more packets are offered to a router or link than it can forward, so queues grow, delay rises and packets are dropped; congestion control is the set of techniques that prevent or relieve this, and Quality of Service (QoS) makes sure important traffic gets the bandwidth, delay and loss it needs. They exist because retransmitting dropped packets adds more load and can drive a network into congestion collapse, where throughput falls even as offered load rises.

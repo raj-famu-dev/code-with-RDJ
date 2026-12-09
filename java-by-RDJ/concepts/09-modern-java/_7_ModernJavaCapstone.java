@@ -1,5 +1,5 @@
 // Tags: #Java #ModernJava #ModernJavaCapstone | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDate;

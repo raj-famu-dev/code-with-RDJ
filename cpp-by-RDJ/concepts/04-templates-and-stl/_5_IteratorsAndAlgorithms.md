@@ -1,6 +1,6 @@
 # `_5_IteratorsAndAlgorithms.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 An iterator is a small object that points into a container and can move. Algorithms such as `std::sort`, `std::find_if`, `std::transform` and `std::accumulate` work on ranges of iterators and know nothing about the container itself, so one algorithm works for many containers. C++20 `std::ranges` lets you pass the container directly and build lazy pipelines of views.

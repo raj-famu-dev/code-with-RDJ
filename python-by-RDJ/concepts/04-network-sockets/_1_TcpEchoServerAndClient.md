@@ -1,6 +1,6 @@
 # `_1_TcpEchoServerAndClient.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 TCP is the reliable, ordered, connection-based transport underneath HTTP, SSH and most internet services. A **server** creates a socket, binds it to an address and port, listens, and accepts connections; a **client** creates a socket and connects. After that both sides exchange **bytes** with `sendall()` and `recv()`. This file builds the smallest complete example, an echo server running in a background thread, entirely on the loopback address `127.0.0.1`, so nothing ever leaves your computer.

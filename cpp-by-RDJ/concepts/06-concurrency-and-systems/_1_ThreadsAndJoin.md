@@ -1,6 +1,6 @@
 # `_1_ThreadsAndJoin.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::thread` starts a new thread of execution running a function you give it. You must either `join()` it (wait for it to finish) or `detach()` it (let it run on its own) before the `std::thread` object is destroyed; otherwise the program calls `std::terminate`. Arguments are COPIED into the thread, so to share a variable by reference you must wrap it in `std::ref`. `std::jthread` (C++20) fixes the biggest pitfall by joining automatically and supporting cooperative cancellation. Compile with `-pthread`.

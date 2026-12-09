@@ -1,6 +1,6 @@
 # `_7_TcpCongestionControl.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Congestion control stops senders from collectively overloading the network. TCP has no help from the network: each sender keeps a congestion window (`cwnd`), probes upward gently until packets are lost, takes loss as a sign of congestion, and cuts its window; the result is the familiar sawtooth. This is separate from flow control, which protects the receiver.

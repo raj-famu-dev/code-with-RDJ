@@ -1,6 +1,6 @@
 # `_2_ReadingAndWritingText.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Python gives you several ways to read a text file (`read()`, `readline()`, `readlines()`, or looping over the file object) and to write one (`write()`, `writelines()`, `print(file=...)`). They differ in how much memory they use and in one crucial detail: **Python never adds or removes newline characters for you** when you read or write lines. Knowing which method to use, and where the `\n` goes, is the difference between clean data and subtly broken files.

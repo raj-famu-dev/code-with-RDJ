@@ -1,6 +1,6 @@
 # `_1_HelloWorldAndCompilation.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A C++ program is built from one or more translation units: a `.cpp` file after the preprocessor has pasted in every `#include`. Unlike Java, there is no virtual machine and no `.class` file: `g++` turns your source into native machine code in three steps (preprocess, compile, link) and gives you an executable that the operating system runs directly. Execution starts at the global function `main`, which returns an `int` exit code.

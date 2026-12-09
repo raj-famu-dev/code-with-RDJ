@@ -1,6 +1,6 @@
 # `_3_AtomicsAndMemoryOrder.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::atomic<T>` makes reads, writes and read-modify-write operations on a single variable indivisible, so many threads can use a counter or flag without a mutex and without a data race. `compare_exchange` is the building block for lock-free updates: "set this to NEW only if it is still OLD". Memory orders control how other memory operations are ordered around an atomic: `relaxed` guarantees only atomicity, while `release`/`acquire` pairs let one thread safely publish data to another. Compile with `-pthread`.

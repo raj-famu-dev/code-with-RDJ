@@ -1,6 +1,6 @@
 # `_7_EmailSmtpPop3Imap.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Electronic mail is a store-and-forward system: your mail program hands a message to a mail server, servers pass it on to the recipient's server, and the recipient later fetches it from a mailbox. It is built from three protocol roles: SMTP to push mail between machines, a message format (RFC 5322 headers plus MIME for attachments and non-ASCII text), and POP3 or IMAP so users can read their mailbox. Mail is asynchronous: the recipient does not have to be online when you send.

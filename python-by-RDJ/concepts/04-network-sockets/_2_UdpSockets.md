@@ -1,6 +1,6 @@
 # `_2_UdpSockets.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 UDP is the "fire and forget" transport: there is no connection, each `sendto()` sends one self-contained **datagram** to an address, and each `recvfrom()` returns exactly one datagram along with the sender's address. Unlike TCP's byte stream, UDP preserves message boundaries, but it gives no promise of delivery, ordering or duplicate protection. It is used for DNS, games, video and anything where speed matters more than perfect delivery. All code here runs on loopback only.

@@ -1,5 +1,5 @@
 # Tags: #Python #Project #JavaToPython #GradeManager | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Student Grade Manager: a Python port of project-04 (StudentGradeManager.java).
 
 The core (Student, GradeBook, parse_score, format_* helpers) is pure and has no

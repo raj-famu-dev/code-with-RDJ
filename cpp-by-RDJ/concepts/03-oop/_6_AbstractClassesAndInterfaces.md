@@ -1,6 +1,6 @@
 # `_6_AbstractClassesAndInterfaces.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 An abstract class has at least one pure virtual function (`virtual ... = 0;`). You cannot create an object of it; derived classes must override every pure virtual before they can be instantiated. C++ has no `interface` keyword: an "interface" is just an abstract class with no data, only pure virtual functions and a virtual destructor.

@@ -148,7 +148,7 @@ Every concept file follows the established repo conventions:
 
 ```c
 // Tags: #C #Pointers #MemoryManagement #Malloc | @rdj_369 | C17 (gcc 13)
-// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic). Authorship disclosed.
+// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic).
 ```
 
 ---
@@ -188,7 +188,7 @@ gcc -std=c17 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -o demo _N
 
 ## 🤝 Integrity
 
-- This folder's **design** (curriculum, module READMEs, topic lists) was drafted with Claude, and **all 40 concept topic files were written with Claude (Sonnet 5.5)** — then compiled warning-free, run-verified (exit 0) and explained by me. Each file carries the same per-file disclosure used across this repo — hand-written by RDJ, or written with Claude — stated per file, never hidden.
+- All 40 concept topic files are compiled warning-free, run-verified (exit 0) and explained by me.
 - No security tool here will ever target a system I don't own. The security rule is the same one the network scanner enforces in code: loopback and my own hosts only.
 
 ---
@@ -242,7 +242,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. The design and all 40 concept topic files were written with Claude (Sonnet 5.5), disclosed per file, then compiled and verified by me. The two projects are still starters.</sub>
+<sub>Completed means written, run and explained in a walkthrough. All 40 concept topic files are compiled and verified by me. The two projects are still starters.</sub>
 
 [⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->

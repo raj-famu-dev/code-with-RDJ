@@ -1,6 +1,6 @@
 # `_7_DistanceVectorRouting.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 In distance-vector routing each router keeps a table of the best known distance to every destination and periodically sends that table (its "vector") to its direct neighbours; each router then recomputes its own table with the Bellman-Ford equation. It is simple and needs no global map, which is why RIP uses it, but it converges slowly and suffers from the count-to-infinity problem.

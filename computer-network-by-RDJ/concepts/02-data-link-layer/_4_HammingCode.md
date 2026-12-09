@@ -1,6 +1,6 @@
 # `_4_HammingCode.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A Hamming code is an error-correcting code: it adds just enough parity bits to a data word that the receiver can compute which single bit is wrong and flip it back, with no retransmission. It matters where retransmission is impossible or costly, such as memory (ECC RAM), satellite and storage.

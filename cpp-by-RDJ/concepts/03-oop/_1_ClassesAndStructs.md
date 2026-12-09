@@ -1,6 +1,6 @@
 # `_1_ClassesAndStructs.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A C++ `class` and a C++ `struct` are the same thing except for one default: members of a `struct` are `public` unless you say otherwise, members of a `class` are `private`. Everything else (methods, constructors, inheritance, templates) works identically for both.

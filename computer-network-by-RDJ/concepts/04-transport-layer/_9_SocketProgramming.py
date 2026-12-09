@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #TransportLayer #SocketProgramming | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """BSD socket programming with TCP: socket/bind/listen/accept/connect/send/recv/close,
 the partial-recv trap, length-prefixed framing, a threaded multi-client echo server
 with timeouts and clean shutdown, and a selectors-based single-thread server.

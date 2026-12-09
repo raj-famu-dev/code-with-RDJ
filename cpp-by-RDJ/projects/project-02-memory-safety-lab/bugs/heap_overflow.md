@@ -1,6 +1,6 @@
 # `heap_overflow.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A heap buffer overflow writes (or reads) past the end of a `new`-allocated block. The extra bytes belong to whatever sits next to the block, so the program corrupts memory it does not own. C++ arrays and raw blocks carry no length, so nothing stops the loop.

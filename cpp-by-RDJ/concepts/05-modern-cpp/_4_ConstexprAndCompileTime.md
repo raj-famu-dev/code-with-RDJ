@@ -1,6 +1,6 @@
 # `_4_ConstexprAndCompileTime.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `constexpr` marks functions and variables that the compiler may evaluate at compile time, so the answer is baked into the executable. `consteval` forces compile-time evaluation, and `static_assert` makes the compiler check a condition and refuse to build when it fails. You can build whole lookup tables (squares, primes, a CRC checksum table) at compile time, which means zero start-up cost and bugs caught before the program ever runs.

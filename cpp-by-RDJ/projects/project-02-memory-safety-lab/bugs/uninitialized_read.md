@@ -1,6 +1,6 @@
 # `uninitialized_read.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Reading a variable or heap block before giving it a value gives an indeterminate result: whatever bytes happened to be there. The program may behave differently on each run, and branching on that value is undefined behaviour. This is the one bug class in this lab that **AddressSanitizer and UndefinedBehaviorSanitizer do not report**: the memory is valid and owned, it just was never initialised.

@@ -1,6 +1,6 @@
 # `_7_RuleOfThreeFiveZero.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 If a class owns a resource such as heap memory, the compiler-generated copy simply copies the pointer, so two objects believe they own the same block and both free it. The Rule of Three says: if you write a destructor, copy constructor or copy assignment, you almost certainly need all three. The Rule of Five adds move construction and move assignment (to steal resources instead of copying). The Rule of Zero says the best classes need none of them: hold `std::string`, `std::vector` and smart pointers and let the compiler-generated members do the right thing.

@@ -1,6 +1,6 @@
 # `_8_StatisticsBasics.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Descriptive statistics summarise a pile of numbers with a few values: the mean and median (the centre), the variance and standard deviation (the spread), and correlation (how two variables move together). This file computes each one by hand with plain Python first and then with NumPy, so you can see that the library functions are just formulas, and attaches a plain-English meaning to each.

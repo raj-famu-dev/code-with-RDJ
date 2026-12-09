@@ -1,6 +1,6 @@
 # `_3_StackVsHeap.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Local variables live on the stack: they are created when execution reaches them and destroyed automatically, in reverse order, when the block ends. Objects created with `new` live on the heap: they stay alive until you explicitly `delete` them, whatever the scope. The stack is fast and tiny; the heap is flexible but you are responsible for freeing. Java hides this choice (all objects are on the heap, the GC frees them); C++ makes you decide.

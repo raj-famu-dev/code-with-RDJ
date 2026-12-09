@@ -1,6 +1,6 @@
 # `_1_DataLinkLayerAndFraming.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The data link layer (layer 2) moves frames between two machines that are directly connected by one link or one shared medium. Its first job is framing: the physical layer delivers an unstructured stream of bits, so the data link layer must wrap each packet in a frame with clear start and end boundaries that the receiver can find even when the data itself looks like a boundary marker.

@@ -1,6 +1,6 @@
 # `_3_Encapsulation.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Encapsulation means hiding a class's data behind a small public interface so the class can guarantee its own rules (its invariants). If outside code can modify the data directly, the invariant is only a hope; if only member functions can, the class can enforce it.

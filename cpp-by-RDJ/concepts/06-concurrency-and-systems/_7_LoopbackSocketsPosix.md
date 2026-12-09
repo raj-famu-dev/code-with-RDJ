@@ -1,6 +1,6 @@
 # `_7_LoopbackSocketsPosix.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A socket is an operating-system handle for network communication. With POSIX sockets you create one with `socket()`, a server then `bind`s, `listen`s and `accept`s, and a client `connect`s; both sides use `send` / `recv` and finally `close`. TCP is a stream of bytes, not a series of messages, so you need loops for partial reads and writes. This file runs a TCP echo server and client in one process on 127.0.0.1 only (the loopback interface; nothing leaves your machine), using port 0 so the OS picks a free port. Compile with `-pthread`.

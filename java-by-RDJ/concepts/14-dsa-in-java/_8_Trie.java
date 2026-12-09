@@ -1,5 +1,5 @@
 // Tags: #Java #DSA #DataStructures #Trie | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.util.HashSet;
 import java.util.Random;
 import java.util.Set;

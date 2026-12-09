@@ -1,6 +1,6 @@
 # `_8_DataCenterCloudAndSdn.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Data-center networks connect thousands of servers inside one facility, cloud networks give each customer a virtual private slice of such a network, and software-defined networking (SDN) separates the brains of the network (control plane) from the forwarding hardware (data plane) so it can be programmed centrally. Together they explain how modern web services, clouds and large machine-learning clusters are wired and managed.

@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #stackoverflowarray | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // DELIBERATE BUG (toy program, own memory only): stack buffer overflow from an off-by-one loop.
 // A local array of 4 ints is filled with "i <= count" instead of "i < count", so index 4 is written.

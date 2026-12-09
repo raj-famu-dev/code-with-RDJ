@@ -1,6 +1,6 @@
 # `_2_ParityAndChecksum.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Error detection adds redundant bits so the receiver can tell whether a frame was damaged in transit. Parity bits, two-dimensional parity and the Internet checksum are the simple schemes; they are cheap but each misses some error patterns, which is why links use a CRC instead.

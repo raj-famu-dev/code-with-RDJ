@@ -1,6 +1,6 @@
 # `_11_NatAndPat.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Network Address Translation (NAT) lets many hosts that use private IP addresses share one or a few public addresses: a border router rewrites the source address (and, with PAT, the port) of outgoing packets and reverses the rewrite for replies. It was invented to stretch the exhausted IPv4 address space and to let a site renumber without touching internal hosts.

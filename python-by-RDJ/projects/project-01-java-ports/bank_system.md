@@ -1,6 +1,6 @@
 # `bank_system.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A small banking model: customers own several accounts, an abstract `Account` has `SavingsAccount` (interest) and `CheckingAccount` (overdraft limit and monthly fee) subclasses, and every deposit, withdrawal and transfer is recorded as a transaction. Failures are reported with a custom exception hierarchy, and a transfer is all-or-nothing: if it fails for any reason, both balances (and both histories) are exactly as they were. Money is stored as whole cents in an `int`, never as a `float`.

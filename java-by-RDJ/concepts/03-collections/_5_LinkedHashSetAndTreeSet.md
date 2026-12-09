@@ -1,6 +1,6 @@
 # `_5_LinkedHashSetAndTreeSet.java`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Three sets, three ordering promises: `HashSet` (none), `LinkedHashSet` (insertion order), `TreeSet` (sorted).

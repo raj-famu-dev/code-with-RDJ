@@ -1,6 +1,6 @@
 # `_1_NetworkLayerServicesAndIpv4Addressing.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The network layer (layer 3) moves packets from a source host to a destination host across many networks, using a logical address (the IP address) that is independent of the physical hardware. It exists because the data link layer only delivers frames within one local network; something has to choose a path across the whole internet.

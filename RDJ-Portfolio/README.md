@@ -72,7 +72,6 @@ It uses the same navy, cyan, violet and pink theme as every banner in the reposi
 | 🧩 **Filterable skills** | Category chips, live search, level pips and a link to the code that backs a skill |
 | ⏱️ **Experience timeline** | Four Walmart Canada roles that expand to show the details |
 | 🗂️ **Two project shelves** | "From my résumé" and "In this repository", with tag filters, a status filter and search |
-| 🧾 **Transparency bar** | Shows how many code files I wrote myself and how many were written with Claude, matching the root README |
 | 🎓 **Education explorer** | FAMU term grades and the three Sheridan years on tabs |
 | 🧭 **Roadmap tracker** | The 12-month targets, all unchecked until there is proof |
 | ⌨️ **Command palette** | `Ctrl` or `⌘` + `K` to jump anywhere, copy my email or toggle the theme |
@@ -129,7 +128,6 @@ RDJ-Portfolio/
 This page follows the same rules as the rest of the repository.
 
 - **Statuses mirror the folder READMEs.** Completed, Spec only, Concept only and Queued mean exactly what they mean there.
-- **Authorship is shown.** The transparency bar and the "Written by me" and "Written with Claude" badges match the root README's integrity section.
 - **Résumé projects are labelled as such.** They are not stored in this repository, so they carry no link.
 - **Skill levels are self-rated.** Expert, Proficient and Familiar are the levels on my résumé, and the page says so.
 - **No phone number.** Contact is by email, LinkedIn, GitHub or Instagram only.

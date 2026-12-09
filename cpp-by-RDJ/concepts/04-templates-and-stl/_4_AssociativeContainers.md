@@ -1,6 +1,6 @@
 # `_4_AssociativeContainers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Associative containers look things up by key instead of by position. The ordered family (`std::map`, `std::set`, `std::multimap`) keeps keys sorted in a balanced tree: O(log n) operations and sorted iteration. The unordered family (`std::unordered_map`, `std::unordered_set`) hashes keys into buckets: average O(1) lookups and no order.

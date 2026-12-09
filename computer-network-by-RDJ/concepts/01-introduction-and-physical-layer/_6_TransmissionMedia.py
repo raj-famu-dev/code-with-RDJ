@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #PhysicalLayer #TransmissionMedia | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Transmission media: guided (twisted pair, coax, fibre) vs unguided (radio,
 microwave, infrared), attenuation in decibels, why twisting cancels noise (EMI),
 and wavelength from frequency. Implements the 'transmission media' syllabus topic."""

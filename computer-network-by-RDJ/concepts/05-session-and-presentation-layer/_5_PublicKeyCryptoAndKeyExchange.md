@@ -1,6 +1,6 @@
 # `_5_PublicKeyCryptoAndKeyExchange.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Public-key (asymmetric) cryptography solves the key-distribution problem: two people who have never met can agree on a secret, or send each other encrypted messages, using keys that can be published safely. Diffie-Hellman (DH) lets two parties compute a shared secret over an open channel; RSA lets anyone encrypt with a public key so only the private-key owner can decrypt (and the reverse for signatures). Both rely on maths that is easy in one direction and believed hard in the other.

@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #ThreadPool #Concurrency #Demo | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // Demo of ThreadPool, ending with a parallel word count over generated in-memory text (no files).
 //   usage: ./main [word_count]       (default 2,000,000 words; smaller is faster under sanitizers)

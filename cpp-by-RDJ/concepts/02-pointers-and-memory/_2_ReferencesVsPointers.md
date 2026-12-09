@@ -1,6 +1,6 @@
 # `_2_ReferencesVsPointers.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A reference is an alias for an existing object: it must be bound when created, can never be null, and can never be re-bound to a different object. A pointer is a separate variable that can be null and can be reassigned. Use a reference when the object is required and fixed, and a pointer (or `std::optional`) when "nothing" is a valid answer or the target changes.

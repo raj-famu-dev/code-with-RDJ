@@ -1,6 +1,6 @@
 # `_4_HttpWithStdlibAndRequests.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 HTTP is a text protocol on top of TCP: a client sends a request (method, path, headers, optional body) and the server answers with a status code, headers and a body, very often JSON. This file starts a tiny JSON API on loopback using `http.server.ThreadingHTTPServer`, then calls it two ways: `urllib` from the standard library and the popular third-party `requests` library. You see status codes, headers, JSON, POST bodies, error handling and timeouts without touching the internet.

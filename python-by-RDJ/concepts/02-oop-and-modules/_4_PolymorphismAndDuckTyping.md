@@ -1,6 +1,6 @@
 # `_4_PolymorphismAndDuckTyping.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Duck typing means Python cares about what an object can DO, not what class it is: if it has a `speak()` method, you can call `speak()`. Polymorphism therefore does not require a shared base class or interface. `typing.Protocol` adds optional, checkable structure on top: you describe the methods you need, and a type checker verifies any object that has them, again without inheritance.

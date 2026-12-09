@@ -1,6 +1,6 @@
 # `_7_ModernClassFeatures.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Modern C++ gives you small, explicit tools for writing classes: `= default` asks the compiler to generate a special member, `= delete` forbids an operation, a defaulted `operator<=>` generates all six comparison operators, designated initializers name the fields you set, `enum class` gives scoped, type-safe enums, `using` makes readable aliases (including templates), and attributes such as `[[nodiscard]]` and `[[deprecated]]` add compiler-checked intent. Each one removes a class of boilerplate or a class of bug.

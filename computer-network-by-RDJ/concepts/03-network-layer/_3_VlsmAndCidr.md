@@ -1,6 +1,6 @@
 # `_3_VlsmAndCidr.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 VLSM (Variable Length Subnet Masking) lets you carve one address block into subnets of different sizes, and CIDR (Classless Inter-Domain Routing) drops the A/B/C class boundaries so any prefix length /0 to /32 is allowed. Together they stop address waste and, through aggregation (supernetting), keep the global routing table small.

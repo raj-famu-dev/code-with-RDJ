@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #Wireless #NetworkSecurity #DataCenterCloudSdn | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Data-center, cloud and SDN networking: three-tier vs leaf-spine vs fat-tree
 topologies with link/path counts verified by graph search, cloud VPC subnets and
 security groups, L4 vs L7 load balancing with a round-robin vs least-connections

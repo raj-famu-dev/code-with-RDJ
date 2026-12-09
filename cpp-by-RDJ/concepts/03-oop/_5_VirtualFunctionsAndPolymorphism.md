@@ -1,6 +1,6 @@
 # `_5_VirtualFunctionsAndPolymorphism.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A `virtual` function is chosen at run time based on the real type of the object, not the type of the pointer or reference used to reach it. That is polymorphism: one `Shape&` can be a square, a circle or anything else derived from it, and `area()` does the right thing.

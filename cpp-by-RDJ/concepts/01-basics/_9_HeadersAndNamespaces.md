@@ -1,6 +1,6 @@
 # `_9_HeadersAndNamespaces.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A declaration tells the compiler a name exists and what its type is; a definition actually creates the function or variable. C++ lets you declare something many times but requires exactly one definition (the One Definition Rule, ODR), which is why large programs split declarations into `.h` header files and definitions into `.cpp` files. Namespaces group names so that two libraries can both have a function called `name` without clashing.

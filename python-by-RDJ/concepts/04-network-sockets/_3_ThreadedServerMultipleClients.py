@@ -1,5 +1,5 @@
 # Tags: #Python #Networking #Sockets #ThreadedServerMultipleClients | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Teaches a thread-per-client TCP server: handle several clients at once,
 a thread-safe counter (and the race it prevents), and a clean shutdown.
 Loopback only (127.0.0.1), port 0, timeouts everywhere, all threads joined.

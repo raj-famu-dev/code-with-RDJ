@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #ThreadPool #Concurrency #Tests | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // Hand-rolled test runner (no framework) for ThreadPool. Covers: every task runs exactly once, results come
 // back in submission order through the futures, exceptions propagate, shutdown with pending tasks drains them

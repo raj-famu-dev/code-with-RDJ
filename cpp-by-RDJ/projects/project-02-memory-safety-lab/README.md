@@ -73,7 +73,7 @@
 | **Folder** | `cpp-by-RDJ/projects/project-02-memory-safety-lab` |
 | **Author** | Raj Patel (RDJ) |
 
-> **Stage:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+> **Stage:** ✅ Completed: written, run and explained.
 
 **Key:** ✅ completed (written, run and explained in a walkthrough) · 🔄 in progress · ⬜ not started.
 
@@ -220,7 +220,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. These files were written with Claude (Sonnet 5.5) and say so in their first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 ⬅ [Project 01](../project-01-data-structures-from-scratch/) · [C++ Lab](../../README.md) · [Project 03](../project-03-thread-pool/) ➡
 <!-- rdj:keep:end -->

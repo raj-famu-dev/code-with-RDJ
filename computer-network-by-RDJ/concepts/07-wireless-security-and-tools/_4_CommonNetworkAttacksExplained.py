@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #Wireless #NetworkSecurity #CommonNetworkAttacksExplained | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Common network attacks explained for DEFENDERS: a taxonomy, then three
 in-memory simulations each shown with its defence (SYN backlog + SYN cookies,
 ARP cache poisoning + static entry / DAI-style validation, a token-bucket rate

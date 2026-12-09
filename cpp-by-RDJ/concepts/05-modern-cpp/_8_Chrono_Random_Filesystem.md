@@ -1,6 +1,6 @@
 # `_8_Chrono_Random_Filesystem.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::chrono` represents time as typed durations (`90min`, `30s`) and clocks, so unit mix-ups become compile errors instead of bugs. `std::mt19937` is the standard Mersenne Twister random engine; with a fixed seed it produces the same sequence every run, which makes experiments and tests reproducible. `std::filesystem` gives portable path and directory operations. The demo does all its file work inside a temporary directory that a RAII class deletes at the end.

@@ -1,6 +1,6 @@
 # `_7_CleaningMissingData.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Real data is messy: missing values, duplicated rows, inconsistent capitalisation and spacing, numbers stored as text, impossible values, and unparseable dates. Cleaning means finding each problem, deciding what to do (drop, fix, fill or flag), and recording that decision. This file does it on a deliberately messy 8-row dataset embedded as text in the script, so there are no files to download.

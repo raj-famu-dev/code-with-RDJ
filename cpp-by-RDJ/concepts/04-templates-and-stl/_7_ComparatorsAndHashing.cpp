@@ -1,5 +1,5 @@
 // Tags: #Cpp #Templates #STL #ComparatorsHashing | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * Teaches: custom comparators for std::map / std::set / std::priority_queue
  * (strict weak ordering), and custom hash + equality for std::unordered_map.

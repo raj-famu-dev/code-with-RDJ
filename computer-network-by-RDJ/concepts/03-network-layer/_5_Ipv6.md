@@ -1,6 +1,6 @@
 # `_5_Ipv6.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 IPv6 is the successor to IPv4: it uses 128-bit addresses (about 3.4 x 10^38 of them) so the Internet never runs out of addresses, and a simpler fixed 40-byte header so routers can forward faster. It was designed because IPv4's 2^32 addresses are exhausted and NAT breaks the end-to-end model.

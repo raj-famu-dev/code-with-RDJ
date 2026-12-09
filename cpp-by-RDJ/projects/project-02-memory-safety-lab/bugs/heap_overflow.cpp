@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #heapoverflow | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // DELIBERATE BUG (toy program, own memory only): heap buffer overflow.
 // A loop writes 12 bytes into an 8-byte heap block (the classic "forgot the buffer's size" mistake).

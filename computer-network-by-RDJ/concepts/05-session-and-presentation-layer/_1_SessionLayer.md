@@ -1,6 +1,6 @@
 # `_1_SessionLayer.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The session layer (layer 5 of the OSI model) lets two applications open, manage and close a long-running conversation, called a session. It decides who may talk when (dialog control), who may do a critical operation (token management) and where to restart after a failure (synchronization checkpoints). It exists so that a long job, such as a 20-page file transfer, does not have to start from zero when something breaks.

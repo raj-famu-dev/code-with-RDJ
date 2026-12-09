@@ -1,6 +1,6 @@
 # `_8_LinkStateRouting.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 In link-state routing every router learns the entire network map: each one floods a small advertisement describing its own links to all other routers, so all routers end up holding the same database, and each then runs Dijkstra's shortest-path-first (SPF) algorithm on it independently. It converges faster and without count-to-infinity, at the price of more memory, CPU and flooding; OSPF and IS-IS work this way.

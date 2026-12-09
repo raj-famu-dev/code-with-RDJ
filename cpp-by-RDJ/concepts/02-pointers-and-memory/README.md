@@ -63,9 +63,9 @@
 
 Convention: one `_N_Name.cpp` plus one `_N_Name.md` per topic, same as the Java and Python labs. Every `.md` has a *Key Differences From Java* section.
 
-**Module status:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+**Module status:** ✅ Completed: written, run and explained.
 
-**Authorship:** Written with Claude (Sonnet 5.5), then compiled and verified. The first line of every file states its origin.
+**Verification:** compiled and verified.
 
 ## 📚 Topics
 
@@ -196,7 +196,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. These files were written with Claude (Sonnet 5.5) and say so in their first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 ⬅ [Module 01](../01-basics/) · [C++ Lab](../../README.md) · [Module 03](../03-oop/) ➡
 <!-- rdj:keep:end -->

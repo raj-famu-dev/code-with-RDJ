@@ -1,6 +1,6 @@
 # `_6_HashMap.java`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A `HashMap` stores key → value pairs with O(1) average lookup. It is the most used collection in everyday Java.

@@ -1,6 +1,6 @@
 # `_2_VariablesAndTypes.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ gives you precise control over how many bits a number uses, and in exchange it trusts you not to break the rules. Plain `int` has an implementation-defined size, so use the fixed-width types from `<cstdint>` when size matters. The most important rule: unsigned overflow wraps around (defined), but signed overflow is undefined behaviour (the compiler may assume it never happens).

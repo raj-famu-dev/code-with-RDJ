@@ -1,6 +1,6 @@
 # `_3_CyclicRedundancyCheck.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A cyclic redundancy check (CRC) treats the frame as one huge binary polynomial, divides it by an agreed generator polynomial using modulo-2 arithmetic, and sends the remainder as extra bits. The receiver divides again; a nonzero remainder means the frame was damaged. CRCs catch burst errors far better than parity or checksums and are cheap in hardware, so Ethernet, Wi-Fi, HDLC, PPP, USB and storage all use them.

@@ -1,6 +1,6 @@
 # `_10_IcmpAndTools.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 ICMP (Internet Control Message Protocol, RFC 792) is the network layer's error-reporting and diagnostic protocol: routers and hosts use it to tell a sender that a packet could not be delivered, that its TTL expired, or to answer a "are you there?" query. IP itself is best-effort and silent about failures, so ICMP is the feedback channel; `ping` and `traceroute` are built on it.

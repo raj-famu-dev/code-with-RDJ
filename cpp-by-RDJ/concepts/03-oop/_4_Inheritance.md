@@ -1,6 +1,6 @@
 # `_4_Inheritance.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Inheritance lets a derived class reuse and extend a base class: `class Dog : public Animal`. The derived object contains the base object inside it, which is why the base constructor runs first and why copying a `Dog` into an `Animal` by value cuts the extra part off ("slicing").

@@ -1,6 +1,6 @@
 # `_3_OperatorsAndCasting.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ operators look like Java's, but several behave in ways that surprise: integer division truncates, `%` keeps the sign of the dividend, and a single mistyped `&` for `&&` still compiles. Conversions between types happen silently unless you ask for them explicitly, so you need to know the named casts. `static_cast` is the safe, greppable one; the old C-style `(T)x` is a single syntax that can silently perform several different dangerous conversions.

@@ -1,6 +1,6 @@
 # `leak.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A memory leak is a heap block that is never freed and can no longer be reached. The program keeps working, but memory use grows with every call; in a long-running service that eventually means slowdowns or a crash. LeakSanitizer finds blocks that are still allocated and unreachable when the program exits.

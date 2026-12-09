@@ -1,5 +1,5 @@
 // Tags: #Java #Multithreading #Concurrency #LocksAtomics | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;

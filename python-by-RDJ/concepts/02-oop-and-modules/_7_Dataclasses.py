@@ -1,5 +1,5 @@
 # Tags: #Python #OOP #Modules #Dataclasses | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Dataclasses: @dataclass, frozen, field(default_factory), the mutable-default
 trap, and comparison to Java records."""
 from dataclasses import dataclass, field, replace, asdict, FrozenInstanceError

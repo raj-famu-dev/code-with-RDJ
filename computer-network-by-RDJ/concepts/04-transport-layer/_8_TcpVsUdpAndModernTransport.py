@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #TransportLayer #TcpUdpModernTransport | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """TCP vs UDP comparison and when to use which, head-of-line blocking illustrated by a
 small simulation, reliability rebuilt on top of UDP (real loopback stop-and-wait), and
 overviews of SCTP (multi-streaming, multi-homing) and QUIC (0-RTT, streams, built-in

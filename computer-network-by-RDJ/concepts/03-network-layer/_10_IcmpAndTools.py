@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #NetworkLayer #IcmpTools | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """ICMP: message types/codes, pack/unpack with the Internet checksum, and
 in-memory simulations of ping (RTT table) and traceroute (TTL decrement
 through a router chain). NO real packets are sent anywhere."""

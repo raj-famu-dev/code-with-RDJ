@@ -1,6 +1,6 @@
 # `thread_pool.hpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A thread pool starts a fixed number of worker threads once and feeds them tasks through a shared queue, instead of creating a thread per task. `ThreadPool` does this with `std::jthread`, a `std::mutex`-guarded queue and a condition variable. `submit` hands back a `std::future`, so the caller gets either the task's result or the exception it threw, and shutting the pool down finishes the queued work first.

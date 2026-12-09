@@ -1,5 +1,5 @@
 // Tags: #Java #Multithreading #Concurrency #WaitNotify | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;

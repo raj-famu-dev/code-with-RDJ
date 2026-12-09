@@ -1,6 +1,6 @@
 # `stack_overflow_array.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 This is a **stack buffer overflow**: an off-by-one loop writes one element past the end of a local array, damaging whatever lives next to it on the stack. (It is not the unrelated "stack overflow" of runaway recursion.) A local array is just a fixed number of bytes in the function's frame, and C++ does not stop an index from leaving it.

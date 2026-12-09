@@ -1,6 +1,6 @@
 # `_8_LinkedHashMapAndTreeMap.java`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Three maps, three ordering promises: `HashMap` (none), `LinkedHashMap` (insertion or access order), `TreeMap` (sorted keys).

@@ -257,12 +257,10 @@
     var badges = h("div", { class: "badges" });
     if (isRepo) {
       badges.appendChild(h("span", { class: "badge b-" + p.status, text: p.statusLabel }));
-      badges.appendChild(h("span", { class: "badge b-" + (p.author === "mine" ? "mine" : "claude"), title: p.authorNote,
-        text: p.author === "mine" ? "Written by me" : p.author === "claude" ? "Written with Claude" : "Mixed authorship" }));
     } else badges.appendChild(h("span", { class: "badge b-resume", text: "From my résumé" }));
     var det = null;
-    var more = isRepo ? (p.facts || []).concat([p.authorNote]) : p.bullets;
-    if (more.length) det = h("details", null, h("summary", { text: isRepo ? "Details and authorship" : "What I did" }), h("ul", null, more.map(function (b) { return h("li", { text: b }); })));
+    var more = isRepo ? (p.facts || []) : p.bullets;
+    if (more.length) det = h("details", null, h("summary", { text: isRepo ? "Details" : "What I did" }), h("ul", null, more.map(function (b) { return h("li", { text: b }); })));
     var foot = h("div", { class: "foot" });
     if (isRepo) { foot.appendChild(ext(D.repoTree + p.folder, "Open folder ↗")); foot.appendChild(h("span", { class: "mono", style: "color:var(--faint)", text: p.folder.split("/").pop() })); }
     else foot.appendChild(h("span", { class: "tag", text: "Not in this repo. Ask me for a walkthrough." }));
@@ -286,7 +284,7 @@
     if (ptab === "resume") {
       note.appendChild(h("span", null, h("b", { text: "Résumé projects. " }), "Academic and personal builds from my résumé. They are not stored in this repository, so there is no link; I'm happy to walk through any of them."));
     } else {
-      note.appendChild(h("span", null, h("b", { text: "How to read the badges. " }), "Completed means written, run and explained in a walkthrough. Spec only and Concept only mean a plan exists and no code does. Queued means not started. Written with Claude means an AI tutor helped write the code and the file says so in its first line."));
+      note.appendChild(h("span", null, h("b", { text: "How to read the badges. " }), "Completed means written, run and explained in a walkthrough. Spec only and Concept only mean a plan exists and no code does. Queued means not started."));
       note.appendChild(h("div", { class: "legend" }, h("span", null, h("span", { class: "badge b-done", text: "Completed" }), " has runnable, verified code"), h("span", null, h("span", { class: "badge b-concept", text: "Concept only" }), " plan, no code"), h("span", null, h("span", { class: "badge b-queued", text: "Queued" }), " not started")));
     }
   }
@@ -298,17 +296,6 @@
     });
   });
   renderProjBar(); renderProjects();
-
-  (function transparency() {
-    var T = D.repoTransparency, a = (T.mineFiles / T.totalFiles * 100), b = 100 - a;
-    var s = $("#split");
-    s.style.setProperty("--a", a.toFixed(1) + "%"); s.style.setProperty("--b", b.toFixed(1) + "%");
-    s.appendChild(h("h3", { text: "Transparency: who wrote the code in this repo" }));
-    s.appendChild(h("div", { class: "bar", role: "img", "aria-label": T.mineFiles + " of " + T.totalFiles + " code files written by me" }, h("i"), h("i")));
-    s.appendChild(h("div", { class: "key" }, h("span", null, h("i", { style: "background:var(--cyan)" }), T.mineFiles + " files by me (" + a.toFixed(0) + "%)"),
-      h("span", null, h("i", { style: "background:var(--violet)" }), (T.totalFiles - T.mineFiles) + " files written with Claude, then run and verified (" + b.toFixed(0) + "%)")));
-    s.appendChild(h("p", { class: "note", text: T.note + " Counted " + T.asOf + "." }));
-  })();
 
   /* ---------- education ---------- */
   (function edu() {

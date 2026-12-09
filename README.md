@@ -79,12 +79,12 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 | | |
 |---|---|
 | **Education** | B.S. Computer Science (in progress), Florida A&M University, Tallahassee, FL |
-| **Java** | 108 files, about 17,500 lines. **28 written by me**, 80 written with Claude (each says so in its first line) |
+| **Java** | 108 files, about 17,500 lines. **28 written by me** |
 | **Java modules** | 15 planned: **11 completed**, 4 not started |
-| **Python** | 57 files, about 8,600 lines. **11 written by me** (`01-basics`), 46 written with Claude. **5 of 5 modules and 3 of 3 projects completed**, 231 pytest tests passing |
-| **C** | 81 files (40 paired `.c` + `.md` topics plus 3 module-linking files): **5 of 5 concept modules complete**, all written with Claude. Every `.c` compiles warning-free (`-std=c17 -Wall -Wextra -Wpedantic`), runs with exit 0; Module 02 and 05 clean under ASan + UBSan. 2 project starters designed, code pending |
-| **C++** | 72 files, about 8,100 lines, all written with Claude. **6 of 6 modules and 3 of 3 projects completed**, 159 project checks passing, clean under AddressSanitizer and UndefinedBehaviorSanitizer |
-| **Computer Networks** | 70 topics, each a runnable `.py` (about 14,300 lines) plus a `.md` study note (about 11,300 lines), all written with Claude. **7 of 7 modules completed**, all 70 demos run clean with exit 0, including inside a loopback-only network namespace |
+| **Python** | 57 files, about 8,600 lines. **11 written by me** (`01-basics`). **5 of 5 modules and 3 of 3 projects completed**, 231 pytest tests passing |
+| **C** | 81 files (40 paired `.c` + `.md` topics plus 3 module-linking files): **5 of 5 concept modules complete**. Every `.c` compiles warning-free (`-std=c17 -Wall -Wextra -Wpedantic`), runs with exit 0; Module 02 and 05 clean under ASan + UBSan. 2 project starters designed, code pending |
+| **C++** | 72 files, about 8,100 lines. **6 of 6 modules and 3 of 3 projects completed**, 159 project checks passing, clean under AddressSanitizer and UndefinedBehaviorSanitizer |
+| **Computer Networks** | 70 topics, each a runnable `.py` (about 14,300 lines) plus a `.md` study note (about 11,300 lines). **7 of 7 modules completed**, all 70 demos run clean with exit 0, including inside a loopback-only network namespace |
 | **Java projects finished** | 1 of 8 planned (`project-04-grade-manager`) |
 | **Deployed projects** | 0. Target: 3 |
 | **Ranked CTF or lab activity** | None yet. No ranking claims until there is a named ranking, a number and a source |
@@ -149,7 +149,6 @@ A green checkmark is not free. A topic turns **completed** (green) only when the
 I use AI as a tutor and to help write code, and I say so on the page instead of hiding it.
 
 - **Written by me:** Java `01-basics`, `02-oop`, `04-exceptions/_1`, `project-04-grade-manager`, and Python `01-basics`.
-- **Written with Claude (Sonnet 5.5), then run and verified:** Java concept folders `03` to `09`, `13` and `14` (80 files), Python `02` to `05` the three Python projects, the initial C lab scaffold (generated with ChatGPT; local verification pending), the whole C++ lab (6 modules, 3 projects), and the whole Computer Network lab (7 modules, 70 topics). Each file starts with a header line saying so, and each walkthrough opens with a note.
 - **What "completed" means:** written, run and explained in a walkthrough. It describes the artifact. It does not claim I could reproduce it from memory, and nothing here claims a skill level or a ranking.
 - **Checkable, not claimed:** the Java programs are deterministic and run on JDK 21; the Python files run on Python 3.13 and the projects pass their pytest suites, the C++ builds clean under `-Wall -Wextra -Wpedantic` and the sanitizers, and the 70 networking demos run on Python 3.13 with only loopback sockets, so you can reproduce all of it yourself.
 

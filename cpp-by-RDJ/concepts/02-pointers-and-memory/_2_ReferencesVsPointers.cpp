@@ -1,5 +1,5 @@
 // Tags: #Cpp #Pointers #MemoryManagement #ReferencesPointers | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * _2_ReferencesVsPointers
  * Teaches: a reference is a permanent alias that cannot be null and cannot

@@ -1,6 +1,6 @@
 # `_4_OsiModel.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The OSI (Open Systems Interconnection) model is a seven-layer reference model, published by ISO, that splits network communication into layers so each layer has one job and talks only to the layer above and below. It exists so different vendors' equipment can interoperate and so problems can be located ("is it a layer 1 cable fault or a layer 7 application bug?").

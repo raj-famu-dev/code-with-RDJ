@@ -1,6 +1,6 @@
 # `min_heap.hpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `MinHeap<T, Less>` is a binary heap stored in a plain array: the smallest element is always at index 0, and every parent is no larger than its children. That makes `top()` O(1) and `push`/`pop` O(log n), which is what a priority queue (a scheduler, Dijkstra's algorithm, "top-k" selection) needs. The array underneath is our own `DynamicArray`, so the heap uses no standard container either.

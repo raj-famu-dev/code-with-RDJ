@@ -1,6 +1,6 @@
 # `_10_EthernetAndMacAddressing.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Ethernet (IEEE 802.3) is the dominant wired LAN technology: it defines a frame format, a 48-bit MAC address scheme and the rules for sharing or switching a link. Every frame carries the destination and source MAC addresses so that a switch or a NIC can decide whether the frame is for it.

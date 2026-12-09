@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #DataStructures #MinHeap | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // MinHeap<T, Less>: a binary min-heap (a priority queue whose top() is the SMALLEST element), from scratch.
 // The tree lives in a plain array (our own DynamicArray, not a standard container):

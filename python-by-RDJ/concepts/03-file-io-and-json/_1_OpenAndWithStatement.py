@@ -1,5 +1,5 @@
 # Tags: #Python #FileIO #JSON #OpenStatement | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Teaches open(), file modes, encodings, and why the `with` statement exists.
 
 Covers: modes (r, w, a, x, rb, wb), encoding= and the UTF-8 vs default trap,

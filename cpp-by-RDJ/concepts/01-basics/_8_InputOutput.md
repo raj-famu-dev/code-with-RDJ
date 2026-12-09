@@ -1,6 +1,6 @@
 # `_8_InputOutput.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ uses stream objects for text input and output: `std::cout` writes, `std::istringstream` reads from a string, `std::ostringstream` builds a string. `<iomanip>` manipulators (`setw`, `setprecision`, `fixed`) control formatting, and some of them are "sticky" (they stay in effect) while others apply once. Reading a value from a stream never throws by default: it sets a failure flag you must check.

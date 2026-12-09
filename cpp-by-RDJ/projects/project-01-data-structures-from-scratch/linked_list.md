@@ -1,6 +1,6 @@
 # `linked_list.hpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `LinkedList<T>` stores each element in its own heap node with `prev` and `next` pointers, like `std::list` and Java's `LinkedList`. Inserting or erasing at a known position only rewires pointers, so it is O(1) and never moves an element, but reaching the i-th element means walking i links and every node is a separate allocation.

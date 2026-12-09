@@ -1,6 +1,6 @@
 # `_7_ComparatorsAndHashing.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Containers need to know how to compare and identify your types. Ordered containers (`map`, `set`, `priority_queue`, `sort`) use a comparator that must be a "strict weak ordering". Unordered containers (`unordered_map`, `unordered_set`) need a hash function and an equality test that agree: equal values must produce equal hashes.

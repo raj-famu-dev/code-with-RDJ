@@ -1,5 +1,5 @@
 # Tags: #Python #Networking #Sockets #TcpEchoServerClient | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Teaches TCP sockets from scratch: bind, listen, accept, connect, sendall,
 recv, close. A server runs in a background thread and a client talks to it,
 both on loopback (127.0.0.1) only. Port 0 lets the OS pick a free port.

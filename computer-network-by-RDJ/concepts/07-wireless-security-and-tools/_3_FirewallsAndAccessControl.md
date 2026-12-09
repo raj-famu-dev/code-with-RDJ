@@ -1,6 +1,6 @@
 # `_3_FirewallsAndAccessControl.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A firewall is a device or software that enforces a security policy on traffic crossing a boundary between networks of different trust, by allowing or denying packets or connections according to rules. It exists because most hosts run services that should not be reachable from everywhere, and it is the simplest place to say who may talk to what.

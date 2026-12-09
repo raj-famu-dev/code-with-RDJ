@@ -1,5 +1,5 @@
 // Tags: #Cpp #Templates #STL #TemplateTraitsSFINAE | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * Teaches: <type_traits> (queries and transformations), `if constexpr`
  * (compile-time branches), classic SFINAE with std::enable_if and a

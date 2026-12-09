@@ -1,6 +1,6 @@
 # `_4_ControlFlow.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ control flow looks like Java's (`if`, `switch`, `for`, `while`, `do-while`), with a few modern additions that make it safer: `if` and `switch` can declare a variable that exists only inside them, range-based `for` walks containers without indices, and `[[fallthrough]]` documents an intentional fall into the next `case`. The main trap is that you choose, per loop, whether the loop variable is a copy or a reference.

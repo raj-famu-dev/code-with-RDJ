@@ -1,6 +1,6 @@
 # `_9_DelayAndThroughput.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Network performance is described mainly by delay (how long a bit or packet takes), throughput (how many bits per second actually arrive) and the relationship between them. Delay on one hop is the sum of processing, queuing, transmission and propagation delay; the bandwidth-delay product tells you how much data must be in flight to fill a link.

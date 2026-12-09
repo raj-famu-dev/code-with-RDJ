@@ -1,6 +1,6 @@
 # `_6_GoBackN.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Go-Back-N (GBN) is a sliding-window ARQ protocol: the sender may have up to N unacknowledged frames in flight (pipelining), the receiver accepts only the next frame it expects, and after a loss the sender goes back and retransmits the lost frame and everything after it. It keeps the link busy, unlike Stop-and-Wait, with a very simple receiver.

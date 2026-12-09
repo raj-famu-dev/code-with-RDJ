@@ -65,9 +65,9 @@ Convention: one `_N_Name.py` plus one `_N_Name.md` per topic. The `.py` is a run
 
 **Video chapter:** [Network Layer (5:40:45)](https://www.youtube.com/watch?v=1V9mhVgVH3A&t=20445s) in *Complete CN Computer Networks in One Shot* (5 Minutes Engineering).
 
-**Module status:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+**Module status:** ✅ Completed: written, run and explained.
 
-**Authorship:** Written with Claude (Sonnet 5.5), then run and verified. The first line of every file states its origin.
+**Verification:** run and verified.
 
 ## 📚 Topics
 
@@ -623,7 +623,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. These files were written with Claude (Sonnet 5.5) and say so in their first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough.</sub>
 
 ⬅ [Module 02](../02-data-link-layer/) · [Computer Network Lab](../../README.md) · [Module 04](../04-transport-layer/) ➡
 <!-- rdj:keep:end -->

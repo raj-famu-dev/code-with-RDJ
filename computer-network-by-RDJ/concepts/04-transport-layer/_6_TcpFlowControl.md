@@ -1,6 +1,6 @@
 # `_6_TcpFlowControl.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Flow control stops a fast sender from overwhelming a slow receiver. In TCP the receiver tells the sender, in every segment's 16-bit window field, how many more bytes it has room for (the receive window, `rwnd`), and the sender promises never to have more unacknowledged data in flight than that.

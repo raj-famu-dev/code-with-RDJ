@@ -1,5 +1,5 @@
 // Tags: #Cpp #Concurrency #SystemsProgramming #LoopbackSocketsPosix | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * POSIX sockets on the loopback interface only (127.0.0.1): a TCP echo server
  * and client in ONE process, binding to port 0 so the OS picks a free port,

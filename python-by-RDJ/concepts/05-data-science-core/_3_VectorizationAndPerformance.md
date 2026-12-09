@@ -1,6 +1,6 @@
 # `_3_VectorizationAndPerformance.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Vectorisation means replacing a Python `for` loop with one whole-array operation so the looping happens inside NumPy's compiled C code. On typical hardware that is dramatically faster, but how much faster depends on the machine and the operation, so this file measures instead of claiming numbers. Every timing printed here is labelled `MEASURED` and will differ each time you run the file.

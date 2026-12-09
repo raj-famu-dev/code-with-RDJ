@@ -1,6 +1,6 @@
 # `_5_TryWithResources.java`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `try-with-resources` closes anything that implements `AutoCloseable` automatically when the block ends, whether it finished normally or threw.

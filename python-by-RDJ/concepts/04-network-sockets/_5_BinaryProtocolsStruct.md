@@ -1,6 +1,6 @@
 # `_5_BinaryProtocolsStruct.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Many network protocols are not text but tightly packed binary: a fixed header whose bytes mean things like "protocol version", "message type" and "payload length", followed by data. Python's `struct` module converts between Python numbers and those raw bytes using a compact format string such as `">HBBHHI"`. This file designs a tiny packet format, packs and parses it, adds a CRC-32 checksum, and parses a hand-typed byte string. It is **entirely offline**: no sockets, no packet capture, no network access.

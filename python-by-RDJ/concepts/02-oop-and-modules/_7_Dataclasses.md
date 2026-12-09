@@ -1,6 +1,6 @@
 # `_7_Dataclasses.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A dataclass is a class whose boilerplate is written for you. Putting `@dataclass` above a class with annotated fields generates `__init__`, `__repr__` and `__eq__` automatically, with options for ordering, immutability (`frozen=True`), memory savings (`slots=True`) and keyword-only fields.

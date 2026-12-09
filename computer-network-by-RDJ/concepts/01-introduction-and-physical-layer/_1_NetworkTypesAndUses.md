@@ -1,6 +1,6 @@
 # `_1_NetworkTypesAndUses.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A computer network is a set of independent devices (hosts) connected by links so they can exchange data and share resources. Networks are classified by size (PAN, LAN, MAN, WAN), by who may use them (Internet, intranet, extranet), by how the machines relate (client-server or peer-to-peer) and by how many receivers a message has (unicast, broadcast, multicast, anycast).

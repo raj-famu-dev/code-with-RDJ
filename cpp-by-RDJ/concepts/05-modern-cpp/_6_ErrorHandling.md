@@ -1,6 +1,6 @@
 # `_6_ErrorHandling.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 C++ has several error-handling styles and a good programmer knows when to use each. Exceptions (`throw` / `try` / `catch`) unwind the stack and run destructors, so RAII cleans up automatically. `noexcept` is a promise that a function will not throw, and breaking it terminates the program. Error codes and result types (like the tiny `Result<T, E>` built here, a stand-in for `std::expected`, which is C++23 and not available in g++ 13) make failure part of the return value. Exception safety guarantees describe what state your data is in after a failure.

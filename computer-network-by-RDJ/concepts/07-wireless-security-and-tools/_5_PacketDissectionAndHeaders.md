@@ -1,6 +1,6 @@
 # `_5_PacketDissectionAndHeaders.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Packet dissection means taking the raw bytes of a captured frame and decoding them layer by layer: Ethernet header, then the IP header named by its EtherType, then the TCP header named by the IP protocol field, then the application data. Wireshark and tcpdump do exactly this for hundreds of protocols; building one by hand with Python's `struct` module shows what every field really is on the wire.

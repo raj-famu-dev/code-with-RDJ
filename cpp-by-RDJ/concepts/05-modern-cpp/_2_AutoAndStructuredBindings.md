@@ -1,6 +1,6 @@
 # `_2_AutoAndStructuredBindings.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `auto` makes the compiler deduce a variable's type from its initializer, `decltype` asks the compiler "what is the exact type of this expression", and structured bindings (`auto [a, b] = ...`) unpack a pair, tuple, struct or array into named variables in one line. Together they remove a lot of boilerplate, especially with iterators and maps. The catch is that `auto` has precise rules about dropping references and `const`, and getting them wrong silently makes copies.

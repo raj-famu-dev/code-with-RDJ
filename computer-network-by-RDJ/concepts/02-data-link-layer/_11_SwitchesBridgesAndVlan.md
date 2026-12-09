@@ -1,6 +1,6 @@
 # `_11_SwitchesBridgesAndVlan.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A bridge or layer-2 switch connects LAN segments and forwards frames based on MAC addresses, learning where each address lives so it does not need configuring. Redundant links make it fault tolerant but create loops, which the Spanning Tree Protocol (STP) removes. VLANs split one physical switch into several logical LANs.

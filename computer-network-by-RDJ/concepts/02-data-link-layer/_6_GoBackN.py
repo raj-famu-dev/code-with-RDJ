@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #DataLinkLayer #GoBackN | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Go-Back-N ARQ: sender window 2^m - 1, receiver window 1, cumulative ACKs,
 retransmitting the whole outstanding window after a timeout, the throughput
 formula N/(1+2a), and the window-size trap with m-bit sequence numbers.

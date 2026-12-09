@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #MemorySafety #Sanitizers #uninitializedread | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // DELIBERATE BUG (toy program, own memory only): reading memory that was never initialised.
 // 'new int[4]' (default-initialisation) gives indeterminate values; the program reads one.

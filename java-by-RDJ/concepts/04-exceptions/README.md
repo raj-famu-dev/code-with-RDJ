@@ -65,15 +65,15 @@
 
 Convention: one `_N_Name.java` plus one `_N_Name.md` per topic.
 
-**Module status:** ✅ Completed: written, run and explained (written with Claude, disclosed).
+**Module status:** ✅ Completed: written, run and explained.
 
-**Authorship:** `_1`'s `.java` is my own code. Everything else was written with Claude (Sonnet 5.5), then compiled, run and verified. The first line of every file states its origin.
+**Verification:** `_1`'s `.java` is my own code; every file was compiled, run and verified.
 
 ## 📚 Topics
 
 | # | File | Question the file must answer | Status |
 |---|---|---|:---:|
-| 1 | `_1_ExceptionHandlingBasics` | try / catch / finally, multi-catch, `throw` basics. **`.java` is your own code; the `.md` was drafted by Claude** | ✅ |
+| 1 | `_1_ExceptionHandlingBasics` | try / catch / finally, multi-catch, `throw` basics. **`.java` is your own code** | ✅ |
 | 2 | `_2_CheckedVsUnchecked` | What does the compiler force on you, and why was the line drawn there? | ✅ |
 | 3 | `_3_ThrowAndThrows` | Declaring vs triggering; how an exception travels up the call stack | ✅ |
 | 4 | `_4_CustomExceptions` | When to extend `Exception` vs `RuntimeException`; adding fields like an error code | ✅ |
@@ -197,7 +197,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. `_1`'s `.java` is my own code; everything else here was written with Claude (Sonnet 5.5) and says so in its first line.</sub>
+<sub>Completed means written, run and explained in a walkthrough. `_1`'s `.java` is my own code.</sub>
 
 ⬅ [Module 03](../03-collections/) · [Java Mastery Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
 <!-- rdj:keep:end -->

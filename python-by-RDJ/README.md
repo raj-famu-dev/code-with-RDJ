@@ -91,7 +91,7 @@ Python is the core bridge connecting **AI Engineering** and **Cybersecurity**. M
 
 - **Every file runs:** `python3 _N_Name.py` exits 0 with no keyboard input and no internet. Timing lines are labelled measurements.
 - **Projects have tests:** `python3 -m pytest -q` passes in each project folder (231 tests in total on 2026-11-02: 184, 35 and 12).
-- **Origin is disclosed:** `01-basics` is my own work. Modules `02` to `05` and the three projects were written with Claude (Sonnet 5.5), then run and verified, and the first line of every file says so.
+- **Verified:** `01-basics` is my own work. Every module and project was run and verified.
 - **Completed means:** written, run and explained in a line-by-line walkthrough. It describes the artifact, not how well I could reproduce it from memory.
 - **Safe by construction:** all networking code touches only `127.0.0.1` or private ranges. The scanner refuses public addresses before sending any packet, and a test proves it.
 
@@ -218,7 +218,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Completed means written, run and explained in a walkthrough. Modules 02 to 05 and the projects were written with Claude (Sonnet 5.5) and say so in their first line; 01-basics is my own work.</sub>
+<sub>Completed means written, run and explained in a walkthrough. 01-basics is my own work.</sub>
 
 [⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->

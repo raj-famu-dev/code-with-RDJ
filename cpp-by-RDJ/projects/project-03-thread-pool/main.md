@@ -1,6 +1,6 @@
 # `main.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `main.cpp` demonstrates the pool and ends with a parallel word count over generated, in-memory text: it counts words once sequentially and once by splitting the text into slices that pool workers count in parallel, then **checks that both results are identical** before printing wall-clock timings. The counts are deterministic (seeded generator); the timings are measurements that change from run to run and machine to machine.

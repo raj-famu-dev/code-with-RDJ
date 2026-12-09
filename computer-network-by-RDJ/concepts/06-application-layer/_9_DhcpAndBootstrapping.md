@@ -1,6 +1,6 @@
 # `_9_DhcpAndBootstrapping.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 DHCP (Dynamic Host Configuration Protocol) lets a host that has just joined a network obtain an IP address, subnet mask, default gateway, DNS servers and other settings automatically from a server, for a limited time called a lease. It exists because configuring addresses by hand does not scale and causes conflicts; with DHCP, addresses are reused as devices come and go. It runs over UDP: the client uses port 68 and the server port 67.

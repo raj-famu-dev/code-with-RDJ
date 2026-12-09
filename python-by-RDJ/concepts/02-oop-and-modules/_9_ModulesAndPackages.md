@@ -1,6 +1,6 @@
 # `_9_ModulesAndPackages.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A module is a single `.py` file and a package is a directory of modules with an `__init__.py`. You use `import` to load them; Python finds them by searching the directories listed in `sys.path`, runs the module once, and caches it in `sys.modules`. The special variable `__name__` equals `"__main__"` only when the file is run directly, which lets one file work as both a script and an importable library.

@@ -1,6 +1,6 @@
 # `_5_PandasSeriesAndDataFrame.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 pandas adds labels to NumPy arrays. A `Series` is one labelled column (values plus an index), and a `DataFrame` is a table of Series sharing the same index, much like a spreadsheet or a SQL table held in memory. You will use `head`, `info` and `describe` on every dataset you ever open, and knowing the dtype and index of each column prevents most beginner bugs. This file was run on pandas 3.x, where text columns default to a dedicated `str` dtype and copy-on-write is always on.

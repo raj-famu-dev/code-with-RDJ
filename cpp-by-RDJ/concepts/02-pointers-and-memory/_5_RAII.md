@@ -1,6 +1,6 @@
 # `_5_RAII.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 RAII (Resource Acquisition Is Initialisation) is the most important idiom in C++: a resource such as memory, a file, a lock or a socket is acquired in an object's constructor and released in its destructor. Because C++ destroys stack objects automatically at the end of their scope, even when an exception is thrown, cleanup can never be forgotten or skipped. It replaces Java's `try`/`finally` and `try-with-resources` with something that works for every resource and needs no special syntax at the call site.

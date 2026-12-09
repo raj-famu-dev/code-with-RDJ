@@ -1,6 +1,6 @@
 # `grade_manager.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A menu-driven console app that stores students with three subject scores (Math, Physics, Biology), shows a table, searches by name ignoring case, and prints class statistics. It is a port of `StudentGradeManager.java` (project-04). The important change is structural: the logic (a `Student` dataclass, a `GradeBook`, pure formatting functions) never calls `input()`, so pytest can test it directly, and only a thin `run()`/`main()` layer talks to the keyboard.

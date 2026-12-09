@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #Wireless #NetworkSecurity #NetworkToolsTroubleshooting | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Network tools and troubleshooting: what ping, traceroute, nslookup/dig,
 netstat/ss, ip/ifconfig, arp, curl, nmap and Wireshark each do and which layer
 they diagnose; a bottom-up troubleshooting method as a decision-table function;

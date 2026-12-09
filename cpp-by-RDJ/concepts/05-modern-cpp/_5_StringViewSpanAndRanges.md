@@ -1,6 +1,6 @@
 # `_5_StringViewSpanAndRanges.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `std::string_view` and `std::span` are non-owning "windows" onto existing memory: a pointer plus a length, with no copying. `std::ranges` and `std::views` let you chain operations (`filter`, `transform`, `take`) lazily, so nothing is computed until you iterate, similar in spirit to Java streams. Views make code both faster and more flexible, but they do not own what they point at, so they can dangle if the owner dies first.

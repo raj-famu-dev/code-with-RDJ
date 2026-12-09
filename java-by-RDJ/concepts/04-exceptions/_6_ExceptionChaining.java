@@ -1,5 +1,5 @@
 // Tags: #Java #Exceptions #ExceptionChaining | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 public class _6_ExceptionChaining {
 
     // A higher-level exception that can remember the lower-level cause

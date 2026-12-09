@@ -1,6 +1,6 @@
 # `_5_AbstractClasses.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 An abstract class is a base class that cannot be instantiated because it declares one or more `@abstractmethod`s that subclasses must implement. In Python you get this by inheriting from `abc.ABC` and decorating the required methods. It defines a contract and can still hold shared concrete code.

@@ -1,5 +1,5 @@
 // Tags: #C #Headers #Linking #Build | @rdj_369 | C17 (gcc 13)
-// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic). Written with Claude (GLM-5.3); authorship disclosed.
+// Completed and verified (gcc 13, -std=c17 -Wall -Wextra -Wpedantic).
 
 /* _8_HeadersAndLinking.c — the CONSUMER. Two translation units build together. */
 #include <stdio.h>

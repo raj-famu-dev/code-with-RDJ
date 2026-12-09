@@ -1,5 +1,5 @@
 // Tags: #Java #Exceptions #FinallyGotchas | @rdj_369 | Java 21 (JDK 21)
-// Completed and verified (compiled and run on JDK 21). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (compiled and run on JDK 21).
 public class _7_FinallyGotchas {
 
     // Gotcha 1: 'finally' runs even when the try block has already hit 'return'

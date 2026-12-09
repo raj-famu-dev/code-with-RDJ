@@ -1,6 +1,6 @@
 # `tests.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `tests.cpp` is a hand-rolled test runner for `ThreadPool`: a `CHECK` macro counts checks and failures, a `CHECK_THROWS` macro verifies exceptions, `RUN` prints PASS or FAIL per test, and `main` returns 0 only if everything passed. Concurrency tests are dangerous because a bug can freeze the test instead of failing it, so every wait that could hang uses `wait_for` with a time limit.

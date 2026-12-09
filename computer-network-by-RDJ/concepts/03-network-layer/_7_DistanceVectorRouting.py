@@ -1,5 +1,5 @@
 # Tags: #Python #ComputerNetworks #NetworkLayer #DistanceVectorRouting | @rdj_369 | Python 3.13
-# Completed and verified (run with Python 3.13). Written with Claude (Sonnet 5.5); authorship disclosed.
+# Completed and verified (run with Python 3.13).
 """Distance-vector routing (Bellman-Ford): synchronous table exchange until
 convergence, count-to-infinity demonstrated, and fixes: split horizon, poison
 reverse and hold-down, simulated round by round on a 5-router topology."""

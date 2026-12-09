@@ -1,6 +1,6 @@
 # `tests.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `tests.cpp` is a hand-rolled test runner: a `CHECK(cond)` macro counts checks and failures, each `test_*` function is run by a `RUN` macro, and `main` returns 0 only if nothing failed. The core technique is the **oracle test**: apply thousands of seeded random operations to our structure and to the matching standard container, and compare after every step. Any disagreement is a bug in ours, because the standard container is the specification.

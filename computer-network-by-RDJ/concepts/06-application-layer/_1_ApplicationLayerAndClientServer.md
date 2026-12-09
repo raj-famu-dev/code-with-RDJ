@@ -1,6 +1,6 @@
 # `_1_ApplicationLayerAndClientServer.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 The application layer is the top layer of the network stack: it is where programs such as browsers, mail clients and games define the messages they exchange (their protocol) and what those messages mean. It does not move bits or route packets; it asks the transport layer (TCP or UDP) to carry its messages and focuses on format, order and meaning.

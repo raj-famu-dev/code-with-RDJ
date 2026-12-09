@@ -1,6 +1,6 @@
 # `_3_CompressionTechniques.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 Compression reduces the number of bits needed to represent data so that it takes less storage and less time on the network. It is a presentation-layer function: the sender compresses, the receiver decompresses. Compression works because real data is redundant (repeated symbols, repeated patterns, details people cannot perceive).

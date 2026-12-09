@@ -1,6 +1,6 @@
 # `_1_ClassesAndObjects.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A class is a blueprint and an object is one thing built from it. In Python you create objects by calling the class like a function (no `new`), `__init__` sets up each object, and `self` is the object a method is working on. Attributes are not declared up front: they come into existence when you assign them.

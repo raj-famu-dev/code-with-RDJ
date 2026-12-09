@@ -1,6 +1,6 @@
 # `_13_MulticastIgmpAndMobileIp.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 IP multicast sends one packet to a group of interested receivers, with routers copying it only where the delivery tree branches, using class D addresses (224.0.0.0/4) and IGMP so hosts can tell their local router which groups they want. Mobile IP lets a device keep its permanent home address while it roams to other networks, by having a home agent forward its traffic through a tunnel to a temporary care-of address. Both extend plain unicast IP to cases it cannot handle efficiently (one-to-many) or at all (a host that moves).

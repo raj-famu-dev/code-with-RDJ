@@ -1,6 +1,6 @@
 # `todo_app.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A to-do manager where each task is an object (a dataclass) kept in a collection, ported from the project-02 spec. Tasks have a title, a `Priority` enum (`LOW`, `MEDIUM`, `HIGH`), an optional due date and a done flag. You can add, list with filters, mark done or not done, edit, delete, sort three ways, search by title, and get a summary. The core (`TaskManager`) has no `input()`; today's date is passed in, so "overdue" is testable.

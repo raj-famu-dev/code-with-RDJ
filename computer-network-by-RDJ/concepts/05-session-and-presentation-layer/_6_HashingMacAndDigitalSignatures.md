@@ -1,6 +1,6 @@
 # `_6_HashingMacAndDigitalSignatures.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 A hash function turns any input into a short fixed-size fingerprint (the digest), a MAC adds a secret key so only key holders can create or check the fingerprint, and a digital signature uses a private key so anyone can verify who produced it. Together they provide integrity, authentication and non-repudiation, which encryption alone does not.

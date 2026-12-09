@@ -1,5 +1,5 @@
 // Tags: #Cpp #ModernCpp #MoveSemantics | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * Move semantics: lvalues vs rvalues, std::move, move constructor and move
  * assignment, a counter that proves moves avoid copies, and what a

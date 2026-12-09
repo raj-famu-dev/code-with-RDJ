@@ -1,6 +1,6 @@
 # `_8_ConstAndLifetimes.cpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `const` is a promise checked by the compiler: this object, through this name, will not be modified. Using it everywhere possible turns a class of bugs into compile errors. Lifetimes are the other half: a reference, pointer or iterator is only valid as long as the object it refers to is alive and has not moved. When a `std::vector` grows, it allocates a new buffer and frees the old one, so every pointer, reference and iterator into the old buffer becomes invalid. Using one is undefined behaviour.

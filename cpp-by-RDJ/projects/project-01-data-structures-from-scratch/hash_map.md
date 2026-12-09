@@ -1,6 +1,6 @@
 # `hash_map.hpp`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 `HashMap<K, V>` is a hash table with separate chaining: an array of buckets where each bucket is the head of a short linked chain of entries whose keys landed there. A key's hash picks the bucket, so lookup, insert and erase are O(1) on average, provided the hash spreads keys well and the table is kept below its load factor (here 0.75). It is the C++ twin of `java-by-RDJ/concepts/14-dsa-in-java/_4_HashMapWithChaining.java`.

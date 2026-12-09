@@ -1,5 +1,5 @@
 // Tags: #Cpp #Project #ThreadPool #Concurrency #ThreadSanitizer | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 //
 // Minimal reproducer used to decide whether the ThreadSanitizer reports in this project come from ThreadPool
 // or from the standard library. It does NOT use ThreadPool: just std::promise, std::future and std::thread.

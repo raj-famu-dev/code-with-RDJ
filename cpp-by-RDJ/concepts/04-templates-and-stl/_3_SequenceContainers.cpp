@@ -1,5 +1,5 @@
 // Tags: #Cpp #Templates #STL #SequenceContainers | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * Teaches: std::vector, std::deque, std::list and std::array, and what each
  * costs. The complexity claims are VERIFIED by counting operations with an

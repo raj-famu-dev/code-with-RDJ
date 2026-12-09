@@ -1,6 +1,6 @@
 # `_12_HdlcPppAndArp.py`
 
-> Walkthrough written with Claude (Sonnet 5.5); completed and verified by running the code.
+> Completed and verified by running the code.
 
 ## Concept
 HDLC and PPP are point-to-point data link protocols that frame data on serial and dial-up style links, and ARP is the small protocol that lets a host find the MAC address that goes with an IP address on the same LAN. Together they show how layer 2 delimits frames, negotiates a link and binds to layer 3.

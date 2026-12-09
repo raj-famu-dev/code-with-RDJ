@@ -1,5 +1,5 @@
 // Tags: #Cpp #Basics #StringsStringView | @rdj_369 | C++20 (g++ 13)
-// Completed and verified (g++ 13, -std=c++20). Written with Claude (Sonnet 5.5); authorship disclosed.
+// Completed and verified (g++ 13, -std=c++20).
 /*
  * _7_StringsAndStringView
  * Teaches: std::string (mutable value type), small string optimisation
