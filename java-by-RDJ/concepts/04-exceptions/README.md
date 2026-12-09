@@ -56,6 +56,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/04-exceptions-topics.svg" alt="Animated list of the 8 source files in 04-exceptions" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

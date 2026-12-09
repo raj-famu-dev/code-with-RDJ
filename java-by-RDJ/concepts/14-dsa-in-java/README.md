@@ -56,6 +56,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/14-dsa-in-java-topics.svg" alt="Animated list of the 8 source files in 14-dsa-in-java" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

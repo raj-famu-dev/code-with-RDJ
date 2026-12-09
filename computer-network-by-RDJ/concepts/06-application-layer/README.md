@@ -54,6 +54,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/06-application-layer-topics.svg" alt="Animated list of the 11 source files in 06-application-layer" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

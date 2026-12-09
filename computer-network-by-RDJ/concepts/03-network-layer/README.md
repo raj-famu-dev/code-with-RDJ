@@ -54,6 +54,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/03-network-layer-topics.svg" alt="Animated list of the 13 source files in 03-network-layer" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="../../assets/modules/02-pointers-and-memory-banner.svg" alt="Module 02 — Pointers &amp; Memory: animated banner. Status: Completed." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # Module 02 — Pointers & Memory
 
@@ -49,6 +53,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/02-pointers-and-memory-topics.svg" alt="Animated list of the 8 source files in 02-pointers-and-memory" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

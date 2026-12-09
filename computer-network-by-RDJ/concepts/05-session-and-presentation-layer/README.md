@@ -54,6 +54,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/05-session-and-presentation-layer-topics.svg" alt="Animated list of the 7 source files in 05-session-and-presentation-layer" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

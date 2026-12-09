@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="../../assets/modules/project-02-hash-table-c-banner.svg" alt="Project 02 — Hash Table in C: animated banner. Status: Not Started." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # Project 02 — Hash Table in C
 

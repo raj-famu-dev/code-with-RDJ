@@ -54,6 +54,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/03-file-io-and-json-topics.svg" alt="Animated list of the 8 source files in 03-file-io-and-json" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

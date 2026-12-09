@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="../../assets/modules/04-files-and-systems-banner.svg" alt="Module 04 — Files &amp; Systems: animated banner. Status: Completed." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # Module 04 — Files & Systems
 
@@ -49,6 +53,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/04-files-and-systems-topics.svg" alt="Animated list of the 8 source files in 04-files-and-systems" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

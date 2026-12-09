@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="assets/root-banner.svg" alt="cybersecurity-by-RDJ: animated banner. Status: Queued." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # 🛡️ cybersecurity-by-RDJ
 

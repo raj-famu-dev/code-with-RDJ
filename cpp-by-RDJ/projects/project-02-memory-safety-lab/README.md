@@ -61,6 +61,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-02-memory-safety-lab-topics.svg" alt="Animated list of the 7 source files in project-02-memory-safety-lab" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

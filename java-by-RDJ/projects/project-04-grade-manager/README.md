@@ -55,6 +55,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-04-grade-manager-topics.svg" alt="Animated list of the 1 source files in project-04-grade-manager" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

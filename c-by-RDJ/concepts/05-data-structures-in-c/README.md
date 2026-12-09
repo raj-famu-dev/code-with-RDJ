@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="../../assets/modules/05-data-structures-in-c-banner.svg" alt="Module 05 — Data Structures in C: animated banner. Status: Completed." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # Module 05 — Data Structures in C
 
@@ -49,6 +53,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/05-data-structures-in-c-topics.svg" alt="Animated list of the 7 source files in 05-data-structures-in-c" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

@@ -15,6 +15,10 @@
 <!-- rdj:topbar:end -->
 
 <div align="center">
+<!-- rdj:anim-banner:start -->
+<img src="../../assets/modules/03-structs-and-modularity-banner.svg" alt="Module 03 — Structs &amp; Modularity: animated banner. Status: Completed." width="100%"/>
+
+<!-- rdj:anim-banner:end -->
 
 # Module 03 — Structs & Modularity
 
@@ -49,6 +53,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/03-structs-and-modularity-topics.svg" alt="Animated list of the 9 source files in 03-structs-and-modularity" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

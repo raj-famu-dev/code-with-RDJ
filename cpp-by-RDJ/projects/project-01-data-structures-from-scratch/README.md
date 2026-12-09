@@ -61,6 +61,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-01-data-structures-from-scratch-topics.svg" alt="Animated list of the 6 source files in project-01-data-structures-from-scratch" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 

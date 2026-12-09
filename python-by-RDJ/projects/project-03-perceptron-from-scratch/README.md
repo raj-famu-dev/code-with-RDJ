@@ -61,6 +61,14 @@
 
 </details>
 <!-- rdj:toc:end -->
+<!-- rdj:anim-topics:start -->
+<div align="center">
+
+<img src="../../assets/modules/project-03-perceptron-from-scratch-topics.svg" alt="Animated list of the 1 source files in project-03-perceptron-from-scratch" width="100%"/>
+
+</div>
+
+<!-- rdj:anim-topics:end -->
 
 ---
 
