@@ -1,6 +1,8 @@
 <!-- rdj:topbar:start -->
 <div align="center">
 
+<a href="https://github.com/raj-famu-dev/code-with-RDJ/blob/main/RDJ-Portfolio/README.md"><img src="../../../assets/rdj-avatar.png" alt="Raj Patel (RDJ). Click to open my portfolio." title="Raj Patel (RDJ): click to open my portfolio" width="96" height="96"/></a>
+
 <sub>🏠 [Home](../../../README.md) › [⚙️ C++ Lab](../../README.md) › Concepts › Module 06 · Concurrency and Systems</sub>
 
 [![Explore projects by RDJ](https://img.shields.io/badge/%F0%9F%9A%80%20Explore-Projects%20by%20RDJ-F472B6?style=flat-square&labelColor=0D1330)](../../../Projects-by-RDJ/)
