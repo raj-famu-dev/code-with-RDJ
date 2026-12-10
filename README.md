@@ -31,6 +31,7 @@
 ![Location](https://img.shields.io/badge/Tallahassee%2C%20FL-22C55E?style=for-the-badge&logo=googlemaps&logoColor=white)
 [![Instagram](https://img.shields.io/badge/Instagram-@rdj__369-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rdj_369)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)
+[![CI](https://github.com/raj-famu-dev/code-with-RDJ/actions/workflows/ci.yml/badge.svg)](https://github.com/raj-famu-dev/code-with-RDJ/actions/workflows/ci.yml)
 
 ### *What can one disciplined CS student prove, in public, in 12 months?*
 
@@ -103,7 +104,6 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 | Track | Folder | State |
 |---|---|---|
 | ☕ **Java** | [`java-by-RDJ`](./java-by-RDJ) | **Active.** OOP, collections, concurrency, generics, streams, design patterns, data structures from scratch |
-| 📖 **Intro to Java (textbook notes)** | [`Introduction-to-Programming-using-JAVA`](./Introduction-to-Programming-using-JAVA) | **Started.** Chapter-by-chapter study notes for *Introduction to Java Programming* (Liang). Chapter 1 done |
 | 🐍 **Python** | [`python-by-RDJ`](./python-by-RDJ) | **Core completed.** 5 modules (OOP, file I/O and JSON, sockets, NumPy/Pandas) and 3 projects, all run and tested. FastAPI is next and not started |
 | 🤖 **AI engineering** | [`ai-engineering-by-RDJ`](./ai-engineering-by-RDJ) | **Next.** Placeholder folder. Starts after Python and FastAPI |
 | 🎨 **Portfolio** | [`RDJ-Portfolio`](./RDJ-Portfolio) | **Live component.** An interactive, dependency-free portfolio webpage: résumé, skills, experience, education, every lab in this repo with its honest status, the 12-month roadmap, a command palette and an in-page terminal |
@@ -150,7 +150,7 @@ A green checkmark is not free. A topic turns **completed** (green) only when the
 
 ## 🧾 Integrity: What Is Mine and What Is Not
 
-I use AI as a tutor and to help write code, and I say so on the page instead of hiding it.
+I use AI as a tutor and to help write and review code. The list below says which projects I wrote and debugged myself.
 
 - **Written by me:** Java `01-basics`, `02-oop`, `04-exceptions/_1`, `project-04-grade-manager`, and Python `01-basics`.
 - **What "completed" means:** written, run and explained in a walkthrough. It describes the artifact. It does not claim I could reproduce it from memory, and nothing here claims a skill level or a ranking.
