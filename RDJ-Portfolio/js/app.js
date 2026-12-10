@@ -89,6 +89,7 @@
   ["📍 " + D.location, "🎓 B.S. Computer Science, FAMU", "🟢 Open to internships and co-op", "🌍 Remote or relocation OK"].forEach(function (t) { $("#heroFacts").appendChild(h("span", { class: "chip", text: t })); });
   $("#heroCta").appendChild(h("a", { class: "btn primary", href: mailto("Hello Raj", "Hi Raj,\n\n"), text: "✉️ Email me" }));
   $("#heroCta").appendChild(h("a", { class: "btn", href: "#projects", text: "See my projects" }));
+  $("#heroCta").appendChild(h("a", { class: "btn", href: "assets/Raj_Patel_Resume.pdf", download: "Raj_Patel_Resume.pdf", text: "⬇️ Résumé (PDF)" }));
   [chan[1], chan[2], chan[3]].forEach(function (c) { $("#heroCta").appendChild(ext(c.url, c.ic + " " + c.label, "btn")); });
 
   (function typewriter() {
@@ -474,6 +475,7 @@
     { t: "Open the repository", k: "link", f: function () { openUrl(D.links.repo); } },
     { t: "Toggle light or dark theme", k: "action", f: toggleTheme },
     { t: "Open the terminal", k: "action", f: function () { toggleTerm(true); } },
+    { t: "Download my résumé (PDF)", k: "action", f: function () { location.href = "assets/Raj_Patel_Resume.pdf"; } },
     { t: "Print this page (résumé view)", k: "action", f: function () { window.print(); } }
   ];
   function palRender() {

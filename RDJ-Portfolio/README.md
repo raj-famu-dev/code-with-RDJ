@@ -31,6 +31,7 @@
 ![Seeking](https://img.shields.io/badge/Seeking-Internships%20%26%20Co--op-22C55E?style=for-the-badge) ![School](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge) ![GPA](https://img.shields.io/badge/Spring%202026%20GPA-4.00-7C3AED?style=for-the-badge) ![Stack](https://img.shields.io/badge/Stack-Java%20%C2%B7%20Python%20%C2%B7%20React%20%C2%B7%20AWS-0EA5E9?style=for-the-badge)
 
 <a href="./index.html"><img alt="Open the interactive page" src="https://img.shields.io/badge/%E2%96%B6%20Open%20the%20interactive%20page-index.html-22D3EE?style=for-the-badge&labelColor=0D1330"/></a>
+<a href="./assets/Raj_Patel_Resume.pdf"><img alt="Download my résumé as a PDF" src="https://img.shields.io/badge/%E2%AC%87%20R%C3%A9sum%C3%A9-Download%20PDF-F472B6?style=for-the-badge&labelColor=0D1330"/></a>
 
 *Scroll down for the whole résumé, or open the page for the animated version: particle hero, filters, timeline, terminal and command palette.*
 
@@ -442,6 +443,7 @@ A target turns green only with proof. Nothing is checked off yet, and that is de
 | ⏱️ **Experience timeline** | Four Walmart Canada roles that expand to show the details |
 | 🗂️ **Two project shelves** | "From my résumé" and "In this repository", with tag filters, a status filter and search |
 | 🎓 **Education explorer** | FAMU term grades and the three Sheridan years on tabs |
+| ⬇️ **Résumé download** | A two-page PDF of my résumé, made without my phone number, from the hero button or the palette |
 | 🧭 **Roadmap tracker** | The 12-month targets, all unchecked until there is proof |
 | ⌨️ **Command palette** | `Ctrl` or `⌘` + `K` to jump anywhere, copy my email or toggle the theme |
 | 💻 **In-page terminal** | Press the backtick key, then try `help`, `projects repo` or `sudo hire-me` |
@@ -494,7 +496,7 @@ RDJ-Portfolio/
 ├── css/style.css     theme, layout, light and dark modes, print styles
 ├── js/data.js        ALL content: résumé, projects, education, roadmap
 ├── js/app.js         rendering, particle network, palette, terminal, form
-└── assets/banner.svg animated README banner
+└── assets/           banner.svg (README banner) and Raj_Patel_Resume.pdf
 ```
 
 </details>

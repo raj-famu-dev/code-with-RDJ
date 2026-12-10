@@ -63,3 +63,10 @@ table.courses { width:100%; border-collapse:collapse; font-size:.9rem; margin-to
 .r-foot { text-align:center; color:#6b7699; font-size:.85rem; margin-top:18px; padding-top:14px; border-top:1px solid var(--line); }
 @media (max-width:640px) { dl.skills { grid-template-columns:1fr; } .job-head { flex-direction:column; gap:2px; } .when { white-space:normal; } }
 @media print { #bg, .stage, .r-nav { display:none !important; } body { background:#fff; color:#000; } .resume { background:#fff; border:0; box-shadow:none; width:100%; } .resume *, .r-name { color:#000 !important; background:none !important; } details > ul { display:block; } }
+
+/* profile avatar */
+.avatar { display: inline-block; width: 104px; height: 104px; margin: 0 0 10px; border-radius: 50%; line-height: 0; transition: transform .25s ease, filter .25s ease; filter: drop-shadow(0 6px 18px rgba(124,58,237,.45)); }
+.avatar img { width: 100%; height: 100%; border-radius: 50%; display: block; }
+.avatar:hover, .avatar:focus-visible { transform: scale(1.06) rotate(-2deg); filter: drop-shadow(0 8px 24px rgba(34,211,238,.55)); outline: none; }
+@media (prefers-reduced-motion: reduce) { .avatar { transition: none; } .avatar:hover, .avatar:focus-visible { transform: none; } }
+@media print { .avatar { display: none; } }

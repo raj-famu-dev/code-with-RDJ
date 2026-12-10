@@ -278,3 +278,10 @@ body.term-open #termBtn { display: none; }
 
 #palBtn { width: auto; padding: 0 10px; white-space: nowrap; }
 .kbd { white-space: nowrap; }
+
+/* profile avatar */
+.avatar { display: inline-block; width: 104px; height: 104px; margin: 0 0 14px; border-radius: 50%; line-height: 0; transition: transform .25s ease, filter .25s ease; filter: drop-shadow(0 6px 18px rgba(124, 58, 237, .45)); }
+.avatar img { width: 100%; height: 100%; border-radius: 50%; display: block; }
+.avatar:hover, .avatar:focus-visible { transform: scale(1.06) rotate(-2deg); filter: drop-shadow(0 8px 24px rgba(34, 211, 238, .55)); outline: none; }
+@media (prefers-reduced-motion: reduce) { .avatar { transition: none; } .avatar:hover, .avatar:focus-visible { transform: none; } }
+@media print { .avatar { display: none; } }
