@@ -36,7 +36,7 @@
 [Definition of Done](#-definition-of-done) •
 [Connect](#-lets-connect)
 
-⬅ [Project 06](../project-06-concurrent-file-processor/) · [Java Mastery Lab](../../README.md) · [Project 08](../project-08-llm-client-service/) ➡
+⬅ [Project 06](../project-06-concurrent-file-processor/) · [Java Lab](../../README.md) · [Project 08](../project-08-llm-client-service/) ➡
 
 </div>
 
@@ -128,7 +128,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>This is a specification. No code exists yet, and it turns ✅ only when there is a working, tested, runnable program.</sub>
 
-⬅ [Project 06](../project-06-concurrent-file-processor/) · [Java Mastery Lab](../../README.md) · [Project 08](../project-08-llm-client-service/) ➡
+⬅ [Project 06](../project-06-concurrent-file-processor/) · [Java Lab](../../README.md) · [Project 08](../project-08-llm-client-service/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

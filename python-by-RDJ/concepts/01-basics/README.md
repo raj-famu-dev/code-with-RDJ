@@ -77,17 +77,17 @@ This is the Python companion to `java-mastery-lab`'s `01-basics` — same 11 top
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_HelloWorld.py` | Program structure & output | ✅ |
-| 2 | `_2_VariablesAndDataTypes.py` | Variables & dynamic typing | ✅ |
-| 3 | `_3_Operators.py` | Arithmetic, logical, membership, identity ops | ✅ |
-| 4 | `_4_TypeCasting.py` | Type conversion functions | ✅ |
-| 5 | `_5_ControlFlow.py` | if/elif/else, match-case | ✅ |
-| 6 | `_6_Loops.py` | for, while, no do-while | ✅ |
-| 7 | `_7_Arrays.py` | Lists, slicing, tuples | ✅ |
-| 8 | `_8_Strings.py` | String methods & immutability | ✅ |
-| 9 | `_9_Functions.py` | def, *args, **kwargs | ✅ |
-| 10 | `_10_UserInput.py` | input() | ✅ |
-| 11 | `_11_OutputFormating.py` | f-strings | ✅ |
+| 1 | [`_1_HelloWorld.py`](./_1_HelloWorld.py) · [📝 walkthrough](./_1_HelloWorld.md) | Program structure & output | ✅ |
+| 2 | [`_2_VariablesAndDataTypes.py`](./_2_VariablesAndDataTypes.py) · [📝 walkthrough](./_2_VariablesAndDataTypes.md) | Variables & dynamic typing | ✅ |
+| 3 | [`_3_Operators.py`](./_3_Operators.py) · [📝 walkthrough](./_3_Operators.md) | Arithmetic, logical, membership, identity ops | ✅ |
+| 4 | [`_4_TypeCasting.py`](./_4_TypeCasting.py) · [📝 walkthrough](./_4_TypeCasting.md) | Type conversion functions | ✅ |
+| 5 | [`_5_ControlFlow.py`](./_5_ControlFlow.py) · [📝 walkthrough](./_5_ControlFlow.md) | if/elif/else, match-case | ✅ |
+| 6 | [`_6_Loops.py`](./_6_Loops.py) · [📝 walkthrough](./_6_Loops.md) | for, while, no do-while | ✅ |
+| 7 | [`_7_Arrays.py`](./_7_Arrays.py) · [📝 walkthrough](./_7_Arrays.md) | Lists, slicing, tuples | ✅ |
+| 8 | [`_8_Strings.py`](./_8_Strings.py) · [📝 walkthrough](./_8_Strings.md) | String methods & immutability | ✅ |
+| 9 | [`_9_Functions.py`](./_9_Functions.py) · [📝 walkthrough](./_9_Functions.md) | def, *args, **kwargs | ✅ |
+| 10 | [`_10_UserInput.py`](./_10_UserInput.py) · [📝 walkthrough](./_10_UserInput.md) | input() | ✅ |
+| 11 | [`_11_OutputFormating.py`](./_11_OutputFormating.py) · [📝 walkthrough](./_11_OutputFormating.md) | f-strings | ✅ |
 
 ---
 

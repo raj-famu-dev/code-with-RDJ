@@ -196,7 +196,6 @@ java -cp out _5_BinarySearchTree
 
 The same command compiles every concept folder. The completed files run non-interactively on plain JDK 21 and terminate. `05-multithreading` prints timing-dependent output by design, `09-modern-java/_6_HttpClient` uses a local server so it runs offline, and `01-basics/_10_UserInput` waits for keyboard input.
 
-> **Known issue:** `02-oop/_15` declares `static void main()` (the preview instance-main syntax), so on JDK 21 it compiles but reports "Main method not found" unless run with `--enable-preview`. Fix pending: change it to `public static void main(String[] args)`.
 
 ---
 
@@ -234,7 +233,7 @@ I'm not there yet. But I'm not guessing at how to get there either: I have a pla
 |---|---|
 | 🐍 [Python Lab](../python-by-RDJ/README.md) | The language used for the networking demos; its [`04-network-sockets`](../python-by-RDJ/concepts/04-network-sockets) module is the hands-on sockets companion. |
 | ⚙️ [C++ Lab](../cpp-by-RDJ/README.md) | Memory, threads and systems; its [`06-concurrency-and-systems`](../cpp-by-RDJ/concepts/06-concurrency-and-systems) module has loopback sockets in C++. |
-| 🌐 [Computer Network Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
+| 🌐 [Computer Networks Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
 
 ---
 
@@ -272,7 +271,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough. `01`, `02`, `04/_1` and `project-04` are my own work.</sub>
 
-[⬅ Back to the repository](../README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

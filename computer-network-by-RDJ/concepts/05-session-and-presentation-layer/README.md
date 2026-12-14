@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 04](../04-transport-layer/) · [Computer Network Lab](../../README.md) · [Module 06](../06-application-layer/) ➡
+⬅ [Module 04](../04-transport-layer/) · [Computer Networks Lab](../../README.md) · [Module 06](../06-application-layer/) ➡
 
 </div>
 
@@ -382,7 +382,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 04](../04-transport-layer/) · [Computer Network Lab](../../README.md) · [Module 06](../06-application-layer/) ➡
+⬅ [Module 04](../04-transport-layer/) · [Computer Networks Lab](../../README.md) · [Module 06](../06-application-layer/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

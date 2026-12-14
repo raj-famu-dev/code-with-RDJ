@@ -37,7 +37,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 11](../11-testing/) · [Java Mastery Lab](../../README.md) · [Module 13](../13-design-patterns/) ➡
+⬅ [Module 11](../11-testing/) · [Java Lab](../../README.md) · [Module 13](../13-design-patterns/) ➡
 
 </div>
 
@@ -118,7 +118,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Nothing in this folder is written yet. This page is the plan, and it stays ⬜ until there is evidence.</sub>
 
-⬅ [Module 11](../11-testing/) · [Java Mastery Lab](../../README.md) · [Module 13](../13-design-patterns/) ➡
+⬅ [Module 11](../11-testing/) · [Java Lab](../../README.md) · [Module 13](../13-design-patterns/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

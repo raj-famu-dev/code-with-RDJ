@@ -38,7 +38,7 @@
 [Possible Extensions](#-possible-extensions) •
 [Connect](#-lets-connect)
 
-[Java Mastery Lab](../../README.md) · [Project 02](../project-02-todo-app/) ➡
+[Java Lab](../../README.md) · [Project 02](../project-02-todo-app/) ➡
 
 </div>
 
@@ -141,7 +141,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>This is a specification. No code exists yet, and it turns ✅ only when there is a working, tested, runnable program.</sub>
 
-[Java Mastery Lab](../../README.md) · [Project 02](../project-02-todo-app/) ➡
+[Java Lab](../../README.md) · [Project 02](../project-02-todo-app/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

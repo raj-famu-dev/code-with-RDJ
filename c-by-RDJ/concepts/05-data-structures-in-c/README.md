@@ -79,13 +79,13 @@
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_DynamicArray.c` | `realloc` growth, amortized O(1) append, measured copies per add | ✅ |
-| 2 | `_2_LinkedList.c` | Singly then doubly linked, O(1) insert/remove with the node | ✅ |
-| 3 | `_3_StackAndQueue.c` | On the linked list; on the dynamic array; overflow by design | ✅ |
-| 4 | `_4_HashTable.c` | Chaining, hashing strings (djb2/FNV), load factor and resize | ✅ |
-| 5 | `_5_Sorting.c` | `qsort` with comparators, plus hand-rolled quicksort and mergesort | ✅ |
-| 6 | `_6_Searching.c` | `bsearch`, hand-rolled binary search, why sorted input is the contract | ✅ |
-| 7 | `_7_TestingInC.c` | `assert`, a tiny harness in the repo's style (`N checks, 0 failed`), valgrind vs sanitizers | ✅ |
+| 1 | [`_1_DynamicArray.c`](./_1_DynamicArray.c) · [📝 walkthrough](./_1_DynamicArray.md) | `realloc` growth, amortized O(1) append, measured copies per add | ✅ |
+| 2 | [`_2_LinkedList.c`](./_2_LinkedList.c) · [📝 walkthrough](./_2_LinkedList.md) | Singly then doubly linked, O(1) insert/remove with the node | ✅ |
+| 3 | [`_3_StackAndQueue.c`](./_3_StackAndQueue.c) · [📝 walkthrough](./_3_StackAndQueue.md) | On the linked list; on the dynamic array; overflow by design | ✅ |
+| 4 | [`_4_HashTable.c`](./_4_HashTable.c) · [📝 walkthrough](./_4_HashTable.md) | Chaining, hashing strings (djb2/FNV), load factor and resize | ✅ |
+| 5 | [`_5_Sorting.c`](./_5_Sorting.c) · [📝 walkthrough](./_5_Sorting.md) | `qsort` with comparators, plus hand-rolled quicksort and mergesort | ✅ |
+| 6 | [`_6_Searching.c`](./_6_Searching.c) · [📝 walkthrough](./_6_Searching.md) | `bsearch`, hand-rolled binary search, why sorted input is the contract | ✅ |
+| 7 | [`_7_TestingInC.c`](./_7_TestingInC.c) · [📝 walkthrough](./_7_TestingInC.md) | `assert`, a tiny harness in the repo's style (`N checks, 0 failed`), valgrind vs sanitizers | ✅ |
 
 ---
 
@@ -136,7 +136,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+⬅ [Module 04](../04-files-and-systems/) · [C Lab](../../README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

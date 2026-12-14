@@ -212,7 +212,7 @@ gcc -std=c17 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -o demo _N
 | ☕ [Java Lab](../java-by-RDJ/README.md) | The foundation language; [`14-dsa-in-java`](../java-by-RDJ/concepts/14-dsa-in-java) builds the same structures this lab rebuilds with `malloc`. |
 | 🐍 [Python Lab](../python-by-RDJ/README.md) | The language used for the networking demos; its [`04-network-sockets`](../python-by-RDJ/concepts/04-network-sockets) module is the hands-on sockets companion. |
 | ⚙️ [C++ Lab](../cpp-by-RDJ/README.md) | The layer above: RAII, smart pointers, threads. Its [`project-02-memory-safety-lab`](../cpp-by-RDJ/projects/project-02-memory-safety-lab) is the model for this lab's sanitizer demos. |
-| 🌐 [Computer Network Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
+| 🌐 [Computer Networks Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
 
 ---
 
@@ -248,7 +248,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough. All 40 concept topic files are compiled and verified by me. The two projects are still starters.</sub>
 
-[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

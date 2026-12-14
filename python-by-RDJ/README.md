@@ -44,7 +44,7 @@
 [How I Work](#-how-i-work) •
 [Connect](#-lets-connect)
 
-[⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 
 </div>
 
@@ -184,9 +184,9 @@ Instead of hiding behind high-level libraries, I focus on understanding how thin
 
 | Lab | What it covers |
 |---|---|
-| ☕ [Java Mastery Lab](../java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
+| ☕ [Java Lab](../java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
 | ⚙️ [C++ Lab](../cpp-by-RDJ/README.md) | Memory, threads and systems; its [`06-concurrency-and-systems`](../cpp-by-RDJ/concepts/06-concurrency-and-systems) module has loopback sockets in C++. |
-| 🌐 [Computer Network Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
+| 🌐 [Computer Networks Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
 
 ---
 
@@ -224,7 +224,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough. 01-basics is my own work.</sub>
 
-[⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

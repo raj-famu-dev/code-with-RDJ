@@ -32,7 +32,10 @@ def get_current_user(
     db: Annotated[Session, Depends(get_db)],
 ) -> User:
     user_id = decode_access_token(token)
-    user = db.get(User, int(user_id))
+    try:
+        user = db.get(User, int(user_id))
+    except ValueError:
+        user = None
     if user is None:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

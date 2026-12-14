@@ -79,14 +79,14 @@
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_PointersAndAddresses.c` | `&` and `*`, `NULL`, pointer size, multiple indirection | ✅ |
-| 2 | `_2_PointerArithmetic.c` | Element-sized steps, one-past-the-end legality, `ptrdiff_t` | ✅ |
-| 3 | `_3_ArraysAndPointers.c` | Array-to-pointer decay, `a[i]` as `*(a+i)`, 2-D arrays vs pointer-to-pointer | ✅ |
-| 4 | `_4_StringsAsCharPointers.c` | String literals (read-only!) vs `char` arrays, ownership of strings | ✅ |
-| 5 | `_5_StackVsHeap.c` | `malloc`/`calloc`/`realloc`/`free`, automatic vs dynamic lifetime | ✅ |
-| 6 | `_6_MemoryBugsAndSanitizers.c` | The classic bugs — use-after-free, heap overflow, leak, double-free — each caught by ASan/UBSan, then fixed | ✅ |
-| 7 | `_7_ConstAndVoidPointers.c` | `const` correctness in C, `void*` casting rules, why C has no `new` | ✅ |
-| 8 | `_8_MemoryOwnershipPatterns.c` | Who frees: cleanup paths, the `goto cleanup` idiom, documenting ownership in APIs | ✅ |
+| 1 | [`_1_PointersAndAddresses.c`](./_1_PointersAndAddresses.c) · [📝 walkthrough](./_1_PointersAndAddresses.md) | `&` and `*`, `NULL`, pointer size, multiple indirection | ✅ |
+| 2 | [`_2_PointerArithmetic.c`](./_2_PointerArithmetic.c) · [📝 walkthrough](./_2_PointerArithmetic.md) | Element-sized steps, one-past-the-end legality, `ptrdiff_t` | ✅ |
+| 3 | [`_3_ArraysAndPointers.c`](./_3_ArraysAndPointers.c) · [📝 walkthrough](./_3_ArraysAndPointers.md) | Array-to-pointer decay, `a[i]` as `*(a+i)`, 2-D arrays vs pointer-to-pointer | ✅ |
+| 4 | [`_4_StringsAsCharPointers.c`](./_4_StringsAsCharPointers.c) · [📝 walkthrough](./_4_StringsAsCharPointers.md) | String literals (read-only!) vs `char` arrays, ownership of strings | ✅ |
+| 5 | [`_5_StackVsHeap.c`](./_5_StackVsHeap.c) · [📝 walkthrough](./_5_StackVsHeap.md) | `malloc`/`calloc`/`realloc`/`free`, automatic vs dynamic lifetime | ✅ |
+| 6 | [`_6_MemoryBugsAndSanitizers.c`](./_6_MemoryBugsAndSanitizers.c) · [📝 walkthrough](./_6_MemoryBugsAndSanitizers.md) | The classic bugs — use-after-free, heap overflow, leak, double-free — each caught by ASan/UBSan, then fixed | ✅ |
+| 7 | [`_7_ConstAndVoidPointers.c`](./_7_ConstAndVoidPointers.c) · [📝 walkthrough](./_7_ConstAndVoidPointers.md) | `const` correctness in C, `void*` casting rules, why C has no `new` | ✅ |
+| 8 | [`_8_MemoryOwnershipPatterns.c`](./_8_MemoryOwnershipPatterns.c) · [📝 walkthrough](./_8_MemoryOwnershipPatterns.md) | Who frees: cleanup paths, the `goto cleanup` idiom, documenting ownership in APIs | ✅ |
 
 ---
 
@@ -137,7 +137,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+⬅ [Module 01](../01-basics/) · [C Lab](../../README.md) · [Module 03](../03-structs-and-modularity/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

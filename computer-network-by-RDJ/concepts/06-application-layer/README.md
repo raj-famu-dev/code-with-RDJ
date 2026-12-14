@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 05](../05-session-and-presentation-layer/) · [Computer Network Lab](../../README.md) · [Module 07](../07-wireless-security-and-tools/) ➡
+⬅ [Module 05](../05-session-and-presentation-layer/) · [Computer Networks Lab](../../README.md) · [Module 07](../07-wireless-security-and-tools/) ➡
 
 </div>
 
@@ -521,7 +521,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 05](../05-session-and-presentation-layer/) · [Computer Network Lab](../../README.md) · [Module 07](../07-wireless-security-and-tools/) ➡
+⬅ [Module 05](../05-session-and-presentation-layer/) · [Computer Networks Lab](../../README.md) · [Module 07](../07-wireless-security-and-tools/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

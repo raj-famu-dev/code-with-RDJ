@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 07](../07-file-io/) · [Java Mastery Lab](../../README.md) · [Module 09](../09-modern-java/) ➡
+⬅ [Module 07](../07-file-io/) · [Java Lab](../../README.md) · [Module 09](../09-modern-java/) ➡
 
 </div>
 
@@ -201,7 +201,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 07](../07-file-io/) · [Java Mastery Lab](../../README.md) · [Module 09](../09-modern-java/) ➡
+⬅ [Module 07](../07-file-io/) · [Java Lab](../../README.md) · [Module 09](../09-modern-java/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

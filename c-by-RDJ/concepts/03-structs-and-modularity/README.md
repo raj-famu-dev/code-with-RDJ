@@ -79,14 +79,14 @@
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_Structs.c` | Definition, designated initializers, assignment semantics | ✅ |
-| 2 | `_2_Typedef.c` | Naming types, opaque structs (the C "private class") | ✅ |
-| 3 | `_3_NestedAndArrayOfStructs.c` | Composition in C: structs in structs, arrays of records | ✅ |
-| 4 | `_4_PassingStructs.c` | By value (copy) vs by pointer, `const struct *`, returning pointers safely | ✅ |
-| 5 | `_5_Unions.c` | Overlapping storage, type punning and its (UB) edges, tagged unions | ✅ |
-| 6 | `_6_EnumsAndBitfields.c` | Enums as ints, bitfields for packed flags, `sizeof` surprises | ✅ |
-| 7 | `_7_FunctionPointers.c` | Callbacks, `qsort` comparators, dispatch tables — C's polymorphism | ✅ |
-| 8 | `_8_HeadersAndLinking.c` | Include guards, `extern`, `static` linkage, multi-file builds, the linker's job | ✅ |
+| 1 | [`_1_Structs.c`](./_1_Structs.c) · [📝 walkthrough](./_1_Structs.md) | Definition, designated initializers, assignment semantics | ✅ |
+| 2 | [`_2_Typedef.c`](./_2_Typedef.c) · [📝 walkthrough](./_2_Typedef.md) | Naming types, opaque structs (the C "private class") | ✅ |
+| 3 | [`_3_NestedAndArrayOfStructs.c`](./_3_NestedAndArrayOfStructs.c) · [📝 walkthrough](./_3_NestedAndArrayOfStructs.md) | Composition in C: structs in structs, arrays of records | ✅ |
+| 4 | [`_4_PassingStructs.c`](./_4_PassingStructs.c) · [📝 walkthrough](./_4_PassingStructs.md) | By value (copy) vs by pointer, `const struct *`, returning pointers safely | ✅ |
+| 5 | [`_5_Unions.c`](./_5_Unions.c) · [📝 walkthrough](./_5_Unions.md) | Overlapping storage, type punning and its (UB) edges, tagged unions | ✅ |
+| 6 | [`_6_EnumsAndBitfields.c`](./_6_EnumsAndBitfields.c) · [📝 walkthrough](./_6_EnumsAndBitfields.md) | Enums as ints, bitfields for packed flags, `sizeof` surprises | ✅ |
+| 7 | [`_7_FunctionPointers.c`](./_7_FunctionPointers.c) · [📝 walkthrough](./_7_FunctionPointers.md) | Callbacks, `qsort` comparators, dispatch tables — C's polymorphism | ✅ |
+| 8 | [`_8_HeadersAndLinking.c`](./_8_HeadersAndLinking.c) · [📝 walkthrough](./_8_HeadersAndLinking.md) | Include guards, `extern`, `static` linkage, multi-file builds, the linker's job | ✅ |
 
 ---
 
@@ -137,7 +137,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+⬅ [Module 02](../02-pointers-and-memory/) · [C Lab](../../README.md) · [Module 04](../04-files-and-systems/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

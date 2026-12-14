@@ -37,7 +37,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 14](../14-dsa-in-java/) · [Java Mastery Lab](../../README.md)
+⬅ [Module 14](../14-dsa-in-java/) · [Java Lab](../../README.md)
 
 </div>
 
@@ -122,7 +122,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Nothing in this folder is written yet. This page is the plan, and it stays ⬜ until there is evidence.</sub>
 
-⬅ [Module 14](../14-dsa-in-java/) · [Java Mastery Lab](../../README.md)
+⬅ [Module 14](../14-dsa-in-java/) · [Java Lab](../../README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

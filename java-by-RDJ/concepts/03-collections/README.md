@@ -40,7 +40,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 02](../02-oop/) · [Java Mastery Lab](../../README.md) · [Module 04](../04-exceptions/) ➡
+⬅ [Module 02](../02-oop/) · [Java Lab](../../README.md) · [Module 04](../04-exceptions/) ➡
 
 </div>
 
@@ -249,7 +249,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 02](../02-oop/) · [Java Mastery Lab](../../README.md) · [Module 04](../04-exceptions/) ➡
+⬅ [Module 02](../02-oop/) · [Java Lab](../../README.md) · [Module 04](../04-exceptions/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

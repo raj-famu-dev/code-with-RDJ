@@ -40,7 +40,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 03](../03-collections/) · [Java Mastery Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
+⬅ [Module 03](../03-collections/) · [Java Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
 
 </div>
 
@@ -211,7 +211,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough. `_1`'s `.java` is my own code.</sub>
 
-⬅ [Module 03](../03-collections/) · [Java Mastery Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
+⬅ [Module 03](../03-collections/) · [Java Lab](../../README.md) · [Module 05](../05-multithreading/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

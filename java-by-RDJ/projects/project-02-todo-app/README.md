@@ -38,7 +38,7 @@
 [Possible Extensions](#-possible-extensions) •
 [Connect](#-lets-connect)
 
-⬅ [Project 01](../project-01-calculator/) · [Java Mastery Lab](../../README.md) · [Project 03](../project-03-bank-system/) ➡
+⬅ [Project 01](../project-01-calculator/) · [Java Lab](../../README.md) · [Project 03](../project-03-bank-system/) ➡
 
 </div>
 
@@ -142,7 +142,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>This is a specification. No code exists yet, and it turns ✅ only when there is a working, tested, runnable program.</sub>
 
-⬅ [Project 01](../project-01-calculator/) · [Java Mastery Lab](../../README.md) · [Project 03](../project-03-bank-system/) ➡
+⬅ [Project 01](../project-01-calculator/) · [Java Lab](../../README.md) · [Project 03](../project-03-bank-system/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 01](../01-introduction-and-physical-layer/) · [Computer Network Lab](../../README.md) · [Module 03](../03-network-layer/) ➡
+⬅ [Module 01](../01-introduction-and-physical-layer/) · [Computer Networks Lab](../../README.md) · [Module 03](../03-network-layer/) ➡
 
 </div>
 
@@ -441,7 +441,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 01](../01-introduction-and-physical-layer/) · [Computer Network Lab](../../README.md) · [Module 03](../03-network-layer/) ➡
+⬅ [Module 01](../01-introduction-and-physical-layer/) · [Computer Networks Lab](../../README.md) · [Module 03](../03-network-layer/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

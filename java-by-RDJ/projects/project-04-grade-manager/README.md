@@ -39,7 +39,7 @@
 [Files](#-files) •
 [Connect](#-lets-connect)
 
-⬅ [Project 03](../project-03-bank-system/) · [Java Mastery Lab](../../README.md) · [Project 05](../project-05-contact-book/) ➡
+⬅ [Project 03](../project-03-bank-system/) · [Java Lab](../../README.md) · [Project 05](../project-05-contact-book/) ➡
 
 </div>
 
@@ -183,7 +183,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Every file and walkthrough in this folder was written by me.</sub>
 
-⬅ [Project 03](../project-03-bank-system/) · [Java Mastery Lab](../../README.md) · [Project 05](../project-05-contact-book/) ➡
+⬅ [Project 03](../project-03-bank-system/) · [Java Lab](../../README.md) · [Project 05](../project-05-contact-book/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

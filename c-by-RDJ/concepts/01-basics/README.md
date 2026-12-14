@@ -79,15 +79,15 @@
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_HelloWorldAndCompilation.c` | The gcc pipeline (preprocess → compile → assemble → link); flags: `-std=c17 -Wall -Wextra -Wpedantic` | ✅ |
-| 2 | `_2_VariablesAndTypes.c` | Fixed-width types (`stdint.h`), `sizeof`, `limits.h`, signed vs unsigned | ✅ |
-| 3 | `_3_OperatorsAndCasting.c` | Integer promotion, truncation, and **signed overflow is undefined behavior** (UBSan demo) | ✅ |
-| 4 | `_4_ControlFlow.c` | `if`/`else`, `switch` with fall-through semantics | ✅ |
-| 5 | `_5_Loops.c` | `for`/`while`/`do-while`, `break`/`continue` | ✅ |
-| 6 | `_6_Arrays.c` | Fixed-size arrays, initializer lists, **no bounds checking** | ✅ |
-| 7 | `_7_StringsAndStringH.c` | `char` arrays and `'\0'`, `string.h`, why `gets()` is banned (and `fgets()` isn't) | ✅ |
-| 8 | `_8_FunctionsAndPrototypes.c` | Prototypes, pass-by-value only, the header/source split | ✅ |
-| 9 | `_9_FormattedIO.c` | `printf`/`scanf` specifiers, return values you must check, buffer pitfalls | ✅ |
+| 1 | [`_1_HelloWorldAndCompilation.c`](./_1_HelloWorldAndCompilation.c) · [📝 walkthrough](./_1_HelloWorldAndCompilation.md) | The gcc pipeline (preprocess → compile → assemble → link); flags: `-std=c17 -Wall -Wextra -Wpedantic` | ✅ |
+| 2 | [`_2_VariablesAndTypes.c`](./_2_VariablesAndTypes.c) · [📝 walkthrough](./_2_VariablesAndTypes.md) | Fixed-width types (`stdint.h`), `sizeof`, `limits.h`, signed vs unsigned | ✅ |
+| 3 | [`_3_OperatorsAndCasting.c`](./_3_OperatorsAndCasting.c) · [📝 walkthrough](./_3_OperatorsAndCasting.md) | Integer promotion, truncation, and **signed overflow is undefined behavior** (UBSan demo) | ✅ |
+| 4 | [`_4_ControlFlow.c`](./_4_ControlFlow.c) · [📝 walkthrough](./_4_ControlFlow.md) | `if`/`else`, `switch` with fall-through semantics | ✅ |
+| 5 | [`_5_Loops.c`](./_5_Loops.c) · [📝 walkthrough](./_5_Loops.md) | `for`/`while`/`do-while`, `break`/`continue` | ✅ |
+| 6 | [`_6_Arrays.c`](./_6_Arrays.c) · [📝 walkthrough](./_6_Arrays.md) | Fixed-size arrays, initializer lists, **no bounds checking** | ✅ |
+| 7 | [`_7_StringsAndStringH.c`](./_7_StringsAndStringH.c) · [📝 walkthrough](./_7_StringsAndStringH.md) | `char` arrays and `'\0'`, `string.h`, why `gets()` is banned (and `fgets()` isn't) | ✅ |
+| 8 | [`_8_FunctionsAndPrototypes.c`](./_8_FunctionsAndPrototypes.c) · [📝 walkthrough](./_8_FunctionsAndPrototypes.md) | Prototypes, pass-by-value only, the header/source split | ✅ |
+| 9 | [`_9_FormattedIO.c`](./_9_FormattedIO.c) · [📝 walkthrough](./_9_FormattedIO.md) | `printf`/`scanf` specifiers, return values you must check, buffer pitfalls | ✅ |
 
 ---
 
@@ -135,7 +135,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+[C Lab](../../README.md) · [Module 02](../02-pointers-and-memory/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

@@ -79,14 +79,14 @@
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | `_1_FileOpenAndClose.c` | `fopen`/`fclose`, modes (`r`, `w`, `a`, `b`), checking for failure | ✅ |
-| 2 | `_2_TextIO.c` | `fgets` + `sscanf` (the safe pattern), `fprintf`, buffering | ✅ |
-| 3 | `_3_BinaryIO.c` | `fread`/`fwrite`, struct packing, endianness, magic headers | ✅ |
-| 4 | `_4_ErrnoAndExitCodes.c` | `errno`, `perror`/`strerror`, exit codes as the CLI contract | ✅ |
-| 5 | `_5_CommandLineArguments.c` | `argc`/`argv`, option parsing, stdin/stdout as files | ✅ |
-| 6 | `_6_PreprocessorAndMacros.c` | `#define` pitfalls, `#ifdef`, include guards, `static inline` in headers | ✅ |
-| 7 | `_7_MakeAndBuilds.c` | A real Makefile: targets, dependencies, `make clean` (matching `cpp-by-RDJ` projects) | ✅ |
-| 8 | `_8_FlexibleArrayMembers.c` | The `struct { size_t n; T data[]; }` pattern for malloc'd records | ✅ |
+| 1 | [`_1_FileOpenAndClose.c`](./_1_FileOpenAndClose.c) · [📝 walkthrough](./_1_FileOpenAndClose.md) | `fopen`/`fclose`, modes (`r`, `w`, `a`, `b`), checking for failure | ✅ |
+| 2 | [`_2_TextIO.c`](./_2_TextIO.c) · [📝 walkthrough](./_2_TextIO.md) | `fgets` + `sscanf` (the safe pattern), `fprintf`, buffering | ✅ |
+| 3 | [`_3_BinaryIO.c`](./_3_BinaryIO.c) · [📝 walkthrough](./_3_BinaryIO.md) | `fread`/`fwrite`, struct packing, endianness, magic headers | ✅ |
+| 4 | [`_4_ErrnoAndExitCodes.c`](./_4_ErrnoAndExitCodes.c) · [📝 walkthrough](./_4_ErrnoAndExitCodes.md) | `errno`, `perror`/`strerror`, exit codes as the CLI contract | ✅ |
+| 5 | [`_5_CommandLineArguments.c`](./_5_CommandLineArguments.c) · [📝 walkthrough](./_5_CommandLineArguments.md) | `argc`/`argv`, option parsing, stdin/stdout as files | ✅ |
+| 6 | [`_6_PreprocessorAndMacros.c`](./_6_PreprocessorAndMacros.c) · [📝 walkthrough](./_6_PreprocessorAndMacros.md) | `#define` pitfalls, `#ifdef`, include guards, `static inline` in headers | ✅ |
+| 7 | [`_7_MakeAndBuilds.c`](./_7_MakeAndBuilds.c) · [📝 walkthrough](./_7_MakeAndBuilds.md) | A real Makefile: targets, dependencies, `make clean` (matching `cpp-by-RDJ` projects) | ✅ |
+| 8 | [`_8_FlexibleArrayMembers.c`](./_8_FlexibleArrayMembers.c) · [📝 walkthrough](./_8_FlexibleArrayMembers.md) | The `struct { size_t n; T data[]; }` pattern for malloc'd records | ✅ |
 
 ---
 
@@ -135,7 +135,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+⬅ [Module 03](../03-structs-and-modularity/) · [C Lab](../../README.md) · [Module 05](../05-data-structures-in-c/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

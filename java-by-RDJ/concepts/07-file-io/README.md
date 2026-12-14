@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 06](../06-generics/) · [Java Mastery Lab](../../README.md) · [Module 08](../08-lambdas-streams/) ➡
+⬅ [Module 06](../06-generics/) · [Java Lab](../../README.md) · [Module 08](../08-lambdas-streams/) ➡
 
 </div>
 
@@ -192,7 +192,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 06](../06-generics/) · [Java Mastery Lab](../../README.md) · [Module 08](../08-lambdas-streams/) ➡
+⬅ [Module 06](../06-generics/) · [Java Lab](../../README.md) · [Module 08](../08-lambdas-streams/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

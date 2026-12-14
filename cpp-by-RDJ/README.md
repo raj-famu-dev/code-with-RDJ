@@ -42,7 +42,7 @@
 [Progress Log](#-progress-log) •
 [Connect](#-lets-connect)
 
-[⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 
 </div>
 
@@ -154,9 +154,9 @@ make sanitize
 
 | Lab | What it covers |
 |---|---|
-| ☕ [Java Mastery Lab](../java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
+| ☕ [Java Lab](../java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
 | 🐍 [Python Lab](../python-by-RDJ/README.md) | The language used for the networking demos; its [`04-network-sockets`](../python-by-RDJ/concepts/04-network-sockets) module is the hands-on sockets companion. |
-| 🌐 [Computer Network Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
+| 🌐 [Computer Networks Lab](../computer-network-by-RDJ/README.md) | How the network stack works, protocol by protocol, with runnable simulators. |
 
 ---
 
@@ -194,7 +194,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-[⬅ Back to the repository](../README.md) · [Java Mastery Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

@@ -24,6 +24,17 @@ jobs:
       - name: Compile every source file
         run: python3 .github/scripts/verify_all.py
 
+  readmes:
+    name: README header, footer and links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check every README
+        run: python3 .github/scripts/check_readmes.py
+
   python-tests:
     name: Python tests
     runs-on: ubuntu-latest

@@ -39,7 +39,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-[Computer Network Lab](../../README.md) · [Module 02](../02-data-link-layer/) ➡
+[Computer Networks Lab](../../README.md) · [Module 02](../02-data-link-layer/) ➡
 
 </div>
 
@@ -505,7 +505,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-[Computer Network Lab](../../README.md) · [Module 02](../02-data-link-layer/) ➡
+[Computer Networks Lab](../../README.md) · [Module 02](../02-data-link-layer/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

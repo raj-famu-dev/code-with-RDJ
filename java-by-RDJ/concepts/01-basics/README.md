@@ -37,7 +37,7 @@
 [Concept Log](#-concept-log) •
 [Connect](#-lets-connect)
 
-[Java Mastery Lab](../../README.md) · [Module 02](../02-oop/) ➡
+[Java Lab](../../README.md) · [Module 02](../02-oop/) ➡
 
 </div>
 
@@ -427,7 +427,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Every file and walkthrough in this folder was written by me.</sub>
 
-[Java Mastery Lab](../../README.md) · [Module 02](../02-oop/) ➡
+[Java Lab](../../README.md) · [Module 02](../02-oop/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

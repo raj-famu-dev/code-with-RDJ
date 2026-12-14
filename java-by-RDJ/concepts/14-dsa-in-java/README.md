@@ -40,7 +40,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 13](../13-design-patterns/) · [Java Mastery Lab](../../README.md) · [Module 15](../15-spring-boot/) ➡
+⬅ [Module 13](../13-design-patterns/) · [Java Lab](../../README.md) · [Module 15](../15-spring-boot/) ➡
 
 </div>
 
@@ -223,7 +223,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-⬅ [Module 13](../13-design-patterns/) · [Java Mastery Lab](../../README.md) · [Module 15](../15-spring-boot/) ➡
+⬅ [Module 13](../13-design-patterns/) · [Java Lab](../../README.md) · [Module 15](../15-spring-boot/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

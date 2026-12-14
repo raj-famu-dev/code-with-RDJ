@@ -3,7 +3,7 @@
 // MAIN: everything comes together here
 // ============================================
 public class _15_UnderstaningTheBasicsOfOpps {
-    static void main() {
+    public static void main(String[] args) {
         // Animals animal = new Animals("Generic", 1, "Unknown");
         // COMPILE ERROR - Animal is abstract, cannot be instantiated directly
 

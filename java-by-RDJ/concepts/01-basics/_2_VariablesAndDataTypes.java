@@ -1,7 +1,7 @@
 // Tags: #Java #Basics #VariablesDataTypes | @rdj_369 | Java 21 (JDK 21)
 public class _2_VariablesAndDataTypes{
 
-    static void main() {
+    public static void main(String[] args) {
         // ============================================
         // SECTION 1: PRIMITIVE DATA TYPES
         // Java has 8 primitive types - these store actual values directly,

@@ -37,7 +37,7 @@
 [Concept Log](#-concept-log) •
 [Connect](#-lets-connect)
 
-⬅ [Module 01](../01-basics/) · [Java Mastery Lab](../../README.md) · [Module 03](../03-collections/) ➡
+⬅ [Module 01](../01-basics/) · [Java Lab](../../README.md) · [Module 03](../03-collections/) ➡
 
 </div>
 
@@ -82,20 +82,20 @@ This README serves two purposes:
 
 | # | File | Concept | Status |
 |---|------|---------|:---:|
-| 1 | [`_1_ClassesAndObjects.java`](./_1_ClassesAndObjects.java) | Classes as blueprints, objects as instances | ✅ |
-| 2 | [`_2_Constructors.java`](./_2_Constructors.java) | Default, parameterized, overloaded constructors | ✅ |
-| 3 | [`_3_ThisKeyword.java`](./_3_ThisKeyword.java) | Self-reference, chaining, method returns | ✅ |
-| 4 | [`_4_Encapsulation.java`](./_4_Encapsulation.java) | Private fields, getters/setters, validation | ✅ |
-| 5 | [`_5_StaticVsInstance.java`](./_5_StaticVsInstance.java) | Static vs instance members | ✅ |
-| 6 | [`_6_Inheritance.java`](./_6_Inheritance.java) | extends, super, method overriding | ✅ |
-| 7 | [`_7_Polymorphism.java`](./_7_Polymorphism.java) | Runtime polymorphism, dynamic dispatch | ✅ |
-| 8 | [`_8_AbstractClasses.java`](./_8_AbstractClasses.java) | Abstract classes and methods | ✅ |
-| 9 | [`_9_Interfaces.java`](./_9_Interfaces.java) | implements, default/static interface methods | ✅ |
-| 10 | [`_10_AccessModifiers.java`](./_10_AccessModifiers.java) | public/private/protected/default | ✅ |
-| 11 | [`_11_Enums.java`](./_11_Enums.java) | Fixed constant sets, enums with fields/methods | ✅ |
-| 12 | [`_12_EqualsHashCodeToString.java`](./_12_EqualsHashCodeToString.java) | Overriding equals(), hashCode(), toString() | ✅ |
-| 13 | [`_13_Composition.java`](./_13_Composition.java) | Has-a relationships vs inheritance | ✅ |
-| 14 | [`_14_OOPCapstone.java`](./_14_OOPCapstone.java) | All 4 pillars combined in one design | ✅ |
+| 1 | [`_1_ClassesAndObjects.java`](./_1_ClassesAndObjects.java) · [📝 walkthrough](./_1_ClassesAndObjects.md) | Classes as blueprints, objects as instances | ✅ |
+| 2 | [`_2_Constructors.java`](./_2_Constructors.java) · [📝 walkthrough](./_2_Constructors.md) | Default, parameterized, overloaded constructors | ✅ |
+| 3 | [`_3_ThisKeyword.java`](./_3_ThisKeyword.java) · [📝 walkthrough](./_3_ThisKeyword.md) | Self-reference, chaining, method returns | ✅ |
+| 4 | [`_4_Encapsulation.java`](./_4_Encapsulation.java) · [📝 walkthrough](./_4_Encapsulation.md) | Private fields, getters/setters, validation | ✅ |
+| 5 | [`_5_StaticVsInstance.java`](./_5_StaticVsInstance.java) · [📝 walkthrough](./_5_StaticVsInstance.md) | Static vs instance members | ✅ |
+| 6 | [`_6_Inheritance.java`](./_6_Inheritance.java) · [📝 walkthrough](./_6_Inheritance.md) | extends, super, method overriding | ✅ |
+| 7 | [`_7_Polymorphism.java`](./_7_Polymorphism.java) · [📝 walkthrough](./_7_Polymorphism.md) | Runtime polymorphism, dynamic dispatch | ✅ |
+| 8 | [`_8_AbstractClasses.java`](./_8_AbstractClasses.java) · [📝 walkthrough](./_8_AbstractClasses.md) | Abstract classes and methods | ✅ |
+| 9 | [`_9_Interfaces.java`](./_9_Interfaces.java) · [📝 walkthrough](./_9_Interfaces.md) | implements, default/static interface methods | ✅ |
+| 10 | [`_10_AccessModifiers.java`](./_10_AccessModifiers.java) · [📝 walkthrough](./_10_AccessModifiers.md) | public/private/protected/default | ✅ |
+| 11 | [`_11_Enums.java`](./_11_Enums.java) · [📝 walkthrough](./_11_Enums.md) | Fixed constant sets, enums with fields/methods | ✅ |
+| 12 | [`_12_EqualsHashCodeToString.java`](./_12_EqualsHashCodeToString.java) · [📝 walkthrough](./_12_EqualsHashCodeToString.md) | Overriding equals(), hashCode(), toString() | ✅ |
+| 13 | [`_13_Composition.java`](./_13_Composition.java) · [📝 walkthrough](./_13_Composition.md) | Has-a relationships vs inheritance | ✅ |
+| 14 | [`_14_OOPCapstone.java`](./_14_OOPCapstone.java) · [📝 walkthrough](./_14_OOPCapstone.md) | All 4 pillars combined in one design | ✅ |
 
 **`02-oop` is complete — all 14 topics, from first object to a full capstone design.**
 
@@ -525,7 +525,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Every file and walkthrough in this folder was written by me.</sub>
 
-⬅ [Module 01](../01-basics/) · [Java Mastery Lab](../../README.md) · [Module 03](../03-collections/) ➡
+⬅ [Module 01](../01-basics/) · [Java Lab](../../README.md) · [Module 03](../03-collections/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

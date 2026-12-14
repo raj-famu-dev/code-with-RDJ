@@ -225,7 +225,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-
+[⬅ Back to the repository](../README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

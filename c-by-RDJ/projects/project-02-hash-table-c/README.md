@@ -137,7 +137,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-[⬅ c-by-RDJ](../../README.md) · [Repository home](../../../README.md)
+<sub>Completed means written, run and explained in a walkthrough.</sub>
+
+⬅ [Project 01](../project-01-grade-manager-c/) · [C Lab](../../README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

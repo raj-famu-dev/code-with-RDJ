@@ -37,7 +37,7 @@
 [Definition of Done](#-definition-of-done) •
 [Connect](#-lets-connect)
 
-⬅ [Project 07](../project-07-task-api-spring-boot/) · [Java Mastery Lab](../../README.md)
+⬅ [Project 07](../project-07-task-api-spring-boot/) · [Java Lab](../../README.md)
 
 </div>
 
@@ -126,7 +126,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>This is a specification. No code exists yet, and it turns ✅ only when there is a working, tested, runnable program.</sub>
 
-⬅ [Project 07](../project-07-task-api-spring-boot/) · [Java Mastery Lab](../../README.md)
+⬅ [Project 07](../project-07-task-api-spring-boot/) · [Java Lab](../../README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

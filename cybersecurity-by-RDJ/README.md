@@ -110,7 +110,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Status: queued. No code yet — the rules exist before the tools do.</sub>
 
-[⬅ Back to the repository](../README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Network Lab](../computer-network-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Python Lab](../python-by-RDJ/README.md) · [Computer Networks Lab](../computer-network-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

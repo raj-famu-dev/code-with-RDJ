@@ -37,7 +37,7 @@
 [Status Note](#-status-note) •
 [Connect](#-lets-connect)
 
-⬅ [Module 10](../10-jdbc-sql/) · [Java Mastery Lab](../../README.md) · [Module 12](../12-build-tools/) ➡
+⬅ [Module 10](../10-jdbc-sql/) · [Java Lab](../../README.md) · [Module 12](../12-build-tools/) ➡
 
 </div>
 
@@ -119,7 +119,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Nothing in this folder is written yet. This page is the plan, and it stays ⬜ until there is evidence.</sub>
 
-⬅ [Module 10](../10-jdbc-sql/) · [Java Mastery Lab](../../README.md) · [Module 12](../12-build-tools/) ➡
+⬅ [Module 10](../10-jdbc-sql/) · [Java Lab](../../README.md) · [Module 12](../12-build-tools/) ➡
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)
