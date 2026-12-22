@@ -29,7 +29,7 @@
 
 ![Role](https://img.shields.io/badge/Seeking-Internships%20%26%20Co--op-22C55E?style=for-the-badge)
 ![School](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge)
-![GPA](https://img.shields.io/badge/Spring%202026%20GPA-4.00-7C3AED?style=for-the-badge)
+![GPA](https://img.shields.io/badge/Cumulative%20GPA-3.90-7C3AED?style=for-the-badge)
 ![Author](https://img.shields.io/badge/By-Raj%20Patel%20(RDJ)-22D3EE?style=for-the-badge)
 
 *I am RDJ. RDJ is the handle; Raj Patel is the person. Open [`index.html`](./index.html) for the animated version of this résumé.*
@@ -188,7 +188,18 @@ Over the course of 2 years, served in multiple departments with diverse roles an
 **Florida A&M University, Tallahassee, FL** · *2026 – Present*
 College of Science and Technology · Major: Computer Science
 
-**Spring 2026 Academic Performance:** Term GPA **4.00** · Cumulative GPA **4.00** · 16 credit hours completed with all A grades
+**Cumulative GPA: 3.90** · 48 credit hours earned (including 18 transfer credit hours) · 117 quality points
+
+**Fall 2026 Academic Performance:** Term GPA **3.79** · 14 credit hours · 53 quality points
+
+| Course | Title | Credits | Grade |
+|---|---|:-:|:-:|
+| BSC 1005 | Biological Science | 3.00 | **B** |
+| COP 3014CE | Fundamentals of Programming | 4.00 | **A** |
+| ENC 1102 | Freshman Communication Skills II | 3.00 | **A** |
+| MAC 1147 | Precalculus Mathematics | 4.00 | **A** |
+
+**Spring 2026 Academic Performance:** Term GPA **4.00** · 16 credit hours completed with all A grades
 
 | Course | Title | Credits | Grade |
 |---|---|:-:|:-:|
@@ -197,6 +208,17 @@ College of Science and Technology · Major: Computer Science
 | ISC 1058 | Scientist Life Skills Course | 2.00 | **A** |
 | MAC 1105C | College Algebra | 4.00 | **A** |
 | SPC 2608 | Public Speaking | 3.00 | **A** |
+
+**Transfer Credit:** foreign institution, applied toward the College of Science and Technology program · 18 credit hours (grade T, not counted in GPA)
+
+| Course | Title | Credits | Grade |
+|---|---|:-:|:-:|
+| CNT 2000 | Computer Systems & Network Fundamentals | 3.00 | **T** |
+| COP 3610 | Operating Systems | 3.00 | **T** |
+| COP 3330 | Intro to Object Oriented Programming | 3.00 | **T** |
+| COP 3828 | Web Programming & Design | 3.00 | **T** |
+| COP 3710 | Database Management Systems | 3.00 | **T** |
+| REL 2000 | Intro to Religion | 3.00 | **T** |
 
 ### Diploma in Computer Systems Technology – Information Systems Engineering
 **Sheridan College, Mississauga, ON** · *Apr 2022 – Apr 2025* · Cumulative GPA **3.12**

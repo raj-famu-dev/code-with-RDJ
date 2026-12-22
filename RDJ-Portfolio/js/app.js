@@ -301,11 +301,16 @@
   /* ---------- education ---------- */
   (function edu() {
     var F = D.education.famu, S = D.education.sheridan;
+    function termBlock(t) {
+      return h("div", { class: "term" }, h("h4", { class: "term-h", text: t.label }), h("p", { class: "meta", text: t.note }),
+        h("table", { class: "courses" }, h("thead", null, h("tr", null, h("th", { text: "Course" }), h("th", { text: "Title" }), h("th", { text: "Cr." }), h("th", { text: "Grade" }))),
+          h("tbody", null, t.courses.map(function (c) { return h("tr", null, h("td", { class: "mono", text: c.code }), h("td", { text: c.name }), h("td", { text: c.credits.toFixed(2) }), h("td", { class: "grade", text: c.grade })); }))));
+    }
+    var lastTerm = F.terms[F.terms.length - 1];
     $("#famu").appendChild(h("div", null, h("div", { class: "eyebrow", text: F.period }), h("h3", { text: F.degree }),
       h("p", { class: "meta", text: F.school + " · " + F.place + " · " + F.college }),
-      h("div", { class: "gpa" }, h("div", null, h("b", { text: F.termGpa }), h("small", { text: "Term GPA · " + F.termLabel })), h("div", null, h("b", { text: F.cumGpa }), h("small", { text: "Cumulative GPA" })), h("div", null, h("b", { text: String(F.credits) }), h("small", { text: "Credit hours, all A" }))),
-      h("table", { class: "courses" }, h("thead", null, h("tr", null, h("th", { text: "Course" }), h("th", { text: "Title" }), h("th", { text: "Cr." }), h("th", { text: "Grade" }))),
-        h("tbody", null, F.courses.map(function (c) { return h("tr", null, h("td", { class: "mono", text: c.code }), h("td", { text: c.name }), h("td", { text: c.credits.toFixed(2) }), h("td", { class: "grade", text: c.grade })); })))));
+      h("div", { class: "gpa" }, h("div", null, h("b", { text: lastTerm.termGpa }), h("small", { text: "Term GPA · " + lastTerm.label })), h("div", null, h("b", { text: F.cumGpa }), h("small", { text: "Cumulative GPA" })), h("div", null, h("b", { text: String(F.creditsEarned) }), h("small", { text: "Credit hours earned" }))),
+      F.terms.slice().reverse().map(termBlock)));
     var tabs = h("div", { class: "yr-tabs", role: "tablist" }), panel = h("div", { class: "yr-panel", role: "tabpanel" });
     function show(i) {
       $$("button", tabs).forEach(function (b, k) { b.setAttribute("aria-selected", k === i); b.classList.toggle("on", k === i); });
@@ -433,7 +438,7 @@
     exit: ["Close terminal", function () { toggleTerm(false); }],
     sudo: ["???", function (a) {
       if ((a[0] || "") === "hire-me") {
-        tprint("[sudo] verifying candidate...", "t-dim"); tprint("✔ coursework: 4.00 term GPA at FAMU", "t-ok"); tprint("✔ stack: Java, Spring Boot, Python, React, AWS", "t-ok"); tprint("✔ status: available for internships and co-op", "t-ok");
+        tprint("[sudo] verifying candidate...", "t-dim"); tprint("✔ coursework: 3.90 cumulative GPA at FAMU", "t-ok"); tprint("✔ stack: Java, Spring Boot, Python, React, AWS", "t-ok"); tprint("✔ status: available for internships and co-op", "t-ok");
         tprint("Opening your email app. Say hi!", "t-prompt"); setTimeout(function () { location.href = mailto("Let's talk (via sudo hire-me)", "Hi Raj,\n\nI tried your terminal and it worked.\n"); }, 900);
       } else tprint("sudo: that command is not in the sudoers file. Try: sudo hire-me", "t-err");
     }]
