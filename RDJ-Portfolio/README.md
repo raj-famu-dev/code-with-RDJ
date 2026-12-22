@@ -28,7 +28,7 @@
 **Computer Science · Florida A&M University** · 📍 Tallahassee, FL
 
 
-![Seeking](https://img.shields.io/badge/Seeking-Internships%20%26%20Co--op-22C55E?style=for-the-badge) ![School](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge) ![GPA](https://img.shields.io/badge/Spring%202026%20GPA-4.00-7C3AED?style=for-the-badge) ![Stack](https://img.shields.io/badge/Stack-Java%20%C2%B7%20Python%20%C2%B7%20React%20%C2%B7%20AWS-0EA5E9?style=for-the-badge)
+![Seeking](https://img.shields.io/badge/Seeking-Internships%20%26%20Co--op-22C55E?style=for-the-badge) ![School](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge) ![GPA](https://img.shields.io/badge/Cumulative%20GPA-3.90-7C3AED?style=for-the-badge) ![Stack](https://img.shields.io/badge/Stack-Java%20%C2%B7%20Python%20%C2%B7%20React%20%C2%B7%20AWS-0EA5E9?style=for-the-badge)
 
 <a href="./index.html"><img alt="Open the interactive page" src="https://img.shields.io/badge/%E2%96%B6%20Open%20the%20interactive%20page-index.html-22D3EE?style=for-the-badge&labelColor=0D1330"/></a>
 <a href="./assets/Raj_Patel_Resume.pdf"><img alt="Download my résumé as a PDF" src="https://img.shields.io/badge/%E2%AC%87%20R%C3%A9sum%C3%A9-Download%20PDF-F472B6?style=for-the-badge&labelColor=0D1330"/></a>
@@ -82,9 +82,9 @@
 
 ## 📊 At a Glance
 
-| **4.00** | **3.12** | **2+** | **6** | **349** | **70** |
+| **3.90** | **3.12** | **2+** | **6** | **349** | **70** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Spring 2026 term GPA<br/><sub>Florida A&M University</sub> | Sheridan cumulative GPA<br/><sub>Computer Systems Technology diploma</sub> | Years at Walmart Canada<br/><sub>Four roles, Oct 2022 to present</sub> | Résumé projects<br/><sub>Java, React, AWS, microservices</sub> | Code files in this repo<br/><sub>Java, Python, C, C++ (counted 2026-12-09)</sub> | Networking simulators<br/><sub>All run offline on loopback</sub> |
+| FAMU cumulative GPA<br/><sub>Fall 2026 term 3.79 · Spring 2026 term 4.00</sub> | Sheridan cumulative GPA<br/><sub>Computer Systems Technology diploma</sub> | Years at Walmart Canada<br/><sub>Four roles, Oct 2022 to present</sub> | Résumé projects<br/><sub>Java, React, AWS, microservices</sub> | Code files in this repo<br/><sub>Java, Python, C, C++ (counted 2026-12-09)</sub> | Networking simulators<br/><sub>All run offline on loopback</sub> |
 
 ## 🛠️ Technical Skills
 
@@ -333,7 +333,18 @@ Every lab below lives in this repository. Status words match each folder's own R
 **Florida A&M University**, Tallahassee, FL · *2026 – Present*  
 College of Science and Technology · Major: Computer Science
 
-**Spring 2026 Academic Performance** · Term GPA: **4.00** · Cumulative GPA: **4.00** · 16 credit hours completed with all A grades
+**Cumulative GPA: 3.90** · 48 credit hours earned (including 18 transfer credit hours) · 117 quality points
+
+**Fall 2026 Academic Performance** · Term GPA: **3.79** · 14 credit hours · 53 quality points
+
+| Course | Grade | Credits |
+|---|:---:|:---:|
+| BSC 1005 – Biological Science | B | 3.00 |
+| COP 3014CE – Fundamentals of Programming | A | 4.00 |
+| ENC 1102 – Freshman Communication Skills II | A | 3.00 |
+| MAC 1147 – Precalculus Mathematics | A | 4.00 |
+
+**Spring 2026 Academic Performance** · Term GPA: **4.00** · 16 credit hours completed with all A grades
 
 | Course | Grade | Credits |
 |---|:---:|:---:|
@@ -342,6 +353,17 @@ College of Science and Technology · Major: Computer Science
 | ISC 1058 – Scientist Life Skills Course | A | 2.00 |
 | MAC 1105C – College Algebra | A | 4.00 |
 | SPC 2608 – Public Speaking | A | 3.00 |
+
+**Transfer Credit** · Foreign institution, applied toward the College of Science and Technology program · 18 credit hours (grade T, not counted in GPA)
+
+| Course | Grade | Credits |
+|---|:---:|:---:|
+| CNT 2000 – Computer Systems & Network Fundamentals | T | 3.00 |
+| COP 3610 – Operating Systems | T | 3.00 |
+| COP 3330 – Intro to Object Oriented Programming | T | 3.00 |
+| COP 3828 – Web Programming & Design | T | 3.00 |
+| COP 3710 – Database Management Systems | T | 3.00 |
+| REL 2000 – Intro to Religion | T | 3.00 |
 
 ### Diploma in Computer Systems Technology – Information Systems Engineering
 **Sheridan College**, Mississauga, ON · *2023 – 2025 · Apr 2022 – Apr 2025* · Cumulative GPA: **3.12**

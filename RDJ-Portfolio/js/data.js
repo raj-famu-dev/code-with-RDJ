@@ -28,7 +28,7 @@ window.RDJ = {
     "Disciplined and driven computer systems technology student with a solid foundation in software development, databases, and cloud infrastructure. Currently working in retail at Walmart Canada while actively building hands-on technical skills through academic projects in Java, Spring Boot, React, and AWS. Eager to gain real-world IT experience through internships or collaborative development projects. A long-term goal includes pursuing a master's degree at a top-tier university while contributing to impactful software solutions in the industry.",
 
   stats: [
-    { value: 4.0, decimals: 2, label: "Spring 2026 term GPA", sub: "Florida A&M University" },
+    { value: 3.9, decimals: 2, label: "FAMU cumulative GPA", sub: "Fall 2026 term 3.79 · Spring 2026 term 4.00" },
     { value: 3.12, decimals: 2, label: "Sheridan cumulative GPA", sub: "Computer Systems Technology diploma" },
     { value: 2, suffix: "+", label: "Years at Walmart Canada", sub: "Four roles, Oct 2022 to present" },
     { value: 6, label: "Résumé projects", sub: "Java, React, AWS, microservices" },
@@ -295,16 +295,48 @@ window.RDJ = {
       degree: "Bachelor of Science in Computer Science",
       period: "2026 – Present",
       college: "College of Science and Technology · Major: Computer Science",
-      termLabel: "Spring 2026",
-      termGpa: "4.00",
-      cumGpa: "4.00",
-      credits: 16,
-      courses: [
-        { code: "AST 1002", name: "Astronomy", grade: "A", credits: 4 },
-        { code: "ENC 1101", name: "Freshman Communication Skills I", grade: "A", credits: 3 },
-        { code: "ISC 1058", name: "Scientist Life Skills Course", grade: "A", credits: 2 },
-        { code: "MAC 1105C", name: "College Algebra", grade: "A", credits: 4 },
-        { code: "SPC 2608", name: "Public Speaking", grade: "A", credits: 3 }
+      cumGpa: "3.90",
+      cumTermLabel: "Through Fall 2026",
+      creditsEarned: 48,
+      creditsAttempted: 30,
+      qualityPoints: 117,
+      terms: [
+        {
+          label: "Transfer credit", kind: "transfer",
+          note: "Foreign institution, applied toward the College of Science and Technology program. Grade T, not counted in GPA.",
+          credits: 18, termGpa: null,
+          courses: [
+            { code: "CNT 2000", name: "Computer Systems & Network Fundamentals", grade: "T", credits: 3 },
+            { code: "COP 3610", name: "Operating Systems", grade: "T", credits: 3 },
+            { code: "COP 3330", name: "Intro to Object Oriented Programming", grade: "T", credits: 3 },
+            { code: "COP 3828", name: "Web Programming & Design", grade: "T", credits: 3 },
+            { code: "COP 3710", name: "Database Management Systems", grade: "T", credits: 3 },
+            { code: "REL 2000", name: "Intro to Religion", grade: "T", credits: 3 }
+          ]
+        },
+        {
+          label: "Spring 2026", kind: "term",
+          note: "Term GPA 4.00 · 16 credit hours · 64 quality points",
+          credits: 16, termGpa: "4.00",
+          courses: [
+            { code: "AST 1002", name: "Astronomy", grade: "A", credits: 4 },
+            { code: "ENC 1101", name: "Freshman Communication Skills I", grade: "A", credits: 3 },
+            { code: "ISC 1058", name: "Scientist Life Skills Course", grade: "A", credits: 2 },
+            { code: "MAC 1105C", name: "College Algebra", grade: "A", credits: 4 },
+            { code: "SPC 2608", name: "Public Speaking", grade: "A", credits: 3 }
+          ]
+        },
+        {
+          label: "Fall 2026", kind: "term",
+          note: "Term GPA 3.79 · 14 credit hours · 53 quality points",
+          credits: 14, termGpa: "3.79",
+          courses: [
+            { code: "BSC 1005", name: "Biological Science", grade: "B", credits: 3 },
+            { code: "COP 3014CE", name: "Fundamentals of Programming", grade: "A", credits: 4 },
+            { code: "ENC 1102", name: "Freshman Communication Skills II", grade: "A", credits: 3 },
+            { code: "MAC 1147", name: "Precalculus Mathematics", grade: "A", credits: 4 }
+          ]
+        }
       ]
     },
     sheridan: {
