@@ -19,9 +19,11 @@
 
 <div align="center">
 
+<!-- rdj:anim-banner:start -->
 <img src="assets/banner.svg" alt="Hey-JARVIS-by-RDJ: a voice waveform beside the wake phrase Hey, JARVIS" width="100%"/>
+<!-- rdj:anim-banner:end -->
 
-# Hey-JARVIS-by-RDJ
+# 🎙️ Hey-JARVIS-by-RDJ
 
 ### A personal, voice-first AI assistant — documented from concept to evidence
 
@@ -30,11 +32,13 @@
 ![Stages](https://img.shields.io/badge/Stages%20Built-0%20of%205-6B7280?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Concept%20Only-yellow?style=for-the-badge)
 [![Author](https://img.shields.io/badge/By-Raj%20Patel%20(RDJ)-22D3EE?style=for-the-badge)](https://github.com/raj-famu-dev)
+[![University](https://img.shields.io/badge/Florida%20A%26M%20University-Computer%20Science-F58025?style=for-the-badge)](https://www.famu.edu)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rdj_369-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rdj_369)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)
 
 ### *Say it. Understand it. Act on it. Measure it.*
 
-[About](#about) • [Goal](#the-goal) • [Review](#what-a-reviewer-can-verify) • [Interface](#interface-concept) • [Inspiration](#what-is-jarvis) • [Pipeline](#pipeline) • [Progress](#progress) • [Learn](#what-to-learn) • [Method](#method) • [Evidence](#evaluation-and-measured-results) • [Run It](#run-it-yourself) • [Roadmap](#roadmap-and-deadlines) • [Safety](#design-principles) • [Integrity](#integrity-and-naming) • [Structure](#structure) • [Log](#progress-log) • [Related Labs](#related-labs) • [Connect](#-lets-connect)
+[About](#about) • [Goal](#the-goal) • [Review](#what-a-reviewer-can-verify) • [Interface](#interface-concept) • [AI & Robotics](#animated-ai-and-robotics-concepts) • [Inspiration](#what-is-jarvis) • [Pipeline](#pipeline) • [Progress](#progress) • [Learn](#what-to-learn) • [Method](#method) • [Evidence](#evaluation-and-measured-results) • [Run It](#run-it-yourself) • [Roadmap](#roadmap-and-deadlines) • [Safety](#design-principles) • [Integrity](#integrity-and-naming) • [Structure](#structure) • [Log](#progress-log) • [Related Labs](#related-labs) • [Connect](#-lets-connect)
 
 </div>
 
@@ -46,6 +50,7 @@
 - [The Goal](#the-goal)
 - [What a Reviewer Can Verify](#what-a-reviewer-can-verify)
 - [Interface Concept](#interface-concept)
+- [Animated AI and Robotics Concepts](#animated-ai-and-robotics-concepts)
 - [What Is JARVIS?](#what-is-jarvis)
 - [Pipeline](#pipeline)
 - [Progress](#progress)
@@ -108,6 +113,26 @@ Build an original assistant inspired by the idea of JARVIS and judged by reprodu
 </div>
 
 This animated mockup sketches the dashboard I want to build: a listening core, pipeline stages, load gauges, microphone view, action console and allowed tools. Nothing shown is real telemetry or a working interface. Evaluation values remain `--` until a program measures them.
+
+## Animated AI and Robotics Concepts
+
+<div align="center">
+<img src="assets/neural-core.svg" alt="Animated neural network: signals travel through five layers beside an attention map and a token stream" width="100%"/>
+<br/><br/>
+<img src="assets/robotic-arm.svg" alt="Animated three-joint robotic arm moving a cube between two conveyors, with joint dials and a motion-state indicator" width="100%"/>
+<br/><br/>
+<img src="assets/perception-scan.svg" alt="Animated robot head with a scanning beam, radar sweep, voice spectrum and a five-stage status chain" width="100%"/>
+</div>
+
+These three animations visualize the AI and robotics ideas behind the assistant. They are hand-built SVG, so they play inside this README with no scripts or external files.
+
+| Animation | What it depicts | Link to the plan |
+|---|---|---|
+| Neural core | Signals moving through layers, an attention map and a token stream | The "Think" stage: language-model reasoning over a transcript |
+| Robotic arm | A three-joint arm moving a cube between two stations; dial pointers follow the real link angles of the drawing | Future physical actions; the planned tools are software-only |
+| Perception scan | A scanning head, radar sweep, voice spectrum and wake-to-speak chain | The "Wake" and "Listen" stages: sensing audio and finding speech |
+
+None of this is functional. There is no trained model, robot, sensor or detector behind these visuals, and every number, label and blip is decorative. The artwork is original and borrows no film imagery. Measured values stay `--` until a program produces them.
 
 ---
 
@@ -301,7 +326,7 @@ The current documentation identifies `README.md`, `LICENSE`, `assets/` and the r
 Hey-JARVIS-by-RDJ/
 ├── README.md          Project overview, status and evidence requirements
 ├── LICENSE            MIT license
-├── assets/            Banner, pipeline and interface-concept illustrations
+├── assets/            Banner, pipeline, interface and AI/robotics animations
 ├── projects/
 │   └── project-01-roadmap-and-deadlines/
 │       └── README.md  Milestones, dates and proofs of completion
@@ -317,6 +342,7 @@ Hey-JARVIS-by-RDJ/
 - November 5, 2026: Concept defined: README, naming and integrity notes, pipeline plan, learning topics and eight dated milestones. No implementation.
 - November 6, 2026: Added the animated interface concept and pipeline illustration. Design only; no implementation.
 - November 6, 2026: Expanded README organization to match the Java Lab's documentation approach: explicit title, complete navigation, reviewer checklist, method, evaluation plan, run-status guidance and consistent author footer. Documentation only; stages remain 0 of 5.
+- December 29, 2026: Added three original animated SVGs (neural core, robotic arm, perception scan) and a README section describing them. Design only; no implementation, stages remain 0 of 5.
 
 *Update this log after each session, including incomplete work and limitations—not only successful outcomes.*
 
@@ -371,9 +397,9 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <sub>⭐ If this lab helped you, a star on the [repository](https://github.com/raj-famu-dev/code-with-RDJ) helps others find it.</sub>
 
 <!-- rdj:keep:start -->
-<sub>Status: concept only — 0 of 5 stages implemented. Visuals are design mockups, not functioning software or measured results. Completion requires runnable code and documented evidence. JARVIS is fictional; this independent project is unaffiliated with Marvel, Disney or Robert Downey Jr. RDJ means Raj Patel.</sub>
+<sub>Status: concept only — 0 of 5 stages implemented. Visuals and animations (interface, neural core, robotic arm, perception scan) are original design mockups, not functioning software or measured results. Completion requires runnable code and documented evidence. JARVIS is fictional; this independent project is unaffiliated with Marvel, Disney or Robert Downey Jr. RDJ means Raj Patel.</sub>
 
-[Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)
