@@ -160,8 +160,6 @@ This is a **separate project** from the other folders in this repository. It is 
 
 Planned work is tracked on the GitHub Project board: **[https://github.com/users/raj-famu-dev/projects/4](https://github.com/users/raj-famu-dev/projects/4)**.
 
-[`board/BOARD.md`](./board/BOARD.md) holds the proposed columns and one card per task, and [`board/create-cards.sh`](./board/create-cards.sh) can add them to the board with the GitHub CLI.
-
 ---
 
 ## 📏 What Gets Measured
@@ -186,14 +184,13 @@ Planned work is tracked on the GitHub Project board: **[https://github.com/users
 
 ## 📂 Structure
 
-Planned layout (only `README.md`, `LICENSE`, `assets/` and `board/` exist today):
+Planned layout (only `README.md`, `LICENSE` and `assets/` exist today):
 
 ```text
 RAG-Study-Assistant-by-RDJ/
 ├── README.md          this file
 ├── LICENSE            MIT
 ├── assets/            banner and timeline
-├── board/             project-board columns and cards
 ├── data/              (planned) corpus list
 ├── src/               (planned) ingest, chunk, index, retrieve, answer, api
 ├── tests/             (planned) unit tests
