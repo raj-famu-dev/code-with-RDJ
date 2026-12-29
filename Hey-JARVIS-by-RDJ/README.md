@@ -73,7 +73,7 @@ This is Raj Patel's ("RDJ") plan for a personal, voice-first AI assistant, built
 
 Today this folder holds a plan, not a working assistant. There is no implementation, runnable demo or measured result yet. The banner, interface and pipeline illustrations communicate the design; they are not evidence of functioning software. Each stage will be marked complete only when it runs and has supporting proof.
 
-The prerequisite is the Python and FastAPI work in [Python Lab](../python-by-RDJ/README.md). This project belongs to the [AI Engineering](../ai-engineering-by-RDJ/README.md) track.
+The prerequisite is the Python and FastAPI work in [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md). This project belongs to the [AI Engineering](../ai-engineering-by-RDJ/README.md) track.
 
 ---
 
@@ -335,8 +335,8 @@ If you are a recruiter, hiring manager or fellow engineer: thank you for taking 
 | Lab | Connection |
 |---|---|
 | [AI Engineering](../ai-engineering-by-RDJ/README.md) | Parent track: services, RAG, agents and evaluation |
-| [Python Lab](../python-by-RDJ/README.md) | Language and service foundations for the assistant |
-| [Java Lab](../java-by-RDJ/README.md) | Companion documentation model: write, run, break, explain and ship |
+| [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) | Language and service foundations for the assistant |
+| [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md) | Companion documentation model: write, run, break, explain and ship |
 | [Cybersecurity](../cybersecurity-by-RDJ/README.md) | Authorized systems, explicit boundaries and safety-minded engineering |
 
 ---
@@ -373,7 +373,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Status: concept only — 0 of 5 stages implemented. Visuals are design mockups, not functioning software or measured results. Completion requires runnable code and documented evidence. JARVIS is fictional; this independent project is unaffiliated with Marvel, Disney or Robert Downey Jr. RDJ means Raj Patel.</sub>
 
-[Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [Java Lab](../java-by-RDJ/README.md)
+[Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

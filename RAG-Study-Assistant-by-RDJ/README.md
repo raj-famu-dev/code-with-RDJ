@@ -242,7 +242,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Status: concept only. This README exists so the plan is public before the work is.</sub>
 
-[⬅ Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [AI Engineering](../ai-engineering-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

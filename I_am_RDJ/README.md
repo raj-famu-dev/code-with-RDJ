@@ -343,7 +343,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Status: live component. Résumé content as of December 2026.</sub>
 
-[⬅ Back to the repository](../README.md) · [Portfolio](../RDJ-Portfolio/README.md) · [Java Lab](../java-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Portfolio](../RDJ-Portfolio/README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

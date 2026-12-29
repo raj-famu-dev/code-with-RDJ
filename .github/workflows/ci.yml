@@ -47,9 +47,9 @@ jobs:
         run: python -m pip install pytest
       - name: Run the project test suites
         run: |
-          for d in python-by-RDJ/projects/project-01-java-ports \
-                   python-by-RDJ/projects/project-02-network-scanner \
-                   python-by-RDJ/projects/project-03-perceptron-from-scratch; do
+          for d in Programming-by-RDJ/python-by-RDJ/projects/project-01-java-ports \
+                   Programming-by-RDJ/python-by-RDJ/projects/project-02-network-scanner \
+                   Programming-by-RDJ/python-by-RDJ/projects/project-03-perceptron-from-scratch; do
             echo "== $d"
             (cd "$d" && python -m pytest -q)
           done

@@ -54,6 +54,7 @@
 - [👤 About](#-about)
 - [📊 Snapshot](#-snapshot)
 - [🧭 Tracks](#-tracks)
+- [📂 Repository Map](#-repository-map)
 - [🎯 12-Month Targets](#-12-month-targets)
 - [🔬 How I Learn](#-how-i-learn)
 - [🧾 Integrity: What Is Mine and What Is Not](#-integrity-what-is-mine-and-what-is-not)
@@ -103,8 +104,9 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 
 | Track | Folder | State |
 |---|---|---|
-| ☕ **Java** | [`java-by-RDJ`](./java-by-RDJ) | **Active.** OOP, collections, concurrency, generics, streams, design patterns, data structures from scratch |
-| 🐍 **Python** | [`python-by-RDJ`](./python-by-RDJ) | **Core completed.** 5 modules (OOP, file I/O and JSON, sockets, NumPy/Pandas) and 3 projects, all run and tested. FastAPI is next and not started |
+| 💻 **Programming** | [`Programming-by-RDJ`](./Programming-by-RDJ) | **Parent folder** for the four language labs below: Java, Python, C and C++ |
+| ☕ **Java** | [`Programming-by-RDJ/java-by-RDJ`](./Programming-by-RDJ/java-by-RDJ) | **Active.** OOP, collections, concurrency, generics, streams, design patterns, data structures from scratch |
+| 🐍 **Python** | [`Programming-by-RDJ/python-by-RDJ`](./Programming-by-RDJ/python-by-RDJ) | **Core completed.** 5 modules (OOP, file I/O and JSON, sockets, NumPy/Pandas) and 3 projects, all run and tested. FastAPI is next and not started |
 | 🤖 **AI engineering** | [`ai-engineering-by-RDJ`](./ai-engineering-by-RDJ) | **Next.** Placeholder folder. Starts after Python and FastAPI |
 | 🎨 **Portfolio** | [`RDJ-Portfolio`](./RDJ-Portfolio) | **Live component.** An interactive, dependency-free portfolio webpage: résumé, skills, experience, education, every lab in this repo with its honest status, the 12-month roadmap, a command palette and an in-page terminal |
 | 🪪 **I am RDJ** | [`I_am_RDJ`](./I_am_RDJ) | **Live component.** A one-screen identity page: the handle `RDJ` decodes into my full name, `RAJ PATEL`, with quick facts and one-click contact |
@@ -112,9 +114,33 @@ I'm **Raj Patel** ("RDJ"; GitHub: `raj-famu-dev`), a Computer Science undergradu
 | 🎙️ **Voice assistant** | [`Hey-JARVIS-by-RDJ`](./Hey-JARVIS-by-RDJ) | **Concept only.** A JARVIS-inspired (fictional, from Marvel) voice assistant. README defines the idea; no code yet |
 | 📚 **RAG study assistant** | [`RAG-Study-Assistant-by-RDJ`](./RAG-Study-Assistant-by-RDJ) | **Concept only.** Cited question answering over my own notes, with an evaluation set. Plan, dated milestones and board cards; no code yet |
 | 🛡️ **Security** | [`cybersecurity-by-RDJ`](./cybersecurity-by-RDJ) | **Queued.** Placeholder folder. Own systems and legal labs only |
-| 🧩 **C programming** | [`c-by-RDJ`](./c-by-RDJ) | **Concepts complete.** 5 modules and 40 topics written and verified (basics, pointers and memory, structs and modularity, files and systems, data structures), each a paired `.c` + `.md` walkthrough. Projects still starters |
-| ⚙️ **C++ systems** | [`cpp-by-RDJ`](./cpp-by-RDJ) | **Core completed.** 6 modules and 3 projects (data structures, memory-safety lab, thread pool), sanitizer-checked |
+| 🧩 **C programming** | [`Programming-by-RDJ/c-by-RDJ`](./Programming-by-RDJ/c-by-RDJ) | **Concepts complete.** 5 modules and 40 topics written and verified (basics, pointers and memory, structs and modularity, files and systems, data structures), each a paired `.c` + `.md` walkthrough. Projects still starters |
+| ⚙️ **C++ systems** | [`Programming-by-RDJ/cpp-by-RDJ`](./Programming-by-RDJ/cpp-by-RDJ) | **Core completed.** 6 modules and 3 projects (data structures, memory-safety lab, thread pool), sanitizer-checked |
 | 🌐 **Computer networks** | [`computer-network-by-RDJ`](./computer-network-by-RDJ) | **Core completed.** 7 modules and 70 topics: the six chapters of a full CN course (introduction, data link, network, transport, session and presentation, application) plus wireless, security and tools. Each topic has a runnable simulator and a detailed study note. No projects yet |
+
+---
+
+## 📂 Repository Map
+
+```text
+code-with-RDJ/
+├── Programming-by-RDJ/            language labs, one shared layout
+│   ├── java-by-RDJ/
+│   ├── python-by-RDJ/
+│   ├── c-by-RDJ/
+│   └── cpp-by-RDJ/
+├── computer-network-by-RDJ/       70 networking topics, runnable simulators
+├── ai-engineering-by-RDJ/         FastAPI study API; RAG and agents next
+├── cybersecurity-by-RDJ/          queued, legal labs only
+├── RAG-Study-Assistant-by-RDJ/    concept and plan
+├── Hey-JARVIS-by-RDJ/             concept and plan
+├── RDJ-Portfolio/                 interactive portfolio site
+├── I_am_RDJ/                      one-screen identity page
+├── Projects-by-RDJ/               résumé project cards
+├── profile-readme/                GitHub profile README source
+├── assets/                        root images and SVGs
+└── .github/                       CI workflow and check scripts
+```
 
 ---
 
@@ -162,13 +188,13 @@ I use AI as a tutor and to help write and review code. The list below says which
 
 A 60-second tour, in the order that is most useful:
 
-1. **[`java-by-RDJ`](./java-by-RDJ)**: module map, honest status, and measured results from the data-structure programs.
-2. **My own work:** [`project-04-grade-manager`](./java-by-RDJ/projects/project-04-grade-manager), [`concepts/02-oop`](./java-by-RDJ/concepts/02-oop), [`python-by-RDJ/concepts/01-basics`](./python-by-RDJ/concepts/01-basics).
-3. **Python and security tooling:** [`python-by-RDJ`](./python-by-RDJ), especially [`project-02-network-scanner`](./python-by-RDJ/projects/project-02-network-scanner) (refuses public hosts, tested) and [`project-03-perceptron-from-scratch`](./python-by-RDJ/projects/project-03-perceptron-from-scratch).
-4. **C foundations:** [`c-by-RDJ`](./c-by-RDJ) introduces C17, pointers, manual memory management and file I/O; 5 modules and 40 topics complete with paired walkthroughs, plus the deliberate-bug sanitizer demos in `02-pointers-and-memory`.
-5. **Systems fluency:** [`cpp-by-RDJ`](./cpp-by-RDJ), especially [`project-02-memory-safety-lab`](./cpp-by-RDJ/projects/project-02-memory-safety-lab) (toy bugs caught by sanitizers, then fixed) and [`project-03-thread-pool`](./cpp-by-RDJ/projects/project-03-thread-pool).
+1. **[`Programming-by-RDJ/java-by-RDJ`](./Programming-by-RDJ/java-by-RDJ)**: module map, honest status, and measured results from the data-structure programs.
+2. **My own work:** [`project-04-grade-manager`](./Programming-by-RDJ/java-by-RDJ/projects/project-04-grade-manager), [`concepts/02-oop`](./Programming-by-RDJ/java-by-RDJ/concepts/02-oop), [`python-by-RDJ/concepts/01-basics`](./Programming-by-RDJ/python-by-RDJ/concepts/01-basics).
+3. **Python and security tooling:** [`Programming-by-RDJ/python-by-RDJ`](./Programming-by-RDJ/python-by-RDJ), especially [`project-02-network-scanner`](./Programming-by-RDJ/python-by-RDJ/projects/project-02-network-scanner) (refuses public hosts, tested) and [`project-03-perceptron-from-scratch`](./Programming-by-RDJ/python-by-RDJ/projects/project-03-perceptron-from-scratch).
+4. **C foundations:** [`Programming-by-RDJ/c-by-RDJ`](./Programming-by-RDJ/c-by-RDJ) introduces C17, pointers, manual memory management and file I/O; 5 modules and 40 topics complete with paired walkthroughs, plus the deliberate-bug sanitizer demos in `02-pointers-and-memory`.
+5. **Systems fluency:** [`Programming-by-RDJ/cpp-by-RDJ`](./Programming-by-RDJ/cpp-by-RDJ), especially [`project-02-memory-safety-lab`](./Programming-by-RDJ/cpp-by-RDJ/projects/project-02-memory-safety-lab) (toy bugs caught by sanitizers, then fixed) and [`project-03-thread-pool`](./Programming-by-RDJ/cpp-by-RDJ/projects/project-03-thread-pool).
 6. **Networking fundamentals:** [`computer-network-by-RDJ`](./computer-network-by-RDJ), especially [`03-network-layer`](./computer-network-by-RDJ/concepts/03-network-layer) (subnetting, routing and ICMP simulators) and [`04-transport-layer`](./computer-network-by-RDJ/concepts/04-transport-layer) (TCP state machine, congestion control, sockets on loopback).
-7. **How I think about correctness:** [`14-dsa-in-java`](./java-by-RDJ/concepts/14-dsa-in-java) builds each structure without the JDK collections, then checks it against the JDK class on thousands of seeded random operations.
+7. **How I think about correctness:** [`14-dsa-in-java`](./Programming-by-RDJ/java-by-RDJ/concepts/14-dsa-in-java) builds each structure without the JDK collections, then checks it against the JDK class on thousands of seeded random operations.
 
 **Looking for:** AI engineering or software engineering internships, co-op and junior roles. **Based in:** Tallahassee, Florida (open to remote or relocation).
 

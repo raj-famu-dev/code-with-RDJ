@@ -19,7 +19,7 @@ import urllib.parse
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 os.chdir(ROOT)
 
-MD_LINK = re.compile(r'!?\[[^\]]*\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\)')
+MD_LINK = re.compile(r'\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\)')
 HTML_REF = re.compile(r'(?:href|src)="([^"]+)"')
 GITHUB_BUILTIN_ANCHORS = {"readme"}  # GitHub adds id="readme" to the rendered README
 

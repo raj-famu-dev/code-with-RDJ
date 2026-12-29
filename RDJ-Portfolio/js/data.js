@@ -48,10 +48,10 @@ window.RDJ = {
   skills: {
     categories: ["Languages", "Frameworks", "Cloud & DevOps", "Databases", "Tools & Others"],
     items: [
-      { name: "Java", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "java-by-RDJ" },
-      { name: "Python", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "python-by-RDJ" },
+      { name: "Java", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "Programming-by-RDJ/java-by-RDJ" },
+      { name: "Python", cat: "Languages", level: 3, levelLabel: "Expert", evidence: "Programming-by-RDJ/python-by-RDJ" },
       { name: "JavaScript", cat: "Languages", level: 2, levelLabel: "Proficient" },
-      { name: "C++", cat: "Languages", level: 2, levelLabel: "Proficient", evidence: "cpp-by-RDJ" },
+      { name: "C++", cat: "Languages", level: 2, levelLabel: "Proficient", evidence: "Programming-by-RDJ/cpp-by-RDJ" },
       { name: "Ruby", cat: "Languages", level: 1, levelLabel: "Familiar" },
       { name: "Spring Boot", cat: "Frameworks" },
       { name: "Django", cat: "Frameworks" },
@@ -76,12 +76,12 @@ window.RDJ = {
     ],
     levelNote: "Levels (Expert, Proficient, Familiar) are my own ratings, as stated on my résumé.",
     alsoPracticed: [
-      { name: "C (C17)", note: "5 modules, 40 topics, ASan and UBSan clean", evidence: "c-by-RDJ" },
+      { name: "C (C17)", note: "5 modules, 40 topics, ASan and UBSan clean", evidence: "Programming-by-RDJ/c-by-RDJ" },
       { name: "Computer networks", note: "OSI and TCP/IP, 70 runnable simulators", evidence: "computer-network-by-RDJ" },
-      { name: "Data structures from scratch", note: "Checked against the JDK on seeded random operations", evidence: "java-by-RDJ/concepts/14-dsa-in-java" },
-      { name: "Testing with pytest", note: "Test suites across the Python projects", evidence: "python-by-RDJ" },
-      { name: "Sanitizers (ASan, UBSan)", note: "Memory-safety lab in C++", evidence: "cpp-by-RDJ/projects/project-02-memory-safety-lab" },
-      { name: "Concurrency", note: "Java threads and a C++ thread pool", evidence: "cpp-by-RDJ/projects/project-03-thread-pool" }
+      { name: "Data structures from scratch", note: "Checked against the JDK on seeded random operations", evidence: "Programming-by-RDJ/java-by-RDJ/concepts/14-dsa-in-java" },
+      { name: "Testing with pytest", note: "Test suites across the Python projects", evidence: "Programming-by-RDJ/python-by-RDJ" },
+      { name: "Sanitizers (ASan, UBSan)", note: "Memory-safety lab in C++", evidence: "Programming-by-RDJ/cpp-by-RDJ/projects/project-02-memory-safety-lab" },
+      { name: "Concurrency", note: "Java threads and a C++ thread pool", evidence: "Programming-by-RDJ/cpp-by-RDJ/projects/project-03-thread-pool" }
     ]
   },
 
@@ -191,61 +191,61 @@ window.RDJ = {
   /* Repository labs. status: done | spec | concept | queued */
   repoProjects: [
     {
-      title: "Java Mastery Lab", folder: "java-by-RDJ", status: "done", statusLabel: "11 of 15 modules done",
+      title: "Java Mastery Lab", folder: "Programming-by-RDJ/java-by-RDJ", status: "done", statusLabel: "11 of 15 modules done",
       tags: ["Java", "OOP", "Concurrency", "Data structures"],
       blurb: "Predict the output, run it, break it, explain it, ship it. OOP, collections, exceptions, multithreading, generics, file I/O, streams, modern Java, design patterns, and eight data structures built from scratch.",
       facts: ["108 Java files, about 17,600 lines", "Data structures are checked against the JDK on seeded random operations", "Still ahead: JDBC, testing, build tools, Spring Boot", "7 of 8 planned projects are specs only"]
     },
     {
-      title: "Student Grade Manager", folder: "java-by-RDJ/projects/project-04-grade-manager", status: "done", statusLabel: "Completed",
+      title: "Student Grade Manager", folder: "Programming-by-RDJ/java-by-RDJ/projects/project-04-grade-manager", status: "done", statusLabel: "Completed",
       tags: ["Java", "OOP", "Console app"],
       blurb: "Console grades: add, average, report. The capstone of the Java basics module and the first Java project in the repo that is finished.",
       facts: ["Ported to Python in the Python lab; a C port is planned", "Capstone for 01-basics"]
     },
     {
-      title: "Python Lab", folder: "python-by-RDJ", status: "done", statusLabel: "Core completed",
+      title: "Python Lab", folder: "Programming-by-RDJ/python-by-RDJ", status: "done", statusLabel: "Core completed",
       tags: ["Python", "pytest", "Sockets", "NumPy / Pandas"],
       blurb: "Five modules (basics, OOP and modules, file I/O and JSON, network sockets, data science core) and three projects, all run and tested.",
       facts: ["57 Python files, about 8,600 lines", "231 pytest tests passing (per repo README)", "FastAPI is next and not started"]
     },
     {
-      title: "Network Scanner", folder: "python-by-RDJ/projects/project-02-network-scanner", status: "done", statusLabel: "Completed",
+      title: "Network Scanner", folder: "Programming-by-RDJ/python-by-RDJ/projects/project-02-network-scanner", status: "done", statusLabel: "Completed",
       tags: ["Python", "Security", "Sockets", "Threads"],
       blurb: "A threaded scanner that refuses public hosts by design, so it can only ever be pointed at your own network.",
       facts: ["Safety rule enforced in code, with tests"]
     },
     {
-      title: "Perceptron from Scratch", folder: "python-by-RDJ/projects/project-03-perceptron-from-scratch", status: "done", statusLabel: "Completed",
+      title: "Perceptron from Scratch", folder: "Programming-by-RDJ/python-by-RDJ/projects/project-03-perceptron-from-scratch", status: "done", statusLabel: "Completed",
       tags: ["Python", "ML", "AI"],
       blurb: "A neural unit in pure Python with no ML libraries: the first step on the road to AI engineering.",
       facts: ["No NumPy, no frameworks", "Covered by a pytest suite"]
     },
     {
-      title: "Java Ports in Python", folder: "python-by-RDJ/projects/project-01-java-ports", status: "done", statusLabel: "Completed",
+      title: "Java Ports in Python", folder: "Programming-by-RDJ/python-by-RDJ/projects/project-01-java-ports", status: "done", statusLabel: "Completed",
       tags: ["Python", "pytest", "OOP"],
       blurb: "Grade manager, calculator, to-do and bank system ported from Java to Python, each with tests.",
       facts: ["Shows the same design in two languages"]
     },
     {
-      title: "C++ Systems Lab", folder: "cpp-by-RDJ", status: "done", statusLabel: "Core completed",
+      title: "C++ Systems Lab", folder: "Programming-by-RDJ/cpp-by-RDJ", status: "done", statusLabel: "Core completed",
       tags: ["C++", "Systems", "Concurrency", "Memory safety"],
       blurb: "Six modules (basics, pointers and memory, OOP, templates and STL, modern C++, concurrency) and three projects, built clean under strict warnings and the sanitizers.",
       facts: ["72 files, about 8,200 lines", "159 project checks passing", "Clean under AddressSanitizer and UndefinedBehaviorSanitizer"]
     },
     {
-      title: "Data Structures from Scratch (C++)", folder: "cpp-by-RDJ/projects/project-01-data-structures-from-scratch", status: "done", statusLabel: "Completed",
+      title: "Data Structures from Scratch (C++)", folder: "Programming-by-RDJ/cpp-by-RDJ/projects/project-01-data-structures-from-scratch", status: "done", statusLabel: "Completed",
       tags: ["C++", "Data structures"],
       blurb: "Array, list, hash map and heap, each checked against its std counterpart.",
       facts: []
     },
     {
-      title: "Memory Safety Lab", folder: "cpp-by-RDJ/projects/project-02-memory-safety-lab", status: "done", statusLabel: "Completed",
+      title: "Memory Safety Lab", folder: "Programming-by-RDJ/cpp-by-RDJ/projects/project-02-memory-safety-lab", status: "done", statusLabel: "Completed",
       tags: ["C++", "Memory safety", "Security"],
       blurb: "Toy bugs caught by sanitizers, then fixed: use-after-free, overflows and leaks made visible.",
       facts: []
     },
     {
-      title: "Thread Pool", folder: "cpp-by-RDJ/projects/project-03-thread-pool", status: "done", statusLabel: "Completed",
+      title: "Thread Pool", folder: "Programming-by-RDJ/cpp-by-RDJ/projects/project-03-thread-pool", status: "done", statusLabel: "Completed",
       tags: ["C++", "Concurrency"],
       blurb: "Futures, graceful shutdown, and speedups measured on this machine rather than assumed.",
       facts: []
@@ -257,7 +257,7 @@ window.RDJ = {
       facts: ["70 simulators, about 14,400 lines", "All demos run clean, including in a loopback-only network namespace", "Subnetting, routing, TCP state machine and congestion control"]
     },
     {
-      title: "C Programming Lab", folder: "c-by-RDJ", status: "done", statusLabel: "Concepts complete",
+      title: "C Programming Lab", folder: "Programming-by-RDJ/c-by-RDJ", status: "done", statusLabel: "Concepts complete",
       tags: ["C", "Memory safety", "Systems"],
       blurb: "Five modules and 40 topics: basics, pointers and memory, structs and modularity, files and systems, data structures. Both projects are still starters.",
       facts: ["Compiles warning-free under -std=c17 -Wall -Wextra -Wpedantic", "Pointer and data-structure modules are clean under ASan and UBSan"]

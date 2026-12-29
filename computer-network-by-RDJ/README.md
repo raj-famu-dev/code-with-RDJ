@@ -44,7 +44,7 @@
 [Progress Log](#-progress-log) •
 [Connect](#-lets-connect)
 
-[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) · [C++ Lab](../Programming-by-RDJ/cpp-by-RDJ/README.md)
 
 </div>
 
@@ -317,9 +317,9 @@ for d in */; do for f in "$d"_*.py; do (cd "$d" && python3 "$(basename "$f")" > 
 
 | Lab | What it covers |
 |---|---|
-| ☕ [Java Lab](../java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
-| 🐍 [Python Lab](../python-by-RDJ/README.md) | The language used for the networking demos; its [`04-network-sockets`](../python-by-RDJ/concepts/04-network-sockets) module is the hands-on sockets companion. |
-| ⚙️ [C++ Lab](../cpp-by-RDJ/README.md) | Memory, threads and systems; its [`06-concurrency-and-systems`](../cpp-by-RDJ/concepts/06-concurrency-and-systems) module has loopback sockets in C++. |
+| ☕ [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md) | OOP, collections, concurrency, data structures. The language foundation. |
+| 🐍 [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) | The language used for the networking demos; its [`04-network-sockets`](../Programming-by-RDJ/python-by-RDJ/concepts/04-network-sockets) module is the hands-on sockets companion. |
+| ⚙️ [C++ Lab](../Programming-by-RDJ/cpp-by-RDJ/README.md) | Memory, threads and systems; its [`06-concurrency-and-systems`](../Programming-by-RDJ/cpp-by-RDJ/concepts/06-concurrency-and-systems) module has loopback sockets in C++. |
 
 ---
 
@@ -355,7 +355,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Completed means written, run and explained in a walkthrough.</sub>
 
-[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md) · [C++ Lab](../cpp-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md) · [C++ Lab](../Programming-by-RDJ/cpp-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)

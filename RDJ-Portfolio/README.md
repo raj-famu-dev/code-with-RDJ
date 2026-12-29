@@ -105,12 +105,12 @@
 
 | Skill | Evidence | Where |
 |---|---|---|
-| C (C17) | 5 modules, 40 topics, ASan and UBSan clean | [c-by-RDJ](../c-by-RDJ/) |
+| C (C17) | 5 modules, 40 topics, ASan and UBSan clean | [c-by-RDJ](../Programming-by-RDJ/c-by-RDJ/) |
 | Computer networks | OSI and TCP/IP, 70 runnable simulators | [computer-network-by-RDJ](../computer-network-by-RDJ/) |
-| Data structures from scratch | Checked against the JDK on seeded random operations | [java-by-RDJ/concepts/14-dsa-in-java](../java-by-RDJ/concepts/14-dsa-in-java/) |
-| Testing with pytest | Test suites across the Python projects | [python-by-RDJ](../python-by-RDJ/) |
-| Sanitizers (ASan, UBSan) | Memory-safety lab in C++ | [cpp-by-RDJ/projects/project-02-memory-safety-lab](../cpp-by-RDJ/projects/project-02-memory-safety-lab/) |
-| Concurrency | Java threads and a C++ thread pool | [cpp-by-RDJ/projects/project-03-thread-pool](../cpp-by-RDJ/projects/project-03-thread-pool/) |
+| Data structures from scratch | Checked against the JDK on seeded random operations | [java-by-RDJ/concepts/14-dsa-in-java](../Programming-by-RDJ/java-by-RDJ/concepts/14-dsa-in-java/) |
+| Testing with pytest | Test suites across the Python projects | [python-by-RDJ](../Programming-by-RDJ/python-by-RDJ/) |
+| Sanitizers (ASan, UBSan) | Memory-safety lab in C++ | [cpp-by-RDJ/projects/project-02-memory-safety-lab](../Programming-by-RDJ/cpp-by-RDJ/projects/project-02-memory-safety-lab/) |
+| Concurrency | Java threads and a C++ thread pool | [cpp-by-RDJ/projects/project-03-thread-pool](../Programming-by-RDJ/cpp-by-RDJ/projects/project-03-thread-pool/) |
 
 </details>
 
@@ -249,18 +249,18 @@ Every lab below lives in this repository. Status words match each folder's own R
 
 | | Project | Status | Stack | What it is |
 |---|---|---|---|---|
-| ✅ | [**Java Mastery Lab**](../java-by-RDJ/) | 11 of 15 modules done | Java · OOP · Concurrency · Data structures | Predict the output, run it, break it, explain it, ship it. OOP, collections, exceptions, multithreading, generics, file I/O, streams, modern Java, design patterns, and eight data structures built from scratch. |
-| ✅ | [**Student Grade Manager**](../java-by-RDJ/projects/project-04-grade-manager/) | Completed | Java · OOP · Console app | Console grades: add, average, report. The capstone of the Java basics module and the first Java project in the repo that is finished. |
-| ✅ | [**Python Lab**](../python-by-RDJ/) | Core completed | Python · pytest · Sockets · NumPy / Pandas | Five modules (basics, OOP and modules, file I/O and JSON, network sockets, data science core) and three projects, all run and tested. |
-| ✅ | [**Network Scanner**](../python-by-RDJ/projects/project-02-network-scanner/) | Completed | Python · Security · Sockets · Threads | A threaded scanner that refuses public hosts by design, so it can only ever be pointed at your own network. |
-| ✅ | [**Perceptron from Scratch**](../python-by-RDJ/projects/project-03-perceptron-from-scratch/) | Completed | Python · ML · AI | A neural unit in pure Python with no ML libraries: the first step on the road to AI engineering. |
-| ✅ | [**Java Ports in Python**](../python-by-RDJ/projects/project-01-java-ports/) | Completed | Python · pytest · OOP | Grade manager, calculator, to-do and bank system ported from Java to Python, each with tests. |
-| ✅ | [**C++ Systems Lab**](../cpp-by-RDJ/) | Core completed | C++ · Systems · Concurrency · Memory safety | Six modules (basics, pointers and memory, OOP, templates and STL, modern C++, concurrency) and three projects, built clean under strict warnings and the sanitizers. |
-| ✅ | [**Data Structures from Scratch (C++)**](../cpp-by-RDJ/projects/project-01-data-structures-from-scratch/) | Completed | C++ · Data structures | Array, list, hash map and heap, each checked against its std counterpart. |
-| ✅ | [**Memory Safety Lab**](../cpp-by-RDJ/projects/project-02-memory-safety-lab/) | Completed | C++ · Memory safety · Security | Toy bugs caught by sanitizers, then fixed: use-after-free, overflows and leaks made visible. |
-| ✅ | [**Thread Pool**](../cpp-by-RDJ/projects/project-03-thread-pool/) | Completed | C++ · Concurrency | Futures, graceful shutdown, and speedups measured on this machine rather than assumed. |
+| ✅ | [**Java Mastery Lab**](../Programming-by-RDJ/java-by-RDJ/) | 11 of 15 modules done | Java · OOP · Concurrency · Data structures | Predict the output, run it, break it, explain it, ship it. OOP, collections, exceptions, multithreading, generics, file I/O, streams, modern Java, design patterns, and eight data structures built from scratch. |
+| ✅ | [**Student Grade Manager**](../Programming-by-RDJ/java-by-RDJ/projects/project-04-grade-manager/) | Completed | Java · OOP · Console app | Console grades: add, average, report. The capstone of the Java basics module and the first Java project in the repo that is finished. |
+| ✅ | [**Python Lab**](../Programming-by-RDJ/python-by-RDJ/) | Core completed | Python · pytest · Sockets · NumPy / Pandas | Five modules (basics, OOP and modules, file I/O and JSON, network sockets, data science core) and three projects, all run and tested. |
+| ✅ | [**Network Scanner**](../Programming-by-RDJ/python-by-RDJ/projects/project-02-network-scanner/) | Completed | Python · Security · Sockets · Threads | A threaded scanner that refuses public hosts by design, so it can only ever be pointed at your own network. |
+| ✅ | [**Perceptron from Scratch**](../Programming-by-RDJ/python-by-RDJ/projects/project-03-perceptron-from-scratch/) | Completed | Python · ML · AI | A neural unit in pure Python with no ML libraries: the first step on the road to AI engineering. |
+| ✅ | [**Java Ports in Python**](../Programming-by-RDJ/python-by-RDJ/projects/project-01-java-ports/) | Completed | Python · pytest · OOP | Grade manager, calculator, to-do and bank system ported from Java to Python, each with tests. |
+| ✅ | [**C++ Systems Lab**](../Programming-by-RDJ/cpp-by-RDJ/) | Core completed | C++ · Systems · Concurrency · Memory safety | Six modules (basics, pointers and memory, OOP, templates and STL, modern C++, concurrency) and three projects, built clean under strict warnings and the sanitizers. |
+| ✅ | [**Data Structures from Scratch (C++)**](../Programming-by-RDJ/cpp-by-RDJ/projects/project-01-data-structures-from-scratch/) | Completed | C++ · Data structures | Array, list, hash map and heap, each checked against its std counterpart. |
+| ✅ | [**Memory Safety Lab**](../Programming-by-RDJ/cpp-by-RDJ/projects/project-02-memory-safety-lab/) | Completed | C++ · Memory safety · Security | Toy bugs caught by sanitizers, then fixed: use-after-free, overflows and leaks made visible. |
+| ✅ | [**Thread Pool**](../Programming-by-RDJ/cpp-by-RDJ/projects/project-03-thread-pool/) | Completed | C++ · Concurrency | Futures, graceful shutdown, and speedups measured on this machine rather than assumed. |
 | ✅ | [**Computer Networks Lab**](../computer-network-by-RDJ/) | 7 of 7 modules done | Networking · Python · Security · TCP/IP | Seventy topics across a full course: physical layer to application layer, plus wireless, security and tools. Each has a runnable simulator and a detailed study note. |
-| ✅ | [**C Programming Lab**](../c-by-RDJ/) | Concepts complete | C · Memory safety · Systems | Five modules and 40 topics: basics, pointers and memory, structs and modularity, files and systems, data structures. Both projects are still starters. |
+| ✅ | [**C Programming Lab**](../Programming-by-RDJ/c-by-RDJ/) | Concepts complete | C · Memory safety · Systems | Five modules and 40 topics: basics, pointers and memory, structs and modularity, files and systems, data structures. Both projects are still starters. |
 | 💡 | [**RAG Study Assistant**](../RAG-Study-Assistant-by-RDJ/) | Concept only | AI · RAG · Python | Cited question answering over my own notes, with an evaluation set. The plan is public before the work starts. |
 | 💡 | [**Hey-JARVIS**](../Hey-JARVIS-by-RDJ/) | Concept only | AI · Voice · Python | A voice-first personal assistant: say it, understand it, act on it, measure it. Documented from concept to evidence. |
 | ⏳ | [**AI Engineering Track**](../ai-engineering-by-RDJ/) | Queued | AI · FastAPI · LLM evaluation | FastAPI services, RAG and agent systems, and LLM evaluation. This is the main career target of the whole repository. |
@@ -567,7 +567,7 @@ I'm **Raj Patel (RDJ)**, a Computer Science undergraduate at **Florida A&M Unive
 <!-- rdj:keep:start -->
 <sub>Status: live component. The content is as accurate as the résumé and the folder READMEs it is built from.</sub>
 
-[⬅ Back to the repository](../README.md) · [Java Lab](../java-by-RDJ/README.md) · [Python Lab](../python-by-RDJ/README.md)
+[⬅ Back to the repository](../README.md) · [Java Lab](../Programming-by-RDJ/java-by-RDJ/README.md) · [Python Lab](../Programming-by-RDJ/python-by-RDJ/README.md)
 <!-- rdj:keep:end -->
 
 [⬆ Back to top](#readme)
